@@ -166,3 +166,8 @@ class SberOpenSyncer(HuggingFaceSyncer):
 class SupertoneOpenSyncer(HuggingFaceSyncer):
     provider_id = "supertone"
     hf_authors = ["Supertone"]
+
+
+class MoonshineSyncer(HuggingFaceSyncer):
+    provider_id = "moonshine"          # on-device STT; GitHub moonshine-ai/moonshine clears the 10k-star bar
+    hf_authors = ["moonshine-ai"]
