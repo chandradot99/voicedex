@@ -1,0 +1,86 @@
+[
+  {
+    "first_seen": "2026-11-30",
+    "id": "moonshine-ai/moonshine-streaming-medium",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "huggingface_repo": "moonshine-ai/moonshine-streaming-medium"
+    },
+    "name": "moonshine-streaming-medium",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "mit",
+      "url": "https://huggingface.co/moonshine-ai/moonshine-streaming-medium"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=moonshine-ai&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=moonshine-ai&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-01-06",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "first_seen": "2026-11-30",
+    "id": "moonshine-ai/moonshine-streaming-small",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "huggingface_repo": "moonshine-ai/moonshine-streaming-small"
+    },
+    "name": "moonshine-streaming-small",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "mit",
+      "url": "https://huggingface.co/moonshine-ai/moonshine-streaming-small"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=moonshine-ai&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=moonshine-ai&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-01-06",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "first_seen": "2026-11-30",
+    "id": "moonshine-ai/moonshine-streaming-tiny",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "huggingface_repo": "moonshine-ai/moonshine-streaming-tiny"
+    },
+    "name": "moonshine-streaming-tiny",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "mit",
+      "url": "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=moonshine-ai&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=moonshine-ai&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-01-06",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-11-30"
+  }
+]
