@@ -16,6 +16,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="{{ canonical }}">
+  {% if noindex %}<meta name="robots" content="noindex, follow">{% endif %}
   <link rel="alternate" type="application/atom+xml" title="{{ site_name }} changes" href="/changes.xml">
   {% for ld in jsonld or [] %}<script type="application/ld+json">{{ ld|tojson }}</script>
   {% endfor %}

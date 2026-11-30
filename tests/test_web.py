@@ -151,6 +151,7 @@ async def test_landing_pages(client, monkeypatch):
 
     from voicedex.web import views
     monkeypatch.setattr(views, "MIN_LANDING_MODELS", 1)                # the fixture catalog is tiny
+    monkeypatch.setattr(views, "INDEX_MIN_LANGUAGE_MODELS", 1)
     hub = await client.get("/speech-to-text")
     assert hub.status_code == 200 and "<h1>Speech-to-text (STT) APIs and models compared</h1>" in hub.text
     assert "<title>Speech-to-text (STT) APIs compared:" in hub.text
@@ -169,6 +170,23 @@ async def test_landing_pages(client, monkeypatch):
     assert 'href="/speech-to-text/german">German</a>' in model and 'href="/speech-to-text/word-timestamps"' in model
     sitemap = (await client.get("/sitemap.xml")).text
     assert "<loc>https://voicedex.dev/speech-to-text/german</loc><lastmod>2020-01-01</lastmod>" in sitemap
+
+
+async def test_thin_language_pages_are_noindex(client, monkeypatch):
+    from voicedex.web import views
+    monkeypatch.setattr(views, "MIN_LANDING_MODELS", 1)
+    german = (await client.get("/speech-to-text/german")).text        # 1 model < INDEX_MIN_LANGUAGE_MODELS
+    assert german and '<meta name="robots" content="noindex, follow">' in german
+    assert "/speech-to-text/german<" not in (await client.get("/sitemap.xml")).text
+    assert "noindex" not in (await client.get("/speech-to-text")).text  # hubs are always indexed
+    moved = await client.get("/speech-to-text/de", follow_redirects=False)   # the old code URL
+    assert moved.status_code == 301 and moved.headers["location"].endswith("/speech-to-text/german")
+
+
+def test_language_names_cover_iso_codes():
+    from voicedex.web import views
+    assert views.language_name("bo") == "Tibetan" and views.language_name("haw") == "Hawaiian"
+    assert views.language_name("de") == "German"                          # the sync vocabulary still wins
 
 
 async def test_landing_threshold(client):

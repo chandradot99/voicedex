@@ -11,6 +11,7 @@ from datetime import date
 from voicedex.catalog.schema import Model, Pricing
 from voicedex.catalog.store import Catalog, ModelRow, VoiceRow, language_matches
 from voicedex.sync.language import LANGUAGE_NAMES
+from voicedex.web.language_names import LANGUAGE_NAMES_ISO
 
 TYPE_LABELS = {"stt": "Speech-to-text", "tts": "Text-to-speech", "sts": "Speech-to-speech"}
 TYPE_SHORT = {"stt": "STT", "tts": "TTS", "sts": "S2S"}
@@ -42,6 +43,8 @@ _CODE_TO_NAME: dict[str, str] = {}
 for _name, _code in LANGUAGE_NAMES.items():
     _CODE_TO_NAME.setdefault(_code, _name.title())
 _CODE_TO_NAME.update({"zh": "Chinese", "es-419": "Spanish (Latin America)", "yue": "Cantonese"})
+for _code, _name in LANGUAGE_NAMES_ISO.items():     # ISO 639 names for codes the sync vocabulary doesn't name
+    _CODE_TO_NAME.setdefault(_code, _name)
 
 
 def language_name(code: str) -> str:
@@ -632,6 +635,10 @@ def voice_sample(voice, language: str | None = None) -> Sample | None:
 TYPE_SLUGS = {"stt": "speech-to-text", "tts": "text-to-speech", "sts": "speech-to-speech"}
 SLUG_TYPES = {v: k for k, v in TYPE_SLUGS.items()}
 MIN_LANDING_MODELS = 3
+# A language page is offered to search engines only when it has a real name and enough models that list the
+# language to say something its siblings don't. Google stopped indexing hundreds of 3-model pages titled with bare
+# codes ("bo text-to-speech") in Nov 2026; thin pages stay reachable for people, just not in the index.
+INDEX_MIN_LANGUAGE_MODELS = 10
 OPEN_WEIGHTS_SLUG = "open-source"
 REALTIME_SLUG = "realtime"
 REALTIME_INTERFACES = ("websocket", "webrtc")
@@ -676,6 +683,7 @@ class Landing:
     slug: str = ""
     label: str = ""      # "Hindi", "Speaker diarization", "Pipecat"
     providers: frozenset = frozenset()   # framework pages: providers it integrates for this type
+    indexed: bool = True  # False: served and linked, but noindex and kept out of the sitemap (see INDEX_MIN_…)
 
     @property
     def url(self) -> str:
@@ -703,7 +711,7 @@ _LANDING_CACHE: list = [None, {}]
 
 def landing_pages(catalog: Catalog) -> dict[str, Landing]:
     """Every landing page, keyed by URL path. Memoized per loaded catalog (the catalog is immutable)."""
-    if _LANDING_CACHE[0] is catalog and _LANDING_CACHE[2:] == [MIN_LANDING_MODELS]:
+    if _LANDING_CACHE[0] is catalog and _LANDING_CACHE[2:] == [MIN_LANDING_MODELS, INDEX_MIN_LANGUAGE_MODELS]:
         return _LANDING_CACHE[1]
     rows = active_models(catalog)
     out: dict[str, Landing] = {}
@@ -729,13 +737,17 @@ def landing_pages(catalog: Catalog) -> dict[str, Landing]:
                 candidates.append(Landing(mtype, "framework", fw, fw, fw_label, provs))
         langs = Counter(b for r in typed for b in {base_language(lang) for lang in r.model.languages if lang != "*"})
         names = {code: language_name(code) for code, n in langs.items() if n >= MIN_LANDING_MODELS}
-        name_slugs = Counter(slugify(n) for n in names.values())
+        owner: dict[str, str] = {}      # name slug → the code with the most models ("he" over the old "iw")
+        for code in sorted(names, key=lambda c: (-langs[c], c)):
+            owner.setdefault(slugify(names[code]), code)
         for code, name in sorted(names.items(), key=lambda x: x[1]):
-            slug = slugify(name) if name != code and name_slugs[slugify(name)] == 1 and slugify(name) else slugify(code)
-            candidates.append(Landing(mtype, "language", code, slug, name))
+            named = name != code and bool(slugify(name)) and owner[slugify(name)] == code
+            slug = slugify(name) if named else slugify(code)
+            candidates.append(Landing(mtype, "language", code, slug, name,
+                                      indexed=named and langs[code] >= INDEX_MIN_LANGUAGE_MODELS))
         for page in candidates:
             out.setdefault(page.url, page)        # first wins on a (theoretical) slug collision
-    _LANDING_CACHE[:] = [catalog, out, MIN_LANDING_MODELS]
+    _LANDING_CACHE[:] = [catalog, out, MIN_LANDING_MODELS, INDEX_MIN_LANGUAGE_MODELS]
     return out
 
 

@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from fastapi import APIRouter, Depends, HTTPException, Request
-from fastapi.responses import HTMLResponse, PlainTextResponse, Response
+from fastapi.responses import HTMLResponse, PlainTextResponse, RedirectResponse, Response
 from fastapi.templating import Jinja2Templates
 from markupsafe import Markup
 
@@ -486,6 +486,10 @@ def _landing_page(type_slug: str):
 
     async def page(request: Request, slug: str = "", catalog: Catalog = Depends(get_catalog)):
         landing = views.landing_pages(catalog).get(f"/{type_slug}" + (f"/{slug}" if slug else ""))
+        if not landing and slug:    # a language page that used to be addressed by its code (/text-to-speech/bo)
+            moved = views.find_landing(catalog, mtype, "language", slug.lower())
+            if moved:
+                return RedirectResponse(moved.url, status_code=301)
         if not landing:
             raise HTTPException(404, "Page not found")
         rows = views.landing_rows(catalog, landing)
@@ -514,7 +518,7 @@ def _landing_page(type_slug: str):
             "other_types": [p for p in views.landing_pages(catalog).values() if p.kind == "hub" and p.type != mtype],
             "wildcard": wildcard, "filter_url": f"/models?{_qs(f, sort=None)}",
             "tasks": views.task_cards(catalog, mtype) if landing.kind == "hub" else [],
-            "tiered": landing.kind == "open", "faq": faq,
+            "tiered": landing.kind == "open", "faq": faq, "noindex": not landing.indexed,
             "jsonld": [_breadcrumb_ld(crumbs)] + ([_faq_ld(faq)] if faq else []),
         })
         return templates.TemplateResponse(request, "landing.html", ctx)
@@ -919,7 +923,8 @@ async def sitemap(catalog: Catalog = Depends(get_catalog)):
         entries.append((f"/alternatives/{pid}", views.last_modified(
             [r for r in views.active_models(catalog) if r.model.type in views._provider_types(catalog, pid)])))
     for path, page in sorted(views.landing_pages(catalog).items()):
-        entries.append((path, views.last_modified(views.landing_rows(catalog, page))))
+        if page.indexed:
+            entries.append((path, views.last_modified(views.landing_rows(catalog, page))))
     entries += sorted((views.model_url(r), r.model.updated_at or r.model.first_seen) for r in models)
     body = "".join(f"<url><loc>{escape(site + p)}</loc>" + (f"<lastmod>{d.isoformat()}</lastmod>" if d else "")
                    + "</url>" for p, d in entries)
@@ -977,7 +982,7 @@ async def llms_txt(catalog: Catalog = Depends(get_catalog)):
         lines += ["", f"## {label} by need", ""]
         lines += [f"- [{label}: {p.label}]({site}{p.url})"
                   for p in typed if p.kind in ("realtime", "open", "feature")]
-        langs = sorted((p for p in typed if p.kind == "language"),
+        langs = sorted((p for p in typed if p.kind == "language" and p.indexed),
                        key=lambda p: -len(views.landing_rows(catalog, p)))[:LLMS_LANGUAGES]
         if langs:
             lines.append(f"- {label} by language: " + ", ".join(
