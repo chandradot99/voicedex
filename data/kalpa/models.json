@@ -1,0 +1,121 @@
+[
+  {
+    "audio_formats": [
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "multi_speaker"
+    ],
+    "description": "Kalpa's flagship conversational speech model for text-to-speech and dialogue in English and Hindi, including code-switched Hinglish.",
+    "first_seen": "2026-11-30",
+    "id": "kalpa-tts-1",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "max_text_chars": 8000,
+    "meta": {
+      "billing_unit": "generated audio duration",
+      "deprecated_alias": "kalpa-tts-multilingual-beta-v0.1 is deprecated and served by kalpa-tts-1",
+      "free_trial": "1,000 free minutes of generated audio on the first organization, valid three months; then a contract (hello@kalpalabs.ai)",
+      "modes": [
+        "converse",
+        "tts"
+      ],
+      "output_encodings": [
+        "wav (REST)",
+        "pcm_s16le (HTTP stream, SSE, WebSocket)"
+      ],
+      "speakers": [
+        "0",
+        "1"
+      ]
+    },
+    "name": "Kalpa TTS 1",
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "docs",
+      "urls": [
+        "https://docs.kalpalabs.ai/text-to-speech",
+        "https://kalpalabs.ai"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "English and Hindi speech; the default model",
+    "sample_rates_hz": [
+      8000,
+      16000,
+      22050,
+      24000,
+      32000,
+      44100,
+      48000
+    ],
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "audio_formats": [
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "multi_speaker"
+    ],
+    "description": "Kalpa's previous English-only conversational speech model for dialogue and text-to-speech.",
+    "first_seen": "2026-11-30",
+    "id": "kalpa-tts-beta-v0.1",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "languages": [
+      "en"
+    ],
+    "lifecycle": "beta",
+    "max_text_chars": 8000,
+    "meta": {
+      "billing_unit": "generated audio duration",
+      "free_trial": "1,000 free minutes of generated audio on the first organization, valid three months; then a contract (hello@kalpalabs.ai)",
+      "modes": [
+        "converse",
+        "tts"
+      ],
+      "output_encodings": [
+        "wav (REST)",
+        "pcm_s16le (HTTP stream, SSE, WebSocket)"
+      ],
+      "speakers": [
+        "0",
+        "1"
+      ]
+    },
+    "name": "Kalpa TTS beta v0.1",
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "docs",
+      "urls": [
+        "https://docs.kalpalabs.ai/text-to-speech",
+        "https://kalpalabs.ai"
+      ]
+    },
+    "recommended": false,
+    "sample_rates_hz": [
+      8000,
+      16000,
+      22050,
+      24000,
+      32000,
+      44100,
+      48000
+    ],
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  }
+]

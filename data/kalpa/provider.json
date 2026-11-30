@@ -1,0 +1,19 @@
+{
+  "access": "enterprise",
+  "description": "Kalpa Labs is a San Francisco audio research lab backed by Y Combinator that trains its own speech models from random weights. Its API sells conversational text-to-speech and multi-speaker conversation completion with kalpa-tts-1, which speaks English, Hindi and code-switched Hinglish. New accounts get 1,000 free minutes of generated audio for three months; continued use is on a contract.",
+  "docs_urls": [
+    "https://docs.kalpalabs.ai/text-to-speech",
+    "https://kalpalabs.ai"
+  ],
+  "headquarters": "US",
+  "id": "kalpa",
+  "last_synced": "2026-11-30",
+  "links": {
+    "api_reference": "https://docs.kalpalabs.ai/reference",
+    "docs": "https://docs.kalpalabs.ai"
+  },
+  "name": "Kalpa Labs",
+  "source": "docs",
+  "type": "tts",
+  "website": "https://kalpalabs.ai"
+}
