@@ -69,7 +69,7 @@ jobs:
           gcloud run deploy voicedex --image "$IMAGE" --region "$REGION" --quiet \
             --allow-unauthenticated --port 8000 \
             --min-instances 0 --max-instances 2 --cpu 1 --memory 512Mi \
-            --cpu-boost --concurrency 80 \
+            --cpu-boost --concurrency 80 --timeout 30 \
             --set-env-vars "TRUST_CF_CONNECTING_IP=${{ vars.TRUST_CF_CONNECTING_IP || 'false' }}"
 
       - name: Smoke test
