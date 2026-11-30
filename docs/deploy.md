@@ -73,4 +73,9 @@ gcloud scheduler jobs create http voicedex-keepwarm --location $REGION --schedul
 ## Cost guardrails
 
 Free tier covers this app's traffic. Keep a budget alert ($1) on the billing account; `--max-instances 2`
-caps spend from traffic spikes.
+caps spend from traffic spikes, and `--timeout 30` caps how long one request can bill: in Nov 2026 a few
+hundred MCP POSTs per week from claude.ai's connector stayed open until the 300 s default ("Truncated response
+body"), ~93% of billed CPU and the first budget alert (~$1.30). Every real request finishes in under 5 s.
+
+To see what's spending, sum `run.googleapis.com/container/billable_instance_time` in Cloud Monitoring, then group
+the request log's `httpRequest.latency` by path and user agent.
