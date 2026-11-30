@@ -9,6 +9,18 @@
   ],
   "headquarters": "ES",
   "id": "lokutor",
+  "integrations": [
+    {
+      "as_of": "2026-11-30",
+      "framework": "livekit",
+      "notes": "repo only; docs pages not yet live",
+      "types": [
+        "stt",
+        "tts"
+      ],
+      "url": "https://github.com/livekit/agents/tree/main/livekit-plugins/livekit-plugins-lokutor"
+    }
+  ],
   "last_synced": "2026-11-30",
   "links": {
     "api_reference": "https://docs.lokutor.com/api-reference/rest",

@@ -7,6 +7,17 @@
   "description": "Moonshine AI is a US company that publishes Moonshine Voice, an open-source toolkit for on-device voice interfaces, and its own speech-to-text models trained from scratch. They run locally on phones, desktops, browsers (WebAssembly) and Raspberry Pi with no account or API key, and it sells no hosted API. English and all streaming models are MIT-licensed; legacy non-streaming models for other languages use the non-commercial Moonshine Community License.",
   "headquarters": "US",
   "id": "moonshine",
+  "integrations": [
+    {
+      "as_of": "2026-11-30",
+      "framework": "pipecat",
+      "notes": "local ONNX models, no API key",
+      "types": [
+        "stt"
+      ],
+      "url": "https://docs.pipecat.ai/api-reference/server/services/stt/moonshine"
+    }
+  ],
   "last_synced": "2026-11-30",
   "links": {
     "api_reference": "https://moonshine-voice.readthedocs.io/en/latest/api/classes/",
