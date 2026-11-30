@@ -180,6 +180,14 @@ REGISTRY: list[SyncerEntry] = [
     SyncerEntry('replica'          , 'Replica Studios', 'tts', "voicedex.sync.retired.RetiredSyncer", retired=True),
     SyncerEntry('symbl'            , 'Symbl.ai', 'stt', "voicedex.sync.retired.RetiredSyncer", retired=True),
     SyncerEntry("supertone",         "Supertone",         "tts",  "voicedex.sync.retired.RetiredSyncer", retired=True, open_weights_path="voicedex.sync.open_weights.SupertoneOpenSyncer"),
+    # Added 2026-11-30 (targeted discovery: framework integration lists + leaderboards)
+    SyncerEntry("palabra",           "Palabra",           "both", "voicedex.sync.palabra.PalabraSyncer"),
+    SyncerEntry("lokutor",           "Lokutor",           "both", "voicedex.sync.lokutor.LokutorSyncer"),
+    SyncerEntry("vakyam",            "Vakyam AI",         "tts",  "voicedex.sync.vakyam.VakyamSyncer"),
+    SyncerEntry("kalpa",             "Kalpa Labs",        "tts",  "voicedex.sync.kalpa.KalpaSyncer"),
+    SyncerEntry("heygen",            "HeyGen",            "tts",  "voicedex.sync.heygen.HeygenSyncer"),
+    SyncerEntry("silma",             "SILMA AI",          "tts",  "voicedex.sync.silma.SilmaSyncer"),
+    SyncerEntry("moonshine",         "Moonshine AI",      "stt",  "voicedex.sync.open_weights.MoonshineSyncer"),
 ]
 
 BY_ID: dict[str, SyncerEntry] = {e.provider_id: e for e in REGISTRY}

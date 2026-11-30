@@ -1,0 +1,28 @@
+{
+  "access": "self_serve",
+  "api_urls": [
+    "https://api.silma.ai/openrouter/v1/models"
+  ],
+  "description": "SILMA AI (SILMA.AI LLC) builds text-to-speech models for voice-agent companies. Its API sells SILMA TTS v2.0 in English, Modern Standard Arabic and Saudi-dialect Arabic, with REST, SSE and WebSocket streaming and voice cloning from uploaded recordings. It also publishes the weights of a TTS model, silma-tts, on Hugging Face under Apache 2.0.",
+  "id": "silma",
+  "last_synced": "2026-11-30",
+  "links": {
+    "api_reference": "https://dev.silma.ai/apis/silma-tts-api-2/versions/d7a27b7e-ba8b-495a-a2a3-3cdf9c2b4be3",
+    "docs": "https://dev.silma.ai",
+    "pricing": "https://silma.ai/#pricing"
+  },
+  "name": "SILMA AI",
+  "regions": [
+    "eu"
+  ],
+  "source": "api",
+  "type": "tts",
+  "voices_source": {
+    "as_of": "2026-11-30",
+    "method": "api",
+    "urls": [
+      "https://api.silma.ai/openrouter/v1/models"
+    ]
+  },
+  "website": "https://silma.ai"
+}

@@ -1,0 +1,153 @@
+[
+  {
+    "audio_formats": [
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "custom_vocabulary",
+      "language_detection",
+      "punctuation",
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Lokutor's own speech recognition model, one model for nine languages, served for clips over REST and live audio over WebSocket.",
+    "first_seen": "2026-11-30",
+    "id": "conv-2.0",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "en",
+      "es",
+      "ca",
+      "gl",
+      "eu",
+      "pt",
+      "fr",
+      "it",
+      "de"
+    ],
+    "meta": {
+      "api_model_id": "none: the STT endpoints take no model parameter (model_id is accepted and ignored on /v1/speech-to-text)",
+      "endpointing": "optional semantic endpointing on /ws/stt",
+      "endpoints": [
+        "POST /stt/transcribe",
+        "WS /ws/stt",
+        "POST /v1/speech-to-text (ElevenLabs Scribe-compatible)"
+      ],
+      "keyterms_max": 100,
+      "max_audio_seconds_diarization": 7200,
+      "max_file_mb": 10,
+      "max_file_mb_diarization": 256,
+      "rate_card_url": "https://api.lokutor.com/v1/pricing"
+    },
+    "name": "Conv 2.0",
+    "pricing": {
+      "as_of": "2026-11-30",
+      "notes": "Pay as you go from a prepaid balance, billed per second (rate card GET /v1/pricing: stt_per_minute). Speaker labels are extra: $0.0017/min, $0.0036/min at high accuracy. $5 signup credit valid 90 days.",
+      "price_usd": 0.0014,
+      "source_url": "https://docs.lokutor.com/pricing",
+      "unit": "minute"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "docs",
+      "urls": [
+        "https://docs.lokutor.com",
+        "https://lokutor.com/pricing/",
+        "https://api.lokutor.com/v1/pricing",
+        "https://docs.lokutor.com/voices-languages-models"
+      ]
+    },
+    "sample_rates_hz": [
+      8000,
+      11025,
+      12000,
+      16000,
+      22050,
+      24000,
+      32000,
+      44100,
+      48000
+    ],
+    "type": "stt",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "audio_formats": [
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "emotion",
+      "voice_cloning"
+    ],
+    "description": "Lokutor's own text-to-speech model, the only TTS model the API serves, with ten voice slots across thirteen languages.",
+    "first_seen": "2026-11-30",
+    "id": "versa-2.0",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "en",
+      "es-ES",
+      "es-MX",
+      "es-AR",
+      "es-CO",
+      "es-CL",
+      "es-PE",
+      "es-VE",
+      "es-PR",
+      "es-419",
+      "ca",
+      "gl",
+      "eu",
+      "pt",
+      "fr",
+      "it",
+      "de",
+      "nl",
+      "pl",
+      "ro",
+      "ru"
+    ],
+    "max_text_chars": 5000,
+    "meta": {
+      "emotion_note": "Expression tags in the text: sound tags ([laugh], [sigh], [breath] ...) and emotion tags",
+      "output": "16-bit PCM mono 44.1 kHz (WAV over REST, raw PCM over /ws/tts)",
+      "rate_card_url": "https://api.lokutor.com/v1/pricing",
+      "retired": "versa-1.0 has been retired and is no longer served",
+      "voice_cloning_note": "Cloned voices (clone_ ids) are created in the dashboard and usable from the API by the same account"
+    },
+    "name": "Versa 2.0",
+    "pricing": {
+      "as_of": "2026-11-30",
+      "notes": "$4.10 per million characters, pay as you go from a prepaid balance (rate card GET /v1/pricing: tts_per_million_chars). $5 signup credit valid 90 days.",
+      "price_usd": 4.1e-06,
+      "source_url": "https://docs.lokutor.com/pricing",
+      "unit": "character"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "docs",
+      "urls": [
+        "https://docs.lokutor.com",
+        "https://lokutor.com/pricing/",
+        "https://api.lokutor.com/v1/pricing",
+        "https://docs.lokutor.com/voices-languages-models"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "primary production TTS model (the API default)",
+    "sample_rates_hz": [
+      44100
+    ],
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  }
+]

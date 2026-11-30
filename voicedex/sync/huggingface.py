@@ -82,6 +82,22 @@ def _display_name(repo_id: str) -> str:
     return repo_id.split("/", 1)[1]
 
 
+async def attach_open_weights(syncer, result):
+    """Append the Hugging Face models of an API provider's open-weights orgs (ProviderSyncer.open_weights_*)."""
+    if not getattr(syncer, "open_weights_authors", None):
+        return result
+    hf = type(f"{type(syncer).__name__}OpenWeights", (HuggingFaceSyncer,), {
+        "provider_id": syncer.provider_id, "hf_authors": list(syncer.open_weights_authors),
+        "repo_filter": syncer.open_weights_filter, "exclude": syncer.open_weights_exclude,
+    })
+    extra = await hf().sync()
+    have = {(m.type, m.model_id) for m in result.stt_models + result.tts_models + result.sts_models}
+    for attr in ("stt_models", "tts_models", "sts_models"):
+        getattr(result, attr).extend(m for m in getattr(extra, attr) if (m.type, m.model_id) not in have)
+    result.api_urls = list(dict.fromkeys(result.api_urls + extra.api_urls))
+    return result
+
+
 class HuggingFaceSyncer(ProviderSyncer):
     """Subclasses set provider_id and hf_authors; optionally repo_filter / exclude (regex on repo id)."""
 

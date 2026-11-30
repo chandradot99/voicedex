@@ -1,0 +1,201 @@
+[
+  {
+    "audio_formats": [
+      "alaw",
+      "mp3",
+      "mulaw",
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "emotion",
+      "phoneme_input",
+      "prosody_control",
+      "voice_cloning",
+      "voice_design"
+    ],
+    "description": "HeyGen's in-house text-to-speech model; works with public, instant-clone and professional-clone voices.",
+    "first_seen": "2026-11-30",
+    "id": "heygen-voice-1",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "ar",
+      "be",
+      "bg",
+      "ca",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "fa",
+      "fi",
+      "fr",
+      "he",
+      "hi",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "mk",
+      "ms",
+      "nl",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sk",
+      "sl",
+      "sr",
+      "sv",
+      "ta",
+      "th",
+      "tl",
+      "tr",
+      "uk",
+      "vi",
+      "zh"
+    ],
+    "max_text_chars": 10000,
+    "meta": {
+      "break_tags": "<break> pauses up to 5 s on professional voices only; other SSML not supported",
+      "character_timestamps": true,
+      "sse_streaming": true,
+      "voices": "public, instant and professional",
+      "websocket_input_streaming": "public and instant voices only (ElevenLabs stream-input message format)"
+    },
+    "name": "HeyGen Voice 1",
+    "pricing": {
+      "as_of": "2026-11-30",
+      "notes": "$30 per 1M characters on the API. Speech-to-speech (voice conversion) is $0.12 per minute. Professional voice clone slots are a separate add-on.",
+      "price_usd": 3e-05,
+      "source_url": "https://www.heygen.com/models/heygen-voice-1",
+      "unit": "character"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "docs",
+      "urls": [
+        "https://developers.heygen.com/docs/models/heygen-voice.md",
+        "https://developers.heygen.com/docs/voices/heygen-voice-speech.md",
+        "https://developers.heygen.com/llms.txt"
+      ]
+    },
+    "sample_rates_hz": [
+      8000,
+      16000,
+      22050,
+      24000,
+      32000,
+      44100,
+      48000
+    ],
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "audio_formats": [
+      "alaw",
+      "mp3",
+      "mulaw",
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "emotion",
+      "phoneme_input",
+      "prosody_control",
+      "voice_cloning"
+    ],
+    "description": "Lower-latency variant of HeyGen Voice 1 with a shorter generation step, for public and instant voices only.",
+    "family": "heygen-voice-1",
+    "first_seen": "2026-11-30",
+    "id": "heygen-voice-1-turbo",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "languages": [
+      "ar",
+      "be",
+      "bg",
+      "ca",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "fa",
+      "fi",
+      "fr",
+      "he",
+      "hi",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "mk",
+      "ms",
+      "nl",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sk",
+      "sl",
+      "sr",
+      "sv",
+      "ta",
+      "th",
+      "tl",
+      "tr",
+      "uk",
+      "vi",
+      "zh"
+    ],
+    "max_text_chars": 10000,
+    "meta": {
+      "character_timestamps": true,
+      "sse_streaming": true,
+      "voices": "public and instant (no professional clones)"
+    },
+    "name": "HeyGen Voice 1 Turbo",
+    "pricing": {
+      "as_of": "2026-11-30",
+      "notes": "$15 per 1M characters on the API (half the price of HeyGen Voice 1).",
+      "price_usd": 1.5e-05,
+      "source_url": "https://www.heygen.com/models/heygen-voice-1",
+      "unit": "character"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "docs",
+      "urls": [
+        "https://developers.heygen.com/docs/models/heygen-voice.md",
+        "https://developers.heygen.com/docs/voices/heygen-voice-speech.md",
+        "https://developers.heygen.com/llms.txt"
+      ]
+    },
+    "sample_rates_hz": [
+      8000,
+      16000,
+      22050,
+      24000,
+      32000,
+      44100,
+      48000
+    ],
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  }
+]

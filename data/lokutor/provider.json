@@ -1,0 +1,32 @@
+{
+  "access": "self_serve",
+  "description": "Lokutor is a Madrid, Spain company (Hashing Works S.L.L.) that designs and trains its own speech models. Its API sells text-to-speech (Versa 2.0), speech-to-text (Conv 2.0), noise removal, live speech translation and voice agents, paid per use from a prepaid balance. Its models focus on English, Spanish and other European languages, including Catalan, Galician and Basque.",
+  "docs_urls": [
+    "https://docs.lokutor.com",
+    "https://lokutor.com/pricing/",
+    "https://api.lokutor.com/v1/pricing",
+    "https://docs.lokutor.com/voices-languages-models"
+  ],
+  "headquarters": "ES",
+  "id": "lokutor",
+  "last_synced": "2026-11-30",
+  "links": {
+    "api_reference": "https://docs.lokutor.com/api-reference/rest",
+    "docs": "https://docs.lokutor.com",
+    "pricing": "https://lokutor.com/pricing/"
+  },
+  "name": "Lokutor",
+  "source": "docs",
+  "type": "both",
+  "voices_source": {
+    "as_of": "2026-11-30",
+    "method": "docs",
+    "urls": [
+      "https://docs.lokutor.com",
+      "https://lokutor.com/pricing/",
+      "https://api.lokutor.com/v1/pricing",
+      "https://docs.lokutor.com/voices-languages-models"
+    ]
+  },
+  "website": "https://lokutor.com"
+}

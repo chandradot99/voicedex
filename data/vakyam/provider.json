@@ -1,0 +1,30 @@
+{
+  "access": "self_serve",
+  "description": "Vakyam AI is a text-to-speech company in Chennai, India, operated by Recruitr AI Technologies Pvt Ltd and incubated at the IIT Madras Incubation Cell. Its API sells Raaga V1, its own TTS model for Indian English, Hindi, Tamil, Telugu, Kannada, Marathi, Gujarati and Bengali, over HTTP, HTTP streaming and WebSocket. Billing is in Indian rupees, with a free monthly character allowance and paid monthly plans.",
+  "docs_urls": [
+    "https://docs.vakyam.ai",
+    "https://docs.vakyam.ai/concepts/voices-and-languages",
+    "https://vakyam.ai/pricing"
+  ],
+  "headquarters": "IN",
+  "id": "vakyam",
+  "last_synced": "2026-11-30",
+  "links": {
+    "api_reference": "https://docs.vakyam.ai/api-reference/speech",
+    "docs": "https://docs.vakyam.ai",
+    "pricing": "https://vakyam.ai/pricing"
+  },
+  "name": "Vakyam AI",
+  "source": "docs",
+  "type": "tts",
+  "voices_source": {
+    "as_of": "2026-11-30",
+    "method": "docs",
+    "urls": [
+      "https://docs.vakyam.ai",
+      "https://docs.vakyam.ai/concepts/voices-and-languages",
+      "https://vakyam.ai/pricing"
+    ]
+  },
+  "website": "https://vakyam.ai"
+}

@@ -2,7 +2,9 @@
   "access": "self_serve",
   "api_urls": [
     "https://api.<region>.text-to-speech.watson.cloud.ibm.com/instances/<id>/v1/voices",
-    "https://api.<region>.speech-to-text.watson.cloud.ibm.com/instances/<id>/v1/models"
+    "https://api.<region>.speech-to-text.watson.cloud.ibm.com/instances/<id>/v1/models",
+    "https://huggingface.co/api/models?author=ibm-granite&pipeline_tag=automatic-speech-recognition",
+    "https://huggingface.co/api/models?author=ibm-granite&pipeline_tag=text-to-speech"
   ],
   "description": "IBM Watson Speech to Text and Text to Speech are IBM's speech services, sold on IBM Cloud and deployable on-premises; IBM is headquartered in Armonk, New York, USA. Speech to Text offers large speech models and next-generation telephony and multimedia models with custom model training; Text to Speech offers neural voices. Lite (free), Plus and Premium plans are offered.",
   "docs_urls": [
@@ -13,7 +15,7 @@
   ],
   "headquarters": "US",
   "id": "ibm",
-  "last_synced": "2026-11-16",
+  "last_synced": "2026-11-30",
   "links": {
     "api_reference": "https://cloud.ibm.com/apidocs/speech-to-text",
     "docs": "https://cloud.ibm.com/docs/speech-to-text",
@@ -24,11 +26,13 @@
   "source": "api",
   "type": "both",
   "voices_source": {
-    "as_of": "2026-11-16",
+    "as_of": "2026-11-30",
     "method": "api",
     "urls": [
       "https://api.<region>.text-to-speech.watson.cloud.ibm.com/instances/<id>/v1/voices",
-      "https://api.<region>.speech-to-text.watson.cloud.ibm.com/instances/<id>/v1/models"
+      "https://api.<region>.speech-to-text.watson.cloud.ibm.com/instances/<id>/v1/models",
+      "https://huggingface.co/api/models?author=ibm-granite&pipeline_tag=automatic-speech-recognition",
+      "https://huggingface.co/api/models?author=ibm-granite&pipeline_tag=text-to-speech"
     ]
   },
   "website": "https://www.ibm.com/products/speech-to-text"

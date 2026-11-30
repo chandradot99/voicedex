@@ -214,6 +214,11 @@ class ProviderSyncer(ABC):
 
     provider_id: ClassVar[str]
     source: ClassVar[Literal["api", "docs", "mixed"]]
+    # A provider that sells an API and also publishes open weights lists both on one entry: scripts/sync.py runs the
+    # Hugging Face syncer for these orgs (same popularity bar as open-weights publishers) and appends its models.
+    open_weights_authors: ClassVar[list[str]] = []
+    open_weights_filter: ClassVar[str | None] = None    # keep only HF repo ids matching this regex (e.g. a family)
+    open_weights_exclude: ClassVar[str | None] = None   # drop HF repo ids matching this regex
 
     @abstractmethod
     async def sync(self) -> SyncResult:

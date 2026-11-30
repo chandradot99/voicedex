@@ -1,0 +1,170 @@
+[
+  {
+    "audio_formats": [
+      "pcm"
+    ],
+    "capabilities": [
+      "prosody_control",
+      "voice_cloning"
+    ],
+    "description": "SILMA TTS v2 English: low-latency streaming English text-to-speech.",
+    "first_seen": "2026-11-30",
+    "id": "silma-tts-v2-english",
+    "languages": [
+      "en"
+    ],
+    "latency": {
+      "as_of": "2026-11-30",
+      "conditions": "~170 ms time to first audio on the server for SILMA TTS v2.0; 280 ms end-to-end in the EU",
+      "metric": "time_to_first_audio",
+      "ms": 170.0,
+      "source_url": "https://silma.ai"
+    },
+    "max_text_chars": 1000,
+    "meta": {
+      "capability_notes": {
+        "pronunciation": "Account-level pronunciation overrides set in the dashboard (enable_server_pronunciation_overrides); STAG tags for phone numbers, emails and links.",
+        "prosody_control": "speech_rate 0.7-1.4 and creativity ('variance in speech prosody').",
+        "ssml": "Only the SSML <break time=…/> pause tag is supported (max 5 s), so ssml is not claimed.",
+        "voice_cloning": "Custom voices uploaded in the SILMA app (app.silma.ai/voices) are used via custom_audio_id + user_id on any synthesis request."
+      },
+      "deployment_region": "EU",
+      "docs_sources": [
+        "https://dev.silma.ai/apis/silma-tts-api-2/versions/d7a27b7e-ba8b-495a-a2a3-3cdf9c2b4be3",
+        "https://silma.ai"
+      ],
+      "speed_range": [
+        0.7,
+        1.4
+      ]
+    },
+    "name": "SILMA TTS v2 English",
+    "pricing": {
+      "as_of": "2026-11-30",
+      "price_usd": 2e-05,
+      "source_url": "https://api.silma.ai/openrouter/v1/models",
+      "unit": "character"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "api",
+      "urls": [
+        "https://api.silma.ai/openrouter/v1/models"
+      ]
+    },
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "audio_formats": [
+      "pcm"
+    ],
+    "capabilities": [
+      "prosody_control",
+      "voice_cloning"
+    ],
+    "description": "SILMA TTS v2 KSA: low-latency streaming Saudi-dialect Arabic text-to-speech.",
+    "first_seen": "2026-11-30",
+    "id": "silma-tts-v2-ksa",
+    "languages": [
+      "ar-SA"
+    ],
+    "latency": {
+      "as_of": "2026-11-30",
+      "conditions": "~170 ms time to first audio on the server for SILMA TTS v2.0; 280 ms end-to-end in the EU",
+      "metric": "time_to_first_audio",
+      "ms": 170.0,
+      "source_url": "https://silma.ai"
+    },
+    "max_text_chars": 1000,
+    "meta": {
+      "capability_notes": {
+        "pronunciation": "Account-level pronunciation overrides set in the dashboard (enable_server_pronunciation_overrides); STAG tags for phone numbers, emails and links.",
+        "prosody_control": "speech_rate 0.7-1.4 and creativity ('variance in speech prosody').",
+        "ssml": "Only the SSML <break time=…/> pause tag is supported (max 5 s), so ssml is not claimed.",
+        "voice_cloning": "Custom voices uploaded in the SILMA app (app.silma.ai/voices) are used via custom_audio_id + user_id on any synthesis request."
+      },
+      "deployment_region": "EU",
+      "docs_sources": [
+        "https://dev.silma.ai/apis/silma-tts-api-2/versions/d7a27b7e-ba8b-495a-a2a3-3cdf9c2b4be3",
+        "https://silma.ai"
+      ],
+      "speed_range": [
+        0.7,
+        1.4
+      ]
+    },
+    "name": "SILMA TTS v2 KSA",
+    "pricing": {
+      "as_of": "2026-11-30",
+      "price_usd": 2e-05,
+      "source_url": "https://api.silma.ai/openrouter/v1/models",
+      "unit": "character"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "api",
+      "urls": [
+        "https://api.silma.ai/openrouter/v1/models"
+      ]
+    },
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "audio_formats": [
+      "pcm"
+    ],
+    "capabilities": [
+      "prosody_control",
+      "voice_cloning"
+    ],
+    "description": "SILMA TTS v2 MSA: low-latency streaming Modern Standard Arabic text-to-speech, with or without tashkeel.",
+    "first_seen": "2026-11-30",
+    "id": "silma-tts-v2-msa",
+    "languages": [
+      "ar"
+    ],
+    "latency": {
+      "as_of": "2026-11-30",
+      "conditions": "~170 ms time to first audio on the server for SILMA TTS v2.0; 280 ms end-to-end in the EU",
+      "metric": "time_to_first_audio",
+      "ms": 170.0,
+      "source_url": "https://silma.ai"
+    },
+    "max_text_chars": 1000,
+    "meta": {
+      "capability_notes": {
+        "pronunciation": "Account-level pronunciation overrides set in the dashboard (enable_server_pronunciation_overrides); STAG tags for phone numbers, emails and links.",
+        "prosody_control": "speech_rate 0.7-1.4 and creativity ('variance in speech prosody').",
+        "ssml": "Only the SSML <break time=…/> pause tag is supported (max 5 s), so ssml is not claimed.",
+        "voice_cloning": "Custom voices uploaded in the SILMA app (app.silma.ai/voices) are used via custom_audio_id + user_id on any synthesis request."
+      },
+      "deployment_region": "EU",
+      "docs_sources": [
+        "https://dev.silma.ai/apis/silma-tts-api-2/versions/d7a27b7e-ba8b-495a-a2a3-3cdf9c2b4be3",
+        "https://silma.ai"
+      ],
+      "speed_range": [
+        0.7,
+        1.4
+      ]
+    },
+    "name": "SILMA TTS v2 MSA",
+    "pricing": {
+      "as_of": "2026-11-30",
+      "price_usd": 2e-05,
+      "source_url": "https://api.silma.ai/openrouter/v1/models",
+      "unit": "character"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "api",
+      "urls": [
+        "https://api.silma.ai/openrouter/v1/models"
+      ]
+    },
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  }
+]

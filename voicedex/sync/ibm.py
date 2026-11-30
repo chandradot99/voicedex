@@ -76,6 +76,7 @@ _GENDER_MAP = {"male": "male", "female": "female"}
 class IBMSyncer(ProviderSyncer):
     provider_id = "ibm"
     source = "api"
+    open_weights_authors = ["ibm-granite"]          # Granite Speech
 
     async def sync(self) -> SyncResult:
         tts_key = settings.ibm_tts_api_key

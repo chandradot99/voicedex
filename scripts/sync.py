@@ -26,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from voicedex.catalog.files import DEFAULT_DATA_DIR, read_provider_dir, write_provider_dir  # noqa: E402
 from voicedex.catalog.merge import GuardError, MergeReport, merge  # noqa: E402
 from voicedex.sync.cache import _models_path, _voices_path  # noqa: E402
+from voicedex.sync.huggingface import attach_open_weights  # noqa: E402
 from voicedex.sync.previews import drop_dead_previews  # noqa: E402
 from voicedex.sync.registry import BY_ID, REGISTRY, load_syncer  # noqa: E402
 
@@ -148,7 +149,8 @@ async def _sync_one(provider_id: str, entry, data_dir: Path, write: bool, allow_
                     check_samples: bool = True) -> bool:
     print("  Fetching…", end="", flush=True)
     try:
-        result = await load_syncer(provider_id).sync()
+        syncer = load_syncer(provider_id)
+        result = await attach_open_weights(syncer, await syncer.sync())
     except Exception as e:  # noqa: BLE001 — report any syncer failure and continue with the rest
         msg = str(e)
         print(f"\n  ✗ {type(e).__name__}: {msg.splitlines()[0] if msg else ''}")

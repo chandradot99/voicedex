@@ -1,0 +1,451 @@
+[
+  {
+    "capabilities": [
+      "transcription",
+      "translation"
+    ],
+    "description": "Palabra's simultaneous speech translation model, which translates while speech is still being recognized and voices the translation in short parts.",
+    "first_seen": "2026-11-30",
+    "id": "delta2",
+    "interfaces": [
+      "webrtc",
+      "websocket"
+    ],
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pt",
+      "ru"
+    ],
+    "meta": {
+      "api_param": "translations[].translation_model = \"delta2\"",
+      "not_supported_yet": [
+        "glossaries",
+        "voice timbre detection",
+        "speaker diarization"
+      ],
+      "note": "Delta2 translates between any two of its supported languages; it can't be mixed with other translation models in one task",
+      "target_variants": [
+        "es-eu",
+        "fr-eu",
+        "pt-la"
+      ]
+    },
+    "name": "Palabra Delta2",
+    "pricing": {
+      "as_of": "2026-11-30",
+      "notes": "Palabra publishes one S2S API rate ($0.04/min) and does not price Delta2 separately",
+      "price_usd": 0.04,
+      "source_url": "https://www.palabra.ai/pricing",
+      "unit": "minute"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "docs",
+      "urls": [
+        "https://platform.palabra.ai/docs",
+        "https://platform.palabra.ai/docs/speech-to-text/realtime-stt",
+        "https://www.palabra.ai/pricing",
+        "https://platform.palabra.ai/docs/text-to-speech/realtime-tts"
+      ]
+    },
+    "type": "sts",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "capabilities": [
+      "custom_vocabulary",
+      "language_detection",
+      "transcription",
+      "translation",
+      "voice_cloning"
+    ],
+    "description": "Palabra's end-to-end realtime speech-to-speech translation pipeline: it transcribes, translates and re-voices speech into one or more target languages.",
+    "first_seen": "2026-11-30",
+    "id": "speech-translation",
+    "interfaces": [
+      "webrtc",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "ar",
+      "az",
+      "be",
+      "bg",
+      "bn",
+      "bs",
+      "ca",
+      "cs",
+      "cy",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "et",
+      "eu",
+      "fa",
+      "fi",
+      "fil",
+      "fr",
+      "ga",
+      "gl",
+      "he",
+      "hi",
+      "hr",
+      "hu",
+      "hy",
+      "id",
+      "is",
+      "it",
+      "ja",
+      "kk",
+      "ko",
+      "lt",
+      "lv",
+      "mk",
+      "mn",
+      "mr",
+      "ms",
+      "mt",
+      "nl",
+      "no",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sk",
+      "sl",
+      "sr",
+      "sv",
+      "sw",
+      "ta",
+      "th",
+      "tr",
+      "ug",
+      "uk",
+      "ur",
+      "vi",
+      "yue",
+      "zh"
+    ],
+    "meta": {
+      "custom_vocabulary_note": "Recognition (hotword), validation and translation glossaries",
+      "input_sample_rate_range_hz": [
+        16000,
+        48000
+      ],
+      "note": "Default pipeline (no translation_model set); the docs name the product, not a model id",
+      "output_sample_rate_hz": 24000,
+      "source_languages": [
+        "ar",
+        "hy",
+        "eu",
+        "be",
+        "bn",
+        "bg",
+        "yue",
+        "ca",
+        "zh",
+        "hr",
+        "cs",
+        "da",
+        "nl",
+        "en",
+        "et",
+        "fil",
+        "fi",
+        "fr",
+        "gl",
+        "de",
+        "el",
+        "he",
+        "hi",
+        "hu",
+        "id",
+        "ga",
+        "it",
+        "ja",
+        "kk",
+        "ko",
+        "lv",
+        "lt",
+        "mk",
+        "ms",
+        "mt",
+        "mr",
+        "mn",
+        "no",
+        "fa",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sr",
+        "sk",
+        "sl",
+        "es",
+        "sw",
+        "sv",
+        "ta",
+        "th",
+        "tr",
+        "uk",
+        "ur",
+        "ug",
+        "vi",
+        "cy"
+      ],
+      "target_only_languages": [
+        "az",
+        "bs",
+        "is"
+      ],
+      "target_variants": [
+        "ar-egyptian",
+        "ar-gulf",
+        "ar-levantine",
+        "ar-maghrebi",
+        "ar-sa",
+        "ar-ae",
+        "en-gb",
+        "en-us",
+        "fr-ca",
+        "fr-eu",
+        "pt-br",
+        "pt-la",
+        "pt-eu",
+        "es-ar",
+        "es-ch",
+        "es-co",
+        "es-la",
+        "es-mx",
+        "es-eu",
+        "zh-hans",
+        "zh-hant"
+      ],
+      "voice_cloning_note": "Experimental: mimics the original speaker's voice after 10-20 seconds of speech",
+      "ws_input_formats": [
+        "opus",
+        "pcm_s16le",
+        "wav"
+      ],
+      "ws_output_formats": [
+        "pcm_s16le",
+        "zlib_pcm_s16le"
+      ]
+    },
+    "name": "Palabra Speech Translation",
+    "pricing": {
+      "as_of": "2026-11-30",
+      "notes": "S2S pay-as-you-go API rate; $50 free credits on sign-up",
+      "price_usd": 0.04,
+      "source_url": "https://www.palabra.ai/pricing",
+      "unit": "minute"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "docs",
+      "urls": [
+        "https://platform.palabra.ai/docs",
+        "https://platform.palabra.ai/docs/speech-to-text/realtime-stt",
+        "https://www.palabra.ai/pricing",
+        "https://platform.palabra.ai/docs/text-to-speech/realtime-tts"
+      ]
+    },
+    "type": "sts",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "audio_formats": [
+      "aac",
+      "alaw",
+      "flac",
+      "mp3",
+      "mulaw",
+      "ogg",
+      "pcm",
+      "wav",
+      "webm"
+    ],
+    "capabilities": [
+      "language_detection",
+      "translation"
+    ],
+    "description": "Palabra's realtime streaming transcription endpoint over WebSocket, with optional translation of the transcript into target languages.",
+    "first_seen": "2026-11-30",
+    "id": "realtime-stt",
+    "interfaces": [
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "meta": {
+      "endpoint": "wss://stream.palabra.ai/asr/v1/speech-to-text/stream",
+      "finalization_modes": [
+        "auto",
+        "manual"
+      ],
+      "input_encodings": [
+        "pcm_s16le",
+        "pcm_f32le",
+        "pcm_f32be",
+        "pcm_s32le",
+        "pcm_s32be",
+        "mulaw",
+        "alaw",
+        "webm",
+        "mp3",
+        "aac",
+        "ogg",
+        "flac",
+        "wav"
+      ],
+      "language_detection_note": "Automatic language detection operates in experimental mode",
+      "note": "The API has no model parameter; this record is the realtime STT product"
+    },
+    "name": "Palabra Realtime Speech-to-Text",
+    "pricing": {
+      "as_of": "2026-11-30",
+      "notes": "Pay-as-you-go API rate; $50 free credits on sign-up",
+      "price_usd": 0.002,
+      "source_url": "https://www.palabra.ai/pricing",
+      "unit": "minute"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "docs",
+      "urls": [
+        "https://platform.palabra.ai/docs",
+        "https://platform.palabra.ai/docs/speech-to-text/realtime-stt",
+        "https://www.palabra.ai/pricing",
+        "https://platform.palabra.ai/docs/text-to-speech/realtime-tts"
+      ]
+    },
+    "type": "stt",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "audio_formats": [
+      "mp3",
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "voice_cloning"
+    ],
+    "description": "Palabra's realtime WebSocket text-to-speech API with streaming text input, built-in voices and zero-shot voice cloning.",
+    "first_seen": "2026-11-30",
+    "id": "realtime-tts",
+    "interfaces": [
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "ar",
+      "zh",
+      "cs",
+      "da",
+      "nl",
+      "en",
+      "en-US",
+      "en-GB",
+      "fi",
+      "fr",
+      "fr-CA",
+      "de",
+      "el",
+      "he",
+      "hi",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sk",
+      "es",
+      "sv",
+      "tr",
+      "uk",
+      "vi"
+    ],
+    "max_text_chars": 4096,
+    "meta": {
+      "api_model_value": "auto",
+      "default_sample_rate_hz": 24000,
+      "default_voices": [
+        "default_low (male)",
+        "default_high (female)"
+      ],
+      "endpoints": {
+        "eu": "wss://stream.palabra.ai/tts-api/v1/text-to-speech/stream",
+        "us": "wss://stream.us.palabra.ai/tts-api/v1/text-to-speech/stream"
+      },
+      "language_variants": [
+        "ar-egyptian",
+        "ar-gulf",
+        "ar-levantine",
+        "ar-maghrebi",
+        "fr-eu",
+        "pt-eu",
+        "pt-la",
+        "es-eu",
+        "es-la"
+      ],
+      "max_text_chars_note": "4,096 Unicode code points per text message",
+      "note": "The model field takes 'auto' (best model for the language); docs name no other model ids",
+      "sample_rate_range_hz": [
+        8000,
+        48000
+      ],
+      "voice_cloning_extras": "deaccent_strength 0.0-1.0 reduces carried-over accent in cloned voices"
+    },
+    "name": "Palabra Realtime Text-to-Speech",
+    "pricing": {
+      "as_of": "2026-11-30",
+      "notes": "$0.009 per 1,000 characters, pay-as-you-go API rate; $50 free credits on sign-up",
+      "price_usd": 9e-06,
+      "source_url": "https://www.palabra.ai/pricing",
+      "unit": "character"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "docs",
+      "urls": [
+        "https://platform.palabra.ai/docs",
+        "https://platform.palabra.ai/docs/speech-to-text/realtime-stt",
+        "https://www.palabra.ai/pricing",
+        "https://platform.palabra.ai/docs/text-to-speech/realtime-tts"
+      ]
+    },
+    "regions": [
+      "eu",
+      "us"
+    ],
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  }
+]

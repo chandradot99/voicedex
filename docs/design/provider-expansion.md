@@ -140,6 +140,9 @@ and VibeVoice isn't sold there), **liquidai** (LFM3-Audio), **swivid** (F5-TTS, 
 Attach `open_weights` to existing providers: openai (Whisper), alibaba (Qwen3-ASR/TTS, CosyVoice, SenseVoice), mistral
 (Voxtral STT Apache-2.0; Voxtral TTS CC-BY-NC), fishaudio (s2-pro, research licence), meta (omniASR, Seamless, MMS),
 ibm (Granite Speech 5.0, #3 Open ASR), stepfun (Step-Audio 2), gradium (phonon), neuphonic (NeuTTS Air).
+Done 2026-11-30 via `ProviderSyncer.open_weights_authors`: alibaba (Qwen3-ASR/TTS), ibm (Granite Speech), meta
+(Seamless, MMS-1B; omniASR's weights are served from Meta's servers, so HF shows 0 downloads and it doesn't clear the
+repo bar).
 Retired orgs with live weights: coqui (XTTS-v2, CPML), resemble (Chatterbox), humeai (TADA).
 
 ### Retired records to add
@@ -171,6 +174,13 @@ Thai; below the bar), ivrit.ai (Hebrew; Whisper fine-tunes, below the bar), Meso
 ISSAI (Kazakh), Edge0 Audio8 / higurashi-ai Haru-4B (trending near-misses).
 Added 2026-11-20: Microsoft MAI Realtime 1 (azure sts; announced 2026-11-17, Foundry limited-access preview, no API
 model id, not billed until public preview; $0.01/min + reasoning $1/$5 per 1M tokens). Add when it has a model id.
+Added 2026-11-30 (targeted pass over names from LiveKit/Pipecat/Vapi integration lists and leaderboards): Nabrah (SA;
+Arabic STT/TTS with LiveKit plugin, but model ownership only claimed in a third-party article, not on its own site),
+Piper (OHF; rhasspy/piper 11.3k stars but archived 2025-08, successor piper1-gpl 6.5k stars — re-check when the
+successor clears 10k), China Telecom AI (on Artificial Analysis STT; not yet vetted), Lokutor live translation (STS,
+$0.055/min; add as a Lokutor sts model in a docs pass).
+Excluded 2026-11-30: ThunderPhone (orchestrator over third-party engines + margin), Sprag (hosts Qwen3-Omni/ASR/TTS;
+§6 candidate), Otter (meeting app; no speech API), Talkscriber (pivoted to an insurance co-pilot; no key path).
 Left the watchlist: Baidu, Krutrim, Vbee, Aivis (added); Kotoba (being acquired by ElevenLabs, announced 2026-11-17).
 **Coverage holes with no viable vendor found:** Nepal (Reverie covers ne), Indonesia (Prosa only), Persian (Iran is
 sanctioned; no API), Burmese, Khmer, Sinhala, LatAm independents. Filled 2026-11: Philippines (Proto), Mongolia (Chimege).
@@ -229,3 +239,10 @@ Kyutai/OmniVoice), Daglo (ActionPower), SK Telecom A.X TTS, T-Bank VoiceKit (+ T
 (NECTEC); 2Noise (ChatTTS, via per-org `extra_pipelines`); hosted-API models for KittenML and Maya Research (HF syncer
 now takes docs sections); Krutrim speech-to-speech translation. Vbee/Humelo STT not added (no evidence of own engine).
 Catalog: 125 live + 13 retired providers, 811 active models, 15,380 voices.
+
+## Status — 2026-11-30, targeted pass (branch `discover/2026-11-30`)
+
+Added 7 providers: palabra (GB; realtime speech translation, STT, TTS), lokutor (ES; STT, TTS), vakyam (IN; Indian-
+language TTS, INR), kalpa (US; TTS, enterprise), heygen (US; HeyGen Voice 1 TTS), silma (Arabic/English TTS; API
+syncer on its public model list), moonshine (US; open-weights on-device STT). Open weights attached to alibaba, ibm
+and meta. Watchlist and exclusions updated in §5.

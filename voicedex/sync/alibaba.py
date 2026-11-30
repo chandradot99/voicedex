@@ -16,6 +16,8 @@ _COMMON = [_B + "models", _B + "model-pricing", _B + "model-depreciation.md"]
 
 class AlibabaSyncer(DocsOnlySyncer):
     provider_id = "alibaba"
+    open_weights_authors = ["Qwen"]                 # Qwen3-ASR / Qwen3-TTS weights (also sold on Model Studio)
+    open_weights_exclude = r"ForcedAligner"         # text-audio alignment, not transcription
     stt_docs = _COMMON + [_B + "asr-model", _B + "qwen-asr-api-reference"]
     tts_docs = _COMMON + [_B + "tts-model", _B + "non-realtime-tts-user-guide"]
     sts_docs = _COMMON + [_B + "s2s-model", _B + "realtime", _B + "qwen-audio-realtime-user-guides"]
