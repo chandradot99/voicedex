@@ -1,0 +1,27 @@
+{
+  "access": "self_serve",
+  "compliance": [
+    "soc2",
+    "gdpr",
+    "hipaa"
+  ],
+  "description": "Palabra is a London-based company (86-90 Paul Street) that builds its own models for live speech translation, speech recognition and speech generation. Its API sells realtime speech-to-speech translation over WebRTC or WebSockets, plus standalone realtime speech-to-text and text-to-speech with zero-shot voice cloning. It also sells live translation for Zoom, Meet and Teams calls, events and broadcasts.",
+  "docs_urls": [
+    "https://platform.palabra.ai/docs",
+    "https://platform.palabra.ai/docs/speech-to-text/realtime-stt",
+    "https://www.palabra.ai/pricing",
+    "https://platform.palabra.ai/docs/text-to-speech/realtime-tts"
+  ],
+  "headquarters": "GB",
+  "id": "palabra",
+  "last_synced": "2026-11-30",
+  "links": {
+    "docs": "https://platform.palabra.ai/docs",
+    "pricing": "https://www.palabra.ai/pricing",
+    "status": "https://status.palabra.ai"
+  },
+  "name": "Palabra",
+  "source": "docs",
+  "type": "both",
+  "website": "https://www.palabra.ai"
+}
