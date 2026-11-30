@@ -1,0 +1,84 @@
+[
+  {
+    "audio_formats": [
+      "mp3",
+      "mulaw",
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "voice_cloning"
+    ],
+    "description": "Vakyam's production text-to-speech model for English and seven Indian languages.",
+    "first_seen": "2026-11-30",
+    "id": "raaga-v1",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "en-IN",
+      "hi-IN",
+      "ta-IN",
+      "te-IN",
+      "kn-IN",
+      "mr-IN",
+      "gu-IN",
+      "bn-IN"
+    ],
+    "max_text_chars": 3000,
+    "meta": {
+      "default_sample_rate_hz": 24000,
+      "speed_range": [
+        0.5,
+        2.0
+      ],
+      "voice_cloning_plan": "Growth plan only (custom vc_ voices)",
+      "websocket_input": "one complete sentence per message; partial/token streaming not supported"
+    },
+    "name": "Raaga V1",
+    "pricing": {
+      "as_of": "2026-11-30",
+      "currency": "INR",
+      "free_quota": {
+        "amount": 10000.0,
+        "period": "month",
+        "unit": "character"
+      },
+      "notes": "₹0.75 per 1,000 characters for extra credits, buyable on any plan including Free; plan variants are the effective rate of each monthly plan's included characters. Characters counted as Unicode code points. Billed in INR.",
+      "price": 0.00075,
+      "source_url": "https://docs.vakyam.ai/pricing",
+      "unit": "character",
+      "variants": [
+        {
+          "applies_to": "Developer plan (₹499.99/month, 7,50,000 characters included)",
+          "price": 0.00066665,
+          "unit": "character"
+        },
+        {
+          "applies_to": "Growth plan (₹4,999.99/month, 75,00,000 characters included)",
+          "price": 0.00066667,
+          "unit": "character"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "docs",
+      "urls": [
+        "https://docs.vakyam.ai",
+        "https://docs.vakyam.ai/concepts/voices-and-languages",
+        "https://vakyam.ai/pricing"
+      ]
+    },
+    "sample_rates_hz": [
+      8000,
+      16000,
+      24000,
+      48000
+    ],
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  }
+]
