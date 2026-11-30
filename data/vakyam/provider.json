@@ -8,6 +8,16 @@
   ],
   "headquarters": "IN",
   "id": "vakyam",
+  "integrations": [
+    {
+      "as_of": "2026-11-30",
+      "framework": "livekit",
+      "types": [
+        "tts"
+      ],
+      "url": "https://docs.livekit.io/agents/models/tts/vakyam/"
+    }
+  ],
   "last_synced": "2026-11-30",
   "links": {
     "api_reference": "https://docs.vakyam.ai/api-reference/speech",
