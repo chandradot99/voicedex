@@ -10,11 +10,11 @@
     "gender": "female",
     "id": "chloe",
     "meta": {
-      "also_usable_in": "higgs-realtime (audio.output.voice)"
+      "also_usable_in": "higgs-realtime (audio.output.voice)",
+      "preview_unavailable": "http 404"
     },
     "name": "Chloe",
-    "preview_url": "https://docs.boson.ai/public/audio/higgs-audio-tts-voices/Chloe_Adams_intro.mp3",
-    "updated_at": "2026-11-18"
+    "updated_at": "2026-11-30"
   },
   {
     "accent": "american",
@@ -27,11 +27,11 @@
     "gender": "female",
     "id": "eleanor",
     "meta": {
-      "also_usable_in": "higgs-realtime (audio.output.voice)"
+      "also_usable_in": "higgs-realtime (audio.output.voice)",
+      "preview_unavailable": "http 404"
     },
     "name": "Eleanor",
-    "preview_url": "https://docs.boson.ai/public/audio/higgs-audio-tts-voices/Eleanor_Reed_intro.mp3",
-    "updated_at": "2026-11-18"
+    "updated_at": "2026-11-30"
   },
   {
     "accent": "american",
@@ -44,11 +44,11 @@
     "gender": "male",
     "id": "jake",
     "meta": {
-      "also_usable_in": "higgs-realtime (audio.output.voice)"
+      "also_usable_in": "higgs-realtime (audio.output.voice)",
+      "preview_unavailable": "http 404"
     },
     "name": "Jake",
-    "preview_url": "https://docs.boson.ai/public/audio/higgs-audio-tts-voices/Jake_Rivers_intro.mp3",
-    "updated_at": "2026-11-18"
+    "updated_at": "2026-11-30"
   },
   {
     "accent": "american",
@@ -61,11 +61,11 @@
     "gender": "male",
     "id": "marcus",
     "meta": {
-      "also_usable_in": "higgs-realtime (audio.output.voice)"
+      "also_usable_in": "higgs-realtime (audio.output.voice)",
+      "preview_unavailable": "http 404"
     },
     "name": "Marcus",
-    "preview_url": "https://docs.boson.ai/public/audio/higgs-audio-tts-voices/Marcus_Webb_intro.mp3",
-    "updated_at": "2026-11-18"
+    "updated_at": "2026-11-30"
   },
   {
     "accent": "american",
@@ -78,11 +78,11 @@
     "gender": "female",
     "id": "nora",
     "meta": {
-      "also_usable_in": "higgs-realtime (audio.output.voice)"
+      "also_usable_in": "higgs-realtime (audio.output.voice)",
+      "preview_unavailable": "http 404"
     },
     "name": "Nora",
-    "preview_url": "https://docs.boson.ai/public/audio/higgs-audio-tts-voices/Nora_Vance_intro.mp3",
-    "updated_at": "2026-11-18"
+    "updated_at": "2026-11-30"
   },
   {
     "accent": "american",
@@ -95,10 +95,10 @@
     "gender": "male",
     "id": "oliver",
     "meta": {
-      "also_usable_in": "higgs-realtime (audio.output.voice)"
+      "also_usable_in": "higgs-realtime (audio.output.voice)",
+      "preview_unavailable": "http 404"
     },
     "name": "Oliver",
-    "preview_url": "https://docs.boson.ai/public/audio/higgs-audio-tts-voices/Oliver_Grant_intro.mp3",
-    "updated_at": "2026-11-18"
+    "updated_at": "2026-11-30"
   }
 ]
