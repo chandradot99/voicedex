@@ -2165,6 +2165,56 @@
     "updated_at": "2026-11-24"
   },
   {
+    "first_seen": "2026-11-30",
+    "id": "Qwen/Qwen3-ASR-0.6B",
+    "meta": {
+      "huggingface_repo": "Qwen/Qwen3-ASR-0.6B"
+    },
+    "name": "Qwen3-ASR-0.6B",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=Qwen&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=Qwen&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-01-28",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "first_seen": "2026-11-30",
+    "id": "Qwen/Qwen3-ASR-1.7B",
+    "meta": {
+      "huggingface_repo": "Qwen/Qwen3-ASR-1.7B"
+    },
+    "name": "Qwen3-ASR-1.7B",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=Qwen&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=Qwen&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-01-28",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-11-30"
+  },
+  {
     "audio_formats": [
       "aac",
       "amr",
@@ -3903,6 +3953,130 @@
     ],
     "type": "stt",
     "updated_at": "2026-11-25"
+  },
+  {
+    "first_seen": "2026-11-30",
+    "id": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "meta": {
+      "huggingface_repo": "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+    },
+    "name": "Qwen3-TTS-12Hz-0.6B-Base",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=Qwen&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=Qwen&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-01-21",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "first_seen": "2026-11-30",
+    "id": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "meta": {
+      "huggingface_repo": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice"
+    },
+    "name": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=Qwen&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=Qwen&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-01-21",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "first_seen": "2026-11-30",
+    "id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "meta": {
+      "huggingface_repo": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+    },
+    "name": "Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=Qwen&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=Qwen&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-01-21",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-11-30"
+  },
+  {
+    "first_seen": "2026-11-30",
+    "id": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "meta": {
+      "huggingface_repo": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+    },
+    "name": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+    },
+    "provenance": {
+      "as_of": "2026-11-30",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=Qwen&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=Qwen&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-01-21",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-11-30"
   },
   {
     "audio_formats": [
