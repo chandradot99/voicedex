@@ -11,7 +11,13 @@
   "docs_urls": [
     "https://docs.rime.ai/docs/models",
     "https://docs.rime.ai/docs/voices",
-    "https://www.rime.ai/pricing"
+    "https://www.rime.ai/pricing",
+    "https://docs.rime.ai/docs/speech-to-text",
+    "https://docs.rime.ai/docs/stt/recognition",
+    "https://docs.rime.ai/api-reference/stt/websockets",
+    "https://docs.rime.ai/docs/changelog",
+    "https://docs.rime.ai/docs/prism/overview",
+    "https://docs.rime.ai/api-reference/prism/websocket"
   ],
   "headquarters": "US",
   "id": "rime",
@@ -51,7 +57,7 @@
   },
   "name": "Rime AI",
   "source": "mixed",
-  "type": "tts",
+  "type": "both",
   "voices_source": {
     "as_of": "2026-12-06",
     "method": "api",

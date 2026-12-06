@@ -4,7 +4,8 @@ Rime AI sync script.
 Source: mixed
   - TTS voices: GET https://users.rime.ai/data/voices/voice_details.json (public, no auth)
   - TTS models: AI-parsed from docs (no /models endpoint)
-  - STT: not offered — stt_models=[]
+  - STT: AI-parsed from docs (Rime speech-to-text, WebSocket/gRPC; no /models endpoint)
+  - STS: AI-parsed from docs (Prism realtime speech-to-speech)
 
 Voice catalog is a static JSON file returning all 600+ voices at once (no pagination).
 
@@ -50,6 +51,31 @@ _DOCS_URLS = [
     "https://www.rime.ai/pricing",
 ]
 
+_STT_DOCS_URLS = [
+    "https://docs.rime.ai/docs/speech-to-text",
+    "https://docs.rime.ai/docs/stt/recognition",
+    "https://docs.rime.ai/api-reference/stt/websockets",
+    "https://docs.rime.ai/docs/changelog",
+    "https://www.rime.ai/pricing",
+]
+_STS_DOCS_URLS = [
+    "https://docs.rime.ai/docs/prism/overview",
+    "https://docs.rime.ai/api-reference/prism/websocket",
+    "https://docs.rime.ai/docs/changelog",
+    "https://www.rime.ai/pricing",
+]
+
+_STT_GUIDANCE = (
+    "Return every callable Rime speech-to-text model. If the API takes no model parameter, return one "
+    "endpoint-level record (id named after the product) with the endpoints in meta. Pricing is per minute "
+    "of audio on the pay-as-you-go plan; discounted subscription-plan rates go in variants."
+)
+_STS_GUIDANCE = (
+    "Return every callable Rime speech-to-speech (realtime voice agent) model, using the exact `model` "
+    "value the session reports. Pricing is per minute of call audio on the pay-as-you-go plan; "
+    "discounted subscription-plan rates go in variants."
+)
+
 _MODEL_GUIDANCE = (
     "Return every callable Rime TTS model id (exact `modelId` strings the API accepts). Models "
     "with an announced retirement date stay in, with eol_date and meta.replacement; exclude models "
@@ -83,7 +109,7 @@ class RimeSyncer(ProviderSyncer):
     source = "mixed"
 
     async def sync(self) -> SyncResult:
-        voices_data, (tts_models, notes) = await asyncio.gather(
+        voices_data, (tts_models, notes), (stt_models, _), (sts_models, _) = await asyncio.gather(
             self._fetch_voices(),
             parse_models_from_docs(
                 seed_urls=_DOCS_URLS,
@@ -91,23 +117,36 @@ class RimeSyncer(ProviderSyncer):
                 model_type="tts",
                 guidance=_MODEL_GUIDANCE,
             ),
+            parse_models_from_docs(
+                seed_urls=_STT_DOCS_URLS,
+                provider_id=self.provider_id,
+                model_type="stt",
+                guidance=_STT_GUIDANCE,
+            ),
+            parse_models_from_docs(
+                seed_urls=_STS_DOCS_URLS,
+                provider_id=self.provider_id,
+                model_type="sts",
+                guidance=_STS_GUIDANCE,
+            ),
         )
         tts_voices = self._parse_voices(voices_data, [m.model_id for m in tts_models])
 
         from_cache = isinstance(notes, dict) and notes.get("source") == "cache"
         sync_notes = (
-            f"{len(tts_voices)} voices. {len(tts_models)} TTS models (cache)."
+            f"{len(tts_voices)} voices. {len(tts_models)} TTS models (cache), "
             if from_cache else
-            f"{len(tts_voices)} voices. {len(tts_models)} TTS models."
-        )
+            f"{len(tts_voices)} voices. {len(tts_models)} TTS models, "
+        ) + f"{len(stt_models)} STT models, {len(sts_models)} STS models."
 
         return SyncResult(
-            stt_models=[],
+            stt_models=stt_models,
             tts_models=tts_models,
+            sts_models=sts_models,
             tts_voices=tts_voices,
             source=self.source,
             api_urls=[_VOICES_URL],
-            docs_urls=_DOCS_URLS,
+            docs_urls=list(dict.fromkeys(_DOCS_URLS + _STT_DOCS_URLS + _STS_DOCS_URLS)),
             notes=sync_notes,
         )
 

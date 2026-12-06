@@ -1,6 +1,196 @@
 [
   {
     "audio_formats": [
+      "pcm"
+    ],
+    "capabilities": [
+      "barge_in",
+      "function_calling",
+      "transcription",
+      "turn_detection"
+    ],
+    "description": "Realtime speech-to-speech voice-agent model that hears caller audio, handles turn-taking and interruptions, calls tools and replies in Rime voices.",
+    "first_seen": "2026-12-06",
+    "id": "prism",
+    "interfaces": [
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "api_region": "US East (us-east-2)",
+      "audio_io": "headerless PCM16 mono, 16 kHz in / 24 kHz out; no mu-law/G.711",
+      "context_window_tokens": 65536,
+      "docs_sources": [
+        "https://docs.rime.ai/docs/prism/overview",
+        "https://docs.rime.ai/api-reference/prism/websocket",
+        "https://docs.rime.ai/docs/changelog",
+        "https://www.rime.ai/pricing"
+      ],
+      "endpoint": "wss://prism.api.rime.ai/v1/realtime",
+      "half_duplex_at_launch": true,
+      "openai_realtime_compatible_events": true,
+      "published_response_time": "starts speaking ~0.57 s after the caller's turn ends, as measured on Artificial Analysis's speech-to-speech benchmark",
+      "voices": "Coda voices except marielle, plus aurora and brando; default astra"
+    },
+    "name": "Prism",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "Flex (pay-as-you-go) rate, metered per minute of call audio. Free plan includes $50 of usage/month across models. Enterprise volume pricing custom.",
+      "price_usd": 0.08,
+      "source_url": "https://www.rime.ai/pricing",
+      "unit": "minute",
+      "variants": [
+        {
+          "applies_to": "Scale plan ($100/month, 20% off)",
+          "price_usd": 0.064,
+          "unit": "minute"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.rime.ai/docs/models",
+        "https://docs.rime.ai/docs/voices",
+        "https://www.rime.ai/pricing",
+        "https://docs.rime.ai/docs/speech-to-text",
+        "https://docs.rime.ai/docs/stt/recognition",
+        "https://docs.rime.ai/api-reference/stt/websockets",
+        "https://docs.rime.ai/docs/changelog",
+        "https://docs.rime.ai/docs/prism/overview",
+        "https://docs.rime.ai/api-reference/prism/websocket"
+      ]
+    },
+    "regions": [
+      "us"
+    ],
+    "released_on": "2026-10-28",
+    "sample_rates_hz": [
+      16000,
+      24000
+    ],
+    "type": "sts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "pcm",
+      "wav"
+    ],
+    "batch": true,
+    "capabilities": [
+      "custom_vocabulary",
+      "language_detection"
+    ],
+    "description": "Streaming speech-to-text for voice agents in 13 languages, with partial and final transcripts, context terms and automatic language detection.",
+    "first_seen": "2026-12-06",
+    "id": "rime-stt",
+    "interfaces": [
+      "grpc",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "ar",
+      "nl",
+      "en",
+      "fr",
+      "de",
+      "hi",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "zh",
+      "pt",
+      "es"
+    ],
+    "max_audio_seconds": 524,
+    "meta": {
+      "docs_sources": [
+        "https://docs.rime.ai/docs/speech-to-text",
+        "https://docs.rime.ai/docs/stt/recognition",
+        "https://docs.rime.ai/api-reference/stt/websockets",
+        "https://docs.rime.ai/docs/changelog",
+        "https://www.rime.ai/pricing"
+      ],
+      "endpoints": [
+        "wss://stt.api.rime.ai/ws",
+        "stt.api.rime.ai:443 (gRPC rime.SpeechToText)"
+      ],
+      "max_stream_mib": 16,
+      "modes": [
+        "written",
+        "verbatim",
+        "tagged"
+      ],
+      "no_model_parameter": true,
+      "not_offered": [
+        "end-of-speech detection",
+        "word timestamps",
+        "confidence scores",
+        "speaker labels"
+      ],
+      "sdk_sample_rates_hz": [
+        8000,
+        16000,
+        24000,
+        48000
+      ],
+      "stream_deadline_seconds": 120,
+      "tagged_mode_languages": [
+        "nl",
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "whole_file": "WAV up to 16 MiB and 524 s via gRPC Transcribe / SDK transcribe"
+    },
+    "name": "Rime Speech-to-Text",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "Flex (pay-as-you-go) rate per minute (launch offer 'Free until Nov 19' has ended). Free plan includes $50 of usage/month across models.",
+      "price_usd": 0.002,
+      "source_url": "https://www.rime.ai/pricing",
+      "unit": "minute",
+      "variants": [
+        {
+          "applies_to": "Scale plan ($100/month, 20% off)",
+          "price_usd": 0.0016,
+          "unit": "minute"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.rime.ai/docs/models",
+        "https://docs.rime.ai/docs/voices",
+        "https://www.rime.ai/pricing",
+        "https://docs.rime.ai/docs/speech-to-text",
+        "https://docs.rime.ai/docs/stt/recognition",
+        "https://docs.rime.ai/api-reference/stt/websockets",
+        "https://docs.rime.ai/docs/changelog",
+        "https://docs.rime.ai/docs/prism/overview",
+        "https://docs.rime.ai/api-reference/prism/websocket"
+      ]
+    },
+    "released_on": "2026-10-20",
+    "sample_rates_hz": [
+      16000
+    ],
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
       "mp3",
       "mulaw",
       "ogg",
