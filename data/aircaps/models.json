@@ -1,0 +1,146 @@
+[
+  {
+    "batch": true,
+    "capabilities": [
+      "custom_vocabulary",
+      "punctuation",
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "AirCaps' batch transcription model for recorded audio, with speaker labels, word timestamps, utterances and SRT/VTT subtitles.",
+    "first_seen": "2026-12-06",
+    "id": "a5s-async-v1",
+    "interfaces": [
+      "http"
+    ],
+    "is_default": true,
+    "languages": [
+      "en",
+      "es",
+      "fr",
+      "de",
+      "pt",
+      "hi",
+      "ja",
+      "ko",
+      "zh"
+    ],
+    "max_audio_seconds": 10800,
+    "meta": {
+      "capability_notes": {
+        "custom_vocabulary": "key terms, English only, up to 60 per transcript"
+      },
+      "detected_languages": "reports the languages heard for English and untagged audio; no automatic language selection",
+      "input": "any audio format ffmpeg can read, 0.1 s to 3 h",
+      "lyrics_mode": "approved accounts only",
+      "openai_compatible": true,
+      "regional_english": [
+        "en-US",
+        "en-GB",
+        "en-AU",
+        "en-CA",
+        "en-IN",
+        "en-IE",
+        "en-NZ",
+        "en-ZA",
+        "en-SG",
+        "en-PH",
+        "en-HK",
+        "en-NG",
+        "en-KE"
+      ],
+      "smart_format": "optional written forms for numbers, money, dates, times"
+    },
+    "name": "A5S Async v1",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "free_quota": {
+        "amount": 5.0,
+        "period": "once",
+        "unit": "hour"
+      },
+      "notes": "Pay-as-you-go prepaid credits (from $5), no subscription; billed per millisecond of audio. Speaker labels and names from enrolled voices included. 5 free hours per account, shared across all models. Volume pricing from 10,000 h/month via sales.",
+      "price_usd": 0.18,
+      "source_url": "https://aircaps.ai/pricing",
+      "unit": "hour"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://aircaps.ai/docs/models.md",
+        "https://aircaps.ai/docs/guides/live-1.md",
+        "https://aircaps.ai/docs/guides/async-transcription.md",
+        "https://aircaps.ai/pricing"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "recorded audio and speaker-labelled transcripts",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "pcm"
+    ],
+    "description": "AirCaps' low-latency realtime English speech-to-text model for voice agents, with end-of-turn detection.",
+    "first_seen": "2026-12-06",
+    "id": "aircaps-live-1",
+    "interfaces": [
+      "websocket"
+    ],
+    "languages": [
+      "en"
+    ],
+    "latency": {
+      "as_of": "2026-12-06",
+      "conditions": "end of speech (finalize) to final transcript; 9,205 clips streamed in real time from one machine in AWS us-east-2 (52 ms at p95)",
+      "metric": "transcript_latency",
+      "ms": 38.0,
+      "qualifier": "median",
+      "source_url": "https://aircaps.ai/research/aircaps-live-1-the-fastest-most-accurate-speech-to-text-for-voice-agents"
+    },
+    "meta": {
+      "background_suppression": true,
+      "encoding": "pcm_s16le mono 16 kHz",
+      "end_of_turn": "client finalize or model-detected end_of_turn (min_latency / balanced / max_accuracy presets)",
+      "not_supported": [
+        "key terms",
+        "speaker labels",
+        "speaker names"
+      ],
+      "session_limit_seconds": 3600
+    },
+    "name": "AirCaps Live 1",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "free_quota": {
+        "amount": 5.0,
+        "period": "once",
+        "unit": "hour"
+      },
+      "notes": "Pay-as-you-go prepaid credits, no subscription; billed per millisecond of audio streamed. 5 free hours per account, shared across all models. One concurrent session by default.",
+      "price_usd": 0.2,
+      "source_url": "https://aircaps.ai/pricing",
+      "unit": "hour"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://aircaps.ai/docs/models.md",
+        "https://aircaps.ai/docs/guides/live-1.md",
+        "https://aircaps.ai/docs/guides/async-transcription.md",
+        "https://aircaps.ai/pricing"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "voice agents",
+    "sample_rates_hz": [
+      16000
+    ],
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  }
+]

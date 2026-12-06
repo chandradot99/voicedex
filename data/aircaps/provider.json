@@ -1,0 +1,22 @@
+{
+  "access": "self_serve",
+  "description": "AirCaps, Inc. is a San Francisco company that builds its own speech recognition models. Its API sells batch transcription with speaker labels in nine languages, realtime English speech-to-text for voice agents, speaker identification and speaker diarization, billed per audio hour from prepaid credits. Private-cloud, on-premise and on-device deployments are sold to volume customers.",
+  "docs_urls": [
+    "https://aircaps.ai/docs/models.md",
+    "https://aircaps.ai/docs/guides/live-1.md",
+    "https://aircaps.ai/docs/guides/async-transcription.md",
+    "https://aircaps.ai/pricing"
+  ],
+  "headquarters": "US",
+  "id": "aircaps",
+  "last_synced": "2026-12-06",
+  "links": {
+    "api_reference": "https://aircaps.ai/docs/api-reference/overview",
+    "docs": "https://aircaps.ai/docs",
+    "pricing": "https://aircaps.ai/pricing"
+  },
+  "name": "AirCaps",
+  "source": "docs",
+  "type": "stt",
+  "website": "https://aircaps.ai"
+}
