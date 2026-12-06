@@ -7,6 +7,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "abbie",
@@ -20,7 +21,7 @@
       "flagship": false
     },
     "name": "Abbie",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -155,7 +156,6 @@
   {
     "category": "premade",
     "compatible_models": [
-      "mist",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -171,7 +171,7 @@
       "flagship": false
     },
     "name": "Alexis",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   },
   {
     "accent": "american",
@@ -203,6 +203,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "allison",
@@ -216,7 +217,7 @@
       "flagship": false
     },
     "name": "Allison",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -229,6 +230,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "ally",
@@ -242,7 +244,7 @@
       "flagship": false
     },
     "name": "Ally",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -294,7 +296,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -310,7 +311,7 @@
       "flagship": false
     },
     "name": "Alois",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -323,6 +324,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "alona",
@@ -336,7 +338,7 @@
       "flagship": false
     },
     "name": "Alona",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -368,8 +370,6 @@
     "category": "premade",
     "compatible_models": [
       "coda",
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -385,7 +385,7 @@
       "flagship": false
     },
     "name": "Alpine",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   },
   {
     "age": "adult",
@@ -412,7 +412,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -428,7 +427,7 @@
       "flagship": false
     },
     "name": "Amalia",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -483,6 +482,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "amber",
@@ -496,7 +496,7 @@
       "flagship": false
     },
     "name": "Amber",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -506,9 +506,7 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "coda",
-      "mist",
-      "mistv2"
+      "coda"
     ],
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -523,7 +521,7 @@
       "flagship": false
     },
     "name": "Ana",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -579,6 +577,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "antoine",
@@ -592,7 +591,7 @@
       "flagship": false
     },
     "name": "Antoine",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -649,6 +648,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "armon",
@@ -662,7 +662,7 @@
       "flagship": false
     },
     "name": "Armon",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "narration"
     ]
@@ -695,7 +695,6 @@
     "category": "premade",
     "compatible_models": [
       "coda",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -711,7 +710,7 @@
       "flagship": true
     },
     "name": "Astra",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational",
       "customer support",
@@ -1023,8 +1022,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -1040,7 +1037,7 @@
       "flagship": false
     },
     "name": "Bayou",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -1096,6 +1093,7 @@
     "compatible_models": [
       "mist"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "benjamin",
@@ -1109,7 +1107,7 @@
       "flagship": false
     },
     "name": "Benjamin",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   },
   {
     "accent": "american",
@@ -1204,8 +1202,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -1221,7 +1217,7 @@
       "flagship": false
     },
     "name": "Blaze",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -1231,8 +1227,6 @@
     "category": "premade",
     "compatible_models": [
       "coda",
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -1249,7 +1243,7 @@
       "flagship": false
     },
     "name": "Blossom",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   },
   {
     "accent": "american",
@@ -1321,8 +1315,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -1338,7 +1330,7 @@
       "flagship": false
     },
     "name": "Boulder",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -1348,8 +1340,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -1365,7 +1355,7 @@
       "flagship": false
     },
     "name": "Breeze",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -1378,6 +1368,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "brenda",
@@ -1391,7 +1382,7 @@
       "flagship": false
     },
     "name": "Brenda",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "narration"
     ]
@@ -1447,6 +1438,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "brittany",
@@ -1460,7 +1452,7 @@
       "flagship": false
     },
     "name": "Brittany",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -1492,8 +1484,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -1509,7 +1499,7 @@
       "flagship": false
     },
     "name": "Brook",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -1565,6 +1555,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "carol",
@@ -1578,7 +1569,7 @@
       "flagship": false
     },
     "name": "Carol",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "narration"
     ]
@@ -1631,8 +1622,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -1648,7 +1637,7 @@
       "flagship": false
     },
     "name": "Cedar",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -2003,6 +1992,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "colin",
@@ -2016,7 +2006,7 @@
       "flagship": false
     },
     "name": "Colin",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -2071,6 +2061,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "courtney",
@@ -2084,7 +2075,7 @@
       "flagship": false
     },
     "name": "Courtney",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -2094,8 +2085,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -2111,7 +2100,7 @@
       "flagship": true
     },
     "name": "Cove",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -2123,6 +2112,7 @@
     "compatible_models": [
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "cove_extra",
@@ -2136,7 +2126,7 @@
       "flagship": false
     },
     "name": "Cove Extra",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -2146,8 +2136,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -2163,7 +2151,7 @@
       "flagship": false
     },
     "name": "Creek",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -2259,8 +2247,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -2276,7 +2262,7 @@
       "flagship": false
     },
     "name": "Dew",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -2285,7 +2271,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -2301,7 +2286,7 @@
       "flagship": false
     },
     "name": "Diego",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "narration"
     ]
@@ -2331,7 +2316,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -2347,7 +2331,7 @@
       "flagship": false
     },
     "name": "Dolores",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support",
       "conversational"
@@ -2448,6 +2432,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "elena",
@@ -2461,7 +2446,7 @@
       "flagship": false
     },
     "name": "Elena",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -2496,6 +2481,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "elliot",
@@ -2509,7 +2495,7 @@
       "flagship": false
     },
     "name": "Elliot",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -2541,8 +2527,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -2558,7 +2542,7 @@
       "flagship": false
     },
     "name": "Ember",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -2675,8 +2659,7 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "coda",
-      "mistv2"
+      "coda"
     ],
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -2691,7 +2674,7 @@
       "flagship": false
     },
     "name": "Eucalyptus",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   },
   {
     "accent": "american",
@@ -2701,6 +2684,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "eva",
@@ -2714,7 +2698,7 @@
       "flagship": false
     },
     "name": "Eva",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -2855,8 +2839,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -2872,7 +2854,7 @@
       "flagship": false
     },
     "name": "Falcon",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -2990,8 +2972,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -3007,7 +2987,7 @@
       "flagship": false
     },
     "name": "Fjord",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -3081,8 +3061,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -3098,7 +3076,7 @@
       "flagship": false
     },
     "name": "Flower",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -3153,6 +3131,7 @@
     "compatible_models": [
       "mist"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "frank",
@@ -3166,7 +3145,7 @@
       "flagship": false
     },
     "name": "Frank",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   },
   {
     "age": "adult",
@@ -3215,7 +3194,6 @@
     "category": "premade",
     "compatible_models": [
       "coda",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -3232,7 +3210,7 @@
       "flagship": false
     },
     "name": "Frieda",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   },
   {
     "age": "adult",
@@ -3283,6 +3261,7 @@
     "compatible_models": [
       "mist"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "gabriela",
@@ -3296,7 +3275,7 @@
       "flagship": false
     },
     "name": "Gabriela",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   },
   {
     "age": "adult",
@@ -3327,6 +3306,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "geoff",
@@ -3340,7 +3320,7 @@
       "flagship": false
     },
     "name": "Geoff",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "narration"
     ]
@@ -3353,6 +3333,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "gerald",
@@ -3366,7 +3347,7 @@
       "flagship": false
     },
     "name": "Gerald",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -3398,8 +3379,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -3415,7 +3394,7 @@
       "flagship": false
     },
     "name": "Glacier",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -3469,8 +3448,6 @@
     "age": "elder",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -3486,7 +3463,7 @@
       "flagship": false
     },
     "name": "Granite",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -3560,8 +3537,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -3577,7 +3552,7 @@
       "flagship": false
     },
     "name": "Grove",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -3587,8 +3562,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -3604,7 +3577,7 @@
       "flagship": false
     },
     "name": "Gulch",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -3617,6 +3590,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "gypsum",
@@ -3630,7 +3604,7 @@
       "flagship": false
     },
     "name": "Gypsum",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -3643,6 +3617,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "hank",
@@ -3656,7 +3631,7 @@
       "flagship": false
     },
     "name": "Hank",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -3730,8 +3705,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -3747,7 +3720,7 @@
       "flagship": false
     },
     "name": "Hawk",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -3760,6 +3733,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "helen",
@@ -3773,7 +3747,7 @@
       "flagship": false
     },
     "name": "Helen",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -3851,6 +3825,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "hera",
@@ -3864,7 +3839,7 @@
       "flagship": false
     },
     "name": "Hera",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -4004,8 +3979,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -4021,7 +3994,7 @@
       "flagship": false
     },
     "name": "Iris",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -4031,8 +4004,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -4048,7 +4019,7 @@
       "flagship": false
     },
     "name": "Ironwood",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -4057,7 +4028,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -4073,7 +4043,7 @@
       "flagship": true
     },
     "name": "Isa",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -4150,6 +4120,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "jen",
@@ -4163,7 +4134,7 @@
       "flagship": false
     },
     "name": "Jen",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -4220,6 +4191,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "joe",
@@ -4233,7 +4205,7 @@
       "flagship": false
     },
     "name": "Joe",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "narration"
     ]
@@ -4243,15 +4215,14 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "jose",
     "languages": [
-      "es",
-      "en"
+      "en",
+      "es"
     ],
     "meta": {
       "country": "US",
@@ -4260,7 +4231,7 @@
       "flagship": false
     },
     "name": "Jose",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   },
   {
     "accent": "american",
@@ -4270,6 +4241,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "joy",
@@ -4283,7 +4255,7 @@
       "flagship": false
     },
     "name": "Joy",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -4318,6 +4290,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "juan",
@@ -4331,7 +4304,7 @@
       "flagship": false
     },
     "name": "Juan",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -4340,7 +4313,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -4356,7 +4328,7 @@
       "flagship": false
     },
     "name": "Juliette",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational",
       "customer support"
@@ -4367,8 +4339,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -4384,7 +4354,7 @@
       "flagship": false
     },
     "name": "Jungle",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -4415,7 +4385,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -4431,7 +4400,7 @@
       "flagship": false
     },
     "name": "Karolina",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -4441,7 +4410,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -4457,7 +4425,7 @@
       "flagship": false
     },
     "name": "Karst",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -4492,6 +4460,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "kendra",
@@ -4505,7 +4474,7 @@
       "flagship": false
     },
     "name": "Kendra",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -4518,6 +4487,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "kendrick",
@@ -4531,7 +4501,7 @@
       "flagship": false
     },
     "name": "Kendrick",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -4544,6 +4514,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "kenneth",
@@ -4557,7 +4528,7 @@
       "flagship": false
     },
     "name": "Kenneth",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -4570,6 +4541,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "kevin",
@@ -4583,7 +4555,7 @@
       "flagship": false
     },
     "name": "Kevin",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -4657,7 +4629,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -4673,7 +4644,7 @@
       "flagship": false
     },
     "name": "Klaus",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -4686,6 +4657,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "kris",
@@ -4699,7 +4671,7 @@
       "flagship": false
     },
     "name": "Kris",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -4730,8 +4702,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -4747,7 +4717,7 @@
       "flagship": true
     },
     "name": "Lagoon",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -4952,6 +4922,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "linda",
@@ -4965,7 +4936,7 @@
       "flagship": false
     },
     "name": "Linda",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -5040,8 +5011,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -5057,7 +5026,7 @@
       "flagship": false
     },
     "name": "Loquat",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -5088,8 +5057,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -5105,7 +5072,7 @@
       "flagship": false
     },
     "name": "Lotus",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -5115,7 +5082,6 @@
     "category": "premade",
     "compatible_models": [
       "coda",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -5132,7 +5098,7 @@
       "flagship": false
     },
     "name": "Lucia",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "narration"
     ]
@@ -5295,9 +5261,7 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "coda",
-      "mist",
-      "mistv2"
+      "coda"
     ],
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -5312,7 +5276,7 @@
       "flagship": false
     },
     "name": "Madison",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -5367,6 +5331,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "marge",
@@ -5380,7 +5345,7 @@
       "flagship": false
     },
     "name": "Marge",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -5389,7 +5354,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -5405,7 +5369,7 @@
       "flagship": false
     },
     "name": "Marguerite",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -5414,7 +5378,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -5431,7 +5394,7 @@
       "flagship": true
     },
     "name": "Mari",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational",
       "customer support"
@@ -5487,6 +5450,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "marina",
@@ -5500,7 +5464,7 @@
       "flagship": false
     },
     "name": "Marina",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -5513,6 +5477,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "marissa",
@@ -5526,7 +5491,7 @@
       "flagship": false
     },
     "name": "Marissa",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -5535,8 +5500,7 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "coda",
-      "mistv2"
+      "coda"
     ],
     "first_seen": "2026-11-16",
     "gender": "male",
@@ -5551,15 +5515,13 @@
       "flagship": true
     },
     "name": "Marlu",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   },
   {
     "accent": "american",
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -5575,7 +5537,7 @@
       "flagship": false
     },
     "name": "Marsh",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -5588,6 +5550,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "marta",
@@ -5601,7 +5564,7 @@
       "flagship": false
     },
     "name": "Marta",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -5632,7 +5595,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -5648,7 +5610,7 @@
       "flagship": false
     },
     "name": "Mateo",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "narration"
     ]
@@ -5678,7 +5640,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -5694,7 +5655,7 @@
       "flagship": false
     },
     "name": "Maximilian",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   },
   {
     "accent": "british",
@@ -5704,6 +5665,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "maya",
@@ -5717,7 +5679,7 @@
       "flagship": false
     },
     "name": "Maya",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -5834,8 +5796,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -5851,7 +5811,7 @@
       "flagship": false
     },
     "name": "Mesa",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -5863,6 +5823,7 @@
     "compatible_models": [
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "mesa_extra",
@@ -5876,7 +5837,7 @@
       "flagship": true
     },
     "name": "Mesa Extra",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -5972,8 +5933,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -5989,7 +5948,7 @@
       "flagship": true
     },
     "name": "Moon",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -6042,8 +6001,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -6059,7 +6016,7 @@
       "flagship": true
     },
     "name": "Moraine",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -6285,6 +6242,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "nicholas",
@@ -6298,7 +6256,7 @@
       "flagship": false
     },
     "name": "Nicholas",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -6459,6 +6417,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "nyles",
@@ -6472,7 +6431,7 @@
       "flagship": false
     },
     "name": "Nyles",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -6676,7 +6635,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -6693,7 +6651,7 @@
       "flagship": false
     },
     "name": "Pablo",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -6789,8 +6747,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -6806,7 +6762,7 @@
       "flagship": true
     },
     "name": "Peak",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -6816,8 +6772,6 @@
     "age": "elder",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -6833,7 +6787,7 @@
       "flagship": false
     },
     "name": "Pearl",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -6865,8 +6819,6 @@
     "category": "premade",
     "compatible_models": [
       "coda",
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -6882,7 +6834,7 @@
       "flagship": false
     },
     "name": "Petal",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   },
   {
     "accent": "american",
@@ -6892,6 +6844,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "phil",
@@ -6905,7 +6858,7 @@
       "flagship": false
     },
     "name": "Phil",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -7240,8 +7193,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -7257,7 +7208,7 @@
       "flagship": false
     },
     "name": "Rain",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -7267,8 +7218,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -7284,7 +7233,7 @@
       "flagship": false
     },
     "name": "Rainforest",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -7318,6 +7267,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "reba",
@@ -7331,7 +7281,7 @@
       "flagship": false
     },
     "name": "Reba",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -7407,6 +7357,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "rex",
@@ -7420,7 +7371,7 @@
       "flagship": false
     },
     "name": "Rex",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -7433,6 +7384,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "rick",
@@ -7446,7 +7398,7 @@
       "flagship": false
     },
     "name": "Rick",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -7480,6 +7432,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "ritu",
@@ -7493,7 +7446,7 @@
       "flagship": false
     },
     "name": "Ritu",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -7524,8 +7477,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -7541,7 +7492,7 @@
       "flagship": false
     },
     "name": "River",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -7554,6 +7505,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "rob",
@@ -7567,7 +7519,7 @@
       "flagship": false
     },
     "name": "Rob",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -7580,6 +7532,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "rodney",
@@ -7593,7 +7546,7 @@
       "flagship": false
     },
     "name": "Rodney",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -7628,6 +7581,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "rohan",
@@ -7641,7 +7595,7 @@
       "flagship": false
     },
     "name": "Rohan",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -7761,6 +7715,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "rosco",
@@ -7774,7 +7729,7 @@
       "flagship": false
     },
     "name": "Rosco",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -7849,7 +7804,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -7865,7 +7819,7 @@
       "flagship": false
     },
     "name": "Runton",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -7986,6 +7940,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "samantha",
@@ -7999,7 +7954,7 @@
       "flagship": false
     },
     "name": "Samantha",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "narration"
     ]
@@ -8034,6 +7989,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "sandy",
@@ -8047,7 +8003,7 @@
       "flagship": false
     },
     "name": "Sandy",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -8124,6 +8080,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "selena",
@@ -8137,7 +8094,7 @@
       "flagship": false
     },
     "name": "Selena",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -8214,6 +8171,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "seth",
@@ -8227,7 +8185,7 @@
       "flagship": false
     },
     "name": "Seth",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -8240,6 +8198,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "sharon",
@@ -8253,7 +8212,7 @@
       "flagship": false
     },
     "name": "Sharon",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -8262,7 +8221,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -8278,7 +8236,7 @@
       "flagship": false
     },
     "name": "Simone",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational",
       "customer support"
@@ -8334,7 +8292,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -8350,7 +8307,7 @@
       "flagship": false
     },
     "name": "Sofia",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -8529,8 +8486,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -8546,7 +8501,7 @@
       "flagship": false
     },
     "name": "Spore",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -8581,6 +8536,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "stan",
@@ -8594,7 +8550,7 @@
       "flagship": false
     },
     "name": "Stan",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -8626,8 +8582,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -8643,7 +8597,7 @@
       "flagship": false
     },
     "name": "Steppe",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -8653,8 +8607,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -8670,7 +8622,7 @@
       "flagship": false
     },
     "name": "Stone",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -8680,8 +8632,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -8697,7 +8647,7 @@
       "flagship": false
     },
     "name": "Storm",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -8707,8 +8657,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -8724,7 +8672,7 @@
       "flagship": false
     },
     "name": "Stream",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -8756,8 +8704,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -8773,7 +8719,7 @@
       "flagship": true
     },
     "name": "Summit",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -8848,8 +8794,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -8865,7 +8809,7 @@
       "flagship": true
     },
     "name": "Talon",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -8877,6 +8821,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "tamra",
@@ -8890,7 +8835,7 @@
       "flagship": false
     },
     "name": "Tamra",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "narration"
     ]
@@ -8903,6 +8848,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "tanya",
@@ -8916,7 +8862,7 @@
       "flagship": false
     },
     "name": "Tanya",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -9034,8 +8980,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -9051,7 +8995,7 @@
       "flagship": true
     },
     "name": "Thunder",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -9064,6 +9008,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "tibur",
@@ -9077,7 +9022,7 @@
       "flagship": false
     },
     "name": "Tibur",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -9112,6 +9057,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "tj",
@@ -9125,7 +9071,7 @@
       "flagship": false
     },
     "name": "Tj",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -9243,8 +9189,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -9260,7 +9204,7 @@
       "flagship": true
     },
     "name": "Tundra",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -9273,6 +9217,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "tyler",
@@ -9286,7 +9231,7 @@
       "flagship": false
     },
     "name": "Tyler",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -9556,8 +9501,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -9573,7 +9516,7 @@
       "flagship": false
     },
     "name": "Violet",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -9607,6 +9550,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "viv",
@@ -9620,7 +9564,7 @@
       "flagship": false
     },
     "name": "Viv",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -9718,8 +9662,6 @@
     "age": "young_adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -9735,7 +9677,7 @@
       "flagship": true
     },
     "name": "Wildflower",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -9767,8 +9709,6 @@
     "category": "premade",
     "compatible_models": [
       "coda",
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -9784,7 +9724,7 @@
       "flagship": false
     },
     "name": "Willow",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -9794,8 +9734,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -9811,7 +9749,7 @@
       "flagship": false
     },
     "name": "Wolf",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "customer support"
     ]
@@ -9909,6 +9847,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "yadira",
@@ -9922,7 +9861,7 @@
       "flagship": false
     },
     "name": "Yadira",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]
@@ -10148,6 +10087,7 @@
       "mist",
       "mistv2"
     ],
+    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "zest",
@@ -10161,7 +10101,7 @@
       "flagship": false
     },
     "name": "Zest",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "general"
     ]
@@ -10171,8 +10111,6 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
-      "mist",
-      "mistv2",
       "mistv3"
     ],
     "first_seen": "2026-11-16",
@@ -10188,6 +10126,6 @@
       "flagship": false
     },
     "name": "Zion",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-06"
   }
 ]

@@ -42,7 +42,7 @@
       "url": "https://docs.vapi.ai/providers/voice/rimeai"
     }
   ],
-  "last_synced": "2026-11-16",
+  "last_synced": "2026-12-06",
   "links": {
     "api_reference": "https://docs.rime.ai/api-reference",
     "docs": "https://docs.rime.ai/docs/introduction",
@@ -53,7 +53,7 @@
   "source": "mixed",
   "type": "tts",
   "voices_source": {
-    "as_of": "2026-11-16",
+    "as_of": "2026-12-06",
     "method": "api",
     "urls": [
       "https://users.rime.ai/data/voices/voice_details.json"

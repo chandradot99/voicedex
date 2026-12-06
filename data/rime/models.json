@@ -63,11 +63,6 @@
         "https://docs.rime.ai/docs/models"
       ],
       "on_prem": true,
-      "replaces": [
-        "arcana",
-        "arcanav2",
-        "arcanav3"
-      ],
       "sampling_rate_note": "samplingRate accepts any positive rate; default 24000, 8000 for telephony",
       "speed_control": "timeScaleFactor 0.4-2.5",
       "spell_function": true,
@@ -100,7 +95,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://docs.rime.ai/docs/models",
@@ -116,13 +111,15 @@
       24000
     ],
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
   },
   {
+    "deprecated_at": "2026-12-06",
     "description": "Legacy Mist v1 TTS model, superseded by Mist v3.",
     "eol_date": "2026-12-03",
     "first_seen": "2026-11-16",
     "id": "mist",
+    "lifecycle": "deprecated",
     "meta": {
       "deprecation_notice": "Legacy model; retires December 3, 2026. After that date Mist v3 serves HTTP requests naming this model (voice kept if Mist v3 has it, else a comparable voice); WebSocket clients (/ws2) must switch before then.",
       "docs_sources": [
@@ -146,7 +143,7 @@
     },
     "recommended": false,
     "type": "tts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "benchmarks": [
@@ -159,6 +156,7 @@
     "capabilities": [
       "prosody_control"
     ],
+    "deprecated_at": "2026-12-06",
     "description": "Legacy Mist-family TTS model, superseded by Mist v3.",
     "eol_date": "2026-12-03",
     "first_seen": "2026-11-16",
@@ -169,6 +167,7 @@
       "de",
       "es"
     ],
+    "lifecycle": "deprecated",
     "meta": {
       "capability_notes": {
         "prosody_control": "speedAlpha (speed)"
@@ -197,7 +196,7 @@
     },
     "recommended": false,
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
