@@ -18,6 +18,7 @@
     "meta": {
       "can_be_finetuned": false,
       "can_use_speaker_boost": true,
+      "can_use_style": true,
       "capability_notes": {
         "voice_cloning": "converts input speech into any cloned or designed voice"
       },
@@ -48,7 +49,7 @@
       "unit": "minute"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "api",
       "urls": [
         "https://api.elevenlabs.io/v1/models",
@@ -58,7 +59,7 @@
     "recommended": false,
     "released_on": "2023-11-22",
     "type": "sts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "capabilities": [
@@ -106,6 +107,7 @@
     "meta": {
       "can_be_finetuned": true,
       "can_use_speaker_boost": true,
+      "can_use_style": true,
       "capability_notes": {
         "voice_cloning": "converts input speech into any cloned or designed voice"
       },
@@ -135,7 +137,7 @@
       "unit": "minute"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "api",
       "urls": [
         "https://api.elevenlabs.io/v1/models",
@@ -149,7 +151,7 @@
       "eleven_english_sts_v2"
     ],
     "type": "sts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "capabilities": [
@@ -889,6 +891,7 @@
     "meta": {
       "can_be_finetuned": true,
       "can_use_speaker_boost": true,
+      "can_use_style": true,
       "capability_notes": {
         "prosody_control": "voice_settings.speed 0.7-1.2 plus <break> pauses; the docs describe speed platform-wide and exclude only Eleven v4",
         "ssml": "SSML <break> tags only (pauses up to 3 s); the docs exclude only Eleven v3/v4; no phoneme tags (use alias tags / pronunciation dictionaries)",
@@ -923,7 +926,7 @@
       "unit": "character"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "api",
       "urls": [
         "https://api.elevenlabs.io/v1/models",
@@ -932,7 +935,7 @@
     },
     "released_on": "2023-08-22",
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
   },
   {
     "capabilities": [
@@ -1515,7 +1518,7 @@
       "yo",
       "zu"
     ],
-    "max_text_chars": 10000,
+    "max_text_chars": 100000,
     "meta": {
       "can_be_finetuned": true,
       "can_use_speaker_boost": false,
@@ -1538,7 +1541,7 @@
         "https://elevenlabs.io/docs/eleven-api/guides/how-to/websockets/realtime-tdd",
         "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/professional-voice-cloning"
       ],
-      "max_characters_free_user": 10000,
+      "max_characters_free_user": 100000,
       "serves_pro_voices": false
     },
     "name": "Eleven v4",
@@ -1555,7 +1558,7 @@
       "unit": "character"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "api",
       "urls": [
         "https://api.elevenlabs.io/v1/models",
@@ -1569,7 +1572,7 @@
       "eleven_v3"
     ],
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
   },
   {
     "benchmarks": [
@@ -1694,7 +1697,7 @@
       "qualifier": "median",
       "source_url": "https://elevenlabs.io/docs/eleven-api/concepts/latency-methodology"
     },
-    "max_text_chars": 10000,
+    "max_text_chars": 100000,
     "meta": {
       "can_be_finetuned": true,
       "can_use_speaker_boost": false,
@@ -1713,7 +1716,7 @@
         "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/professional-voice-cloning",
         "https://elevenlabs.io/docs/eleven-api/guides/how-to/websockets/realtime-tdd"
       ],
-      "max_characters_free_user": 10000,
+      "max_characters_free_user": 100000,
       "serves_pro_voices": false
     },
     "name": "Eleven v4 Turbo",
@@ -1730,7 +1733,7 @@
       "unit": "character"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "api",
       "urls": [
         "https://api.elevenlabs.io/v1/models",
@@ -1741,6 +1744,6 @@
     "recommended_for": "low-latency / conversational agents (Text to Dialogue WebSocket)",
     "released_on": "2026-09-28",
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
   }
 ]

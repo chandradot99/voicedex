@@ -240,8 +240,8 @@ class ElevenLabsSyncer(ProviderSyncer):
                 lifecycle="alpha" if alpha else "ga",
                 description=m.get("description"),
                 max_text_chars=m.get("maximum_text_length_per_request"),
-                # TTS features come from a docs pass (scripts/apply_docs.py): the API's one flag would
-                # overwrite that reviewed list on every sync. S2S has no docs pass, so it keeps the flag.
+                # Features come from a docs pass (scripts/apply_docs.py): the API's one flag (kept in
+                # meta.can_use_style) would overwrite that reviewed list on every sync.
                 capabilities=[],
                 interfaces=["http", "websocket"],
                 meta={k: v for k, v in meta.items() if v is not None},
@@ -250,7 +250,6 @@ class ElevenLabsSyncer(ProviderSyncer):
             if m.get("can_do_text_to_speech"):
                 tts_models.append(SyncModel(type="tts", **common))
             if m.get("can_do_voice_conversion"):
-                common["capabilities"] = ["style_control"] if m.get("can_use_style") else []
                 sts_models.append(SyncModel(type="sts", **{
                     **common, "interfaces": ["http"],
                     "meta": {**common["meta"], "mode": "voice_conversion"},
