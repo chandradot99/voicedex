@@ -1,5 +1,9 @@
 {
   "access": "self_serve",
+  "api_urls": [
+    "https://huggingface.co/api/models?author=zai-org&pipeline_tag=automatic-speech-recognition",
+    "https://huggingface.co/api/models?author=zai-org&pipeline_tag=text-to-speech"
+  ],
   "description": "Zhipu AI is a Chinese AI company that develops the GLM model family and sells API access internationally as Z.ai (USD) and in mainland China through the bigmodel.cn open platform (CNY). Its speech offering is the GLM-ASR speech recognition model on both platforms; GLM-TTS with voice cloning, the GLM-Realtime audio/video call models and the GLM-4-Voice end-to-end voice model are offered on bigmodel.cn. Its speech models focus on Mandarin, Chinese dialects and English.",
   "docs_urls": [
     "https://docs.z.ai/guides/audio/glm-asr-2512",
@@ -13,7 +17,7 @@
   ],
   "headquarters": "CN",
   "id": "zhipu",
-  "last_synced": "2026-11-18",
+  "last_synced": "2026-12-06",
   "links": {
     "api_reference": "https://docs.z.ai/api-reference/audio/audio-transcriptions",
     "docs": "https://docs.z.ai",
@@ -23,7 +27,7 @@
   "source": "docs",
   "type": "both",
   "voices_source": {
-    "as_of": "2026-11-18",
+    "as_of": "2026-12-06",
     "method": "docs",
     "urls": [
       "https://docs.z.ai/guides/audio/glm-asr-2512",

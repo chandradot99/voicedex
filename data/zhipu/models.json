@@ -257,6 +257,35 @@
     "updated_at": "2026-11-24"
   },
   {
+    "first_seen": "2026-12-06",
+    "id": "zai-org/GLM-ASR-Nano-2512",
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "meta": {
+      "huggingface_repo": "zai-org/GLM-ASR-Nano-2512"
+    },
+    "name": "GLM-ASR-Nano-2512",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "mit",
+      "url": "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=zai-org&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=zai-org&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2025-12-09",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
     "audio_formats": [
       "pcm",
       "wav"
@@ -320,5 +349,34 @@
     ],
     "type": "tts",
     "updated_at": "2026-11-24"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "zai-org/GLM-TTS",
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "meta": {
+      "huggingface_repo": "zai-org/GLM-TTS"
+    },
+    "name": "GLM-TTS",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "mit",
+      "url": "https://huggingface.co/zai-org/GLM-TTS"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=zai-org&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=zai-org&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2025-12-10",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
   }
 ]

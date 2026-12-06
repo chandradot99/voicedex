@@ -11,6 +11,7 @@ from voicedex.sync.docs_only import DocsOnlySyncer
 
 class ZhipuSyncer(DocsOnlySyncer):
     provider_id = "zhipu"
+    open_weights_authors = ["zai-org"]          # GLM-ASR / GLM-TTS weights (GLM-ASR-Nano > 1M all-time downloads)
     stt_docs = [
         "https://docs.z.ai/guides/audio/glm-asr-2512",
         "https://docs.z.ai/api-reference/audio/audio-transcriptions",
