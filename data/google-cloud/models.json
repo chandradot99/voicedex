@@ -41,7 +41,7 @@
       "platforms": [
         "gemini_api"
       ],
-      "replacement": "gemini-3.8-live"
+      "replacement": "gemini-4-live"
     },
     "name": "Gemini 2.5 Flash Native Audio Preview (12-2025)",
     "pricing": {
@@ -69,7 +69,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-18",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -91,7 +91,7 @@
     "released_on": "2025-12-12",
     "snapshot_date": "2025-12-12",
     "type": "sts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -134,7 +134,7 @@
       "platforms": [
         "gemini_api"
       ],
-      "replacement": "gemini-3.8-live"
+      "replacement": "gemini-4-live"
     },
     "name": "Gemini 3.1 Flash Live Preview",
     "pricing": {
@@ -167,7 +167,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-18",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -188,7 +188,7 @@
     "recommended": false,
     "released_on": "2026-03-26",
     "type": "sts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -224,6 +224,7 @@
       "platforms": [
         "gemini_api"
       ],
+      "replacement": "gemini-4-live-translate",
       "task": "speech_translation"
     },
     "name": "Gemini 3.5 Live Translate Preview",
@@ -242,7 +243,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-18",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -260,9 +261,10 @@
         "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ]
     },
+    "recommended": false,
     "released_on": "2026-06-09",
     "type": "sts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -276,13 +278,12 @@
       "turn_detection",
       "video_input"
     ],
-    "description": "Google's recommended Live API native-audio model for low-latency voice agents (text, image and audio in; text and audio out), on the Gemini API and Vertex AI.",
+    "description": "Previous-generation Live API native-audio model for low-latency voice agents (text, image and audio in; text and audio out), on the Gemini API and Vertex AI.",
     "first_seen": "2026-11-18",
     "id": "gemini-3.8-live",
     "interfaces": [
       "websocket"
     ],
-    "is_default": true,
     "languages": [
       "*"
     ],
@@ -316,6 +317,7 @@
         "gemini_api",
         "vertex_ai"
       ],
+      "replacement": "gemini-4-live",
       "vertex_retirement": "September 25, 2027 or later"
     },
     "name": "Gemini 3.8 Live",
@@ -349,7 +351,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-18",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -367,7 +369,7 @@
         "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ]
     },
-    "recommended": true,
+    "recommended": false,
     "recommended_for": "default low-latency voice agents / real-time dialogue",
     "released_on": "2026-09-15",
     "replaces": [
@@ -376,7 +378,7 @@
       "gemini-live-2.5-flash-native-audio"
     ],
     "type": "sts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -417,7 +419,8 @@
       "output_audio": "raw 16-bit PCM, 24 kHz, little-endian",
       "platforms": [
         "gemini_api"
-      ]
+      ],
+      "replacement": "gemini-4-live"
     },
     "name": "Gemini 3.8 Live Extended Thinking",
     "pricing": {
@@ -450,7 +453,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-18",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -475,7 +478,201 @@
       "gemini-3.1-flash-live-preview"
     ],
     "type": "sts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "pcm"
+    ],
+    "capabilities": [
+      "barge_in",
+      "function_calling",
+      "transcription",
+      "turn_detection",
+      "video_input",
+      "voice_cloning"
+    ],
+    "description": "Google's current Live API native-audio model for real-time voice agents (text, image, audio and video in; text and audio out), with configurable thinking.",
+    "first_seen": "2026-12-06",
+    "id": "gemini-4-live",
+    "interfaces": [
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "*"
+    ],
+    "meta": {
+      "capability_notes": {
+        "turn_detection": "VAD (upgraded telephony VAD per changelog)",
+        "video_input": "proactive video; images up to 1 fps",
+        "voice_cloning": "custom voice replication for Tier 3 projects; designed voices not supported"
+      },
+      "docs_sources": [
+        "https://aistudio.google.com/docs/changelog",
+        "https://aistudio.google.com/docs/models",
+        "https://aistudio.google.com/docs/deprecations",
+        "https://aistudio.google.com/docs/models/gemini-4-live",
+        "https://aistudio.google.com/docs/live"
+      ],
+      "features": [
+        "function_calling",
+        "thinking (configurable thinking_level)",
+        "google_search_grounding",
+        "proactive_video",
+        "send_context_update",
+        "2,000+ preset voices"
+      ],
+      "input_audio": "raw 16-bit PCM, 16 kHz",
+      "input_token_limit": 131072,
+      "languages_note": "Live API: 70 supported languages (Gemini API docs)",
+      "output_audio": "raw 16-bit PCM, 24 kHz",
+      "output_token_limit": 65536,
+      "platforms": [
+        "gemini_api"
+      ]
+    },
+    "name": "Gemini 4 Live",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "Gemini Developer API paid tier, per 1M tokens: audio in $3.00 (~$0.005/min), audio out $12.00 (~$0.018/min), text in $0.75, text out $4.50, image/video in $1.00 (same as Gemini 3.8 Live). Base = audio input. Free tier available.",
+      "price_usd": 3e-06,
+      "source_url": "https://aistudio.google.com/docs/pricing",
+      "unit": "token",
+      "variants": [
+        {
+          "applies_to": "audio_output",
+          "price_usd": 1.2e-05,
+          "unit": "token"
+        },
+        {
+          "applies_to": "text_input",
+          "price_usd": 7.5e-07,
+          "unit": "token"
+        },
+        {
+          "applies_to": "text_output",
+          "price_usd": 4.5e-06,
+          "unit": "token"
+        },
+        {
+          "applies_to": "image_video_input",
+          "price_usd": 1e-06,
+          "unit": "token"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
+        "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd",
+        "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts",
+        "https://docs.cloud.google.com/text-to-speech/docs/create-audio-text-streaming",
+        "https://cloud.google.com/text-to-speech/pricing",
+        "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
+        "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
+        "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
+        "https://cloud.google.com/speech-to-text/pricing",
+        "https://ai.google.dev/gemini-api/docs/live",
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "real-time voice agents (Google: 'We recommend updating to Gemini 4 Live')",
+    "released_on": "2026-12-02",
+    "replaces": [
+      "gemini-3.8-live",
+      "gemini-3.8-live-extended-thinking",
+      "gemini-3.1-flash-live-preview",
+      "gemini-2.5-flash-native-audio-preview-12-2025"
+    ],
+    "type": "sts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "pcm"
+    ],
+    "capabilities": [
+      "transcription",
+      "translation",
+      "voice_cloning"
+    ],
+    "description": "Real-time speech-to-speech translation model on the Live API across 70+ languages (4,900+ pairs), with instant speaker voice replication by default.",
+    "first_seen": "2026-12-06",
+    "id": "gemini-4-live-translate",
+    "interfaces": [
+      "websocket"
+    ],
+    "languages": [
+      "*"
+    ],
+    "meta": {
+      "capability_notes": {
+        "transcription": "text transcript output",
+        "translation": "70+ languages, 4,900+ pairs",
+        "voice_cloning": "instant voice replication of each speaker (default); or 2,000+ preset voices; Voices API voices not supported"
+      },
+      "docs_sources": [
+        "https://aistudio.google.com/docs/changelog",
+        "https://aistudio.google.com/docs/models",
+        "https://aistudio.google.com/docs/deprecations",
+        "https://aistudio.google.com/docs/models/gemini-4-live-translate",
+        "https://aistudio.google.com/docs/pricing"
+      ],
+      "input_token_limit": 16384,
+      "output_token_limit": 32768,
+      "platforms": [
+        "gemini_api"
+      ],
+      "task": "speech_translation"
+    },
+    "name": "Gemini 4 Live Translate",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "Gemini Developer API paid tier (Standard), per 1M tokens: audio in $3.50 (~$0.0053/min), audio out $21.00 (~$0.0315/min). Free tier available.",
+      "price_usd": 3.5e-06,
+      "source_url": "https://aistudio.google.com/docs/pricing",
+      "unit": "token",
+      "variants": [
+        {
+          "applies_to": "audio_output",
+          "price_usd": 2.1e-05,
+          "unit": "token"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
+        "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd",
+        "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts",
+        "https://docs.cloud.google.com/text-to-speech/docs/create-audio-text-streaming",
+        "https://cloud.google.com/text-to-speech/pricing",
+        "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
+        "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
+        "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
+        "https://cloud.google.com/speech-to-text/pricing",
+        "https://ai.google.dev/gemini-api/docs/live",
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "real-time speech-to-speech translation",
+    "released_on": "2026-12-02",
+    "replaces": [
+      "gemini-3.5-live-translate-preview"
+    ],
+    "type": "sts",
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
