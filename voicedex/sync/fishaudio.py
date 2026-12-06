@@ -75,6 +75,7 @@ _MAX_PAGES = 50
 class FishAudioSyncer(ProviderSyncer):
     provider_id = "fishaudio"
     source = "mixed"
+    open_weights_authors = ["fishaudio"]       # Fish Speech / OpenAudio S1-mini / S2 Pro / Drama 3 weights
 
     async def sync(self) -> SyncResult:
         voices_data, (tts_models, tts_notes), (stt_models, stt_notes) = await asyncio.gather(

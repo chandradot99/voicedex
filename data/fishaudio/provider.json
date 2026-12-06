@@ -1,7 +1,9 @@
 {
   "access": "self_serve",
   "api_urls": [
-    "https://api.fish.audio/model"
+    "https://api.fish.audio/model",
+    "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=automatic-speech-recognition",
+    "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=text-to-speech"
   ],
   "description": "Fish Audio is the voice AI platform of Hanabi AI Inc., based in Palo Alto, USA, and grew out of the open-source Fish Speech project. It sells text-to-speech (S1/S2 models) with voice cloning and a community voice library, and speech-to-text, via web app and API; several of its models are released as open weights.",
   "docs_urls": [
@@ -58,7 +60,9 @@
     "as_of": "2026-12-06",
     "method": "api",
     "urls": [
-      "https://api.fish.audio/model"
+      "https://api.fish.audio/model",
+      "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=automatic-speech-recognition",
+      "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=text-to-speech"
     ]
   },
   "website": "https://fish.audio"

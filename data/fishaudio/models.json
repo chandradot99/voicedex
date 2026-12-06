@@ -502,6 +502,378 @@
     "updated_at": "2026-12-06"
   },
   {
+    "first_seen": "2026-12-06",
+    "id": "fishaudio/drama-3",
+    "languages": [
+      "af",
+      "am",
+      "ar",
+      "as",
+      "az",
+      "be",
+      "bg",
+      "bn",
+      "bo",
+      "br",
+      "bs",
+      "ca",
+      "cs",
+      "cy",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "et",
+      "eu",
+      "fa",
+      "fi",
+      "fo",
+      "fr",
+      "gl",
+      "gu",
+      "he",
+      "hi",
+      "hr",
+      "ht",
+      "hu",
+      "hy",
+      "id",
+      "is",
+      "it",
+      "ja",
+      "jv",
+      "ka",
+      "kk",
+      "km",
+      "kn",
+      "ko",
+      "la",
+      "lt",
+      "lv",
+      "mi",
+      "ml",
+      "mn",
+      "mr",
+      "ms",
+      "my",
+      "ne",
+      "nl",
+      "nn",
+      "no",
+      "pa",
+      "pl",
+      "ps",
+      "pt",
+      "ro",
+      "ru",
+      "sa",
+      "sd",
+      "si",
+      "sk",
+      "sl",
+      "sn",
+      "sq",
+      "sr",
+      "sv",
+      "sw",
+      "ta",
+      "te",
+      "th",
+      "tl",
+      "tr",
+      "uk",
+      "ur",
+      "vi",
+      "yi",
+      "yo",
+      "zh"
+    ],
+    "meta": {
+      "huggingface_repo": "fishaudio/drama-3"
+    },
+    "name": "drama-3",
+    "open_weights": {
+      "commercial_use": false,
+      "license": "fish-audio-research-license",
+      "url": "https://huggingface.co/fishaudio/drama-3"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.fish.audio/model",
+        "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-10-01",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "fishaudio/fish-speech-1.2",
+    "languages": [
+      "en",
+      "ja",
+      "zh"
+    ],
+    "meta": {
+      "huggingface_repo": "fishaudio/fish-speech-1.2"
+    },
+    "name": "fish-speech-1.2",
+    "open_weights": {
+      "commercial_use": false,
+      "license": "cc-by-nc-sa-4.0",
+      "url": "https://huggingface.co/fishaudio/fish-speech-1.2"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.fish.audio/model",
+        "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2024-07-02",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "fishaudio/fish-speech-1.4",
+    "languages": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "ja",
+      "ko",
+      "zh"
+    ],
+    "meta": {
+      "huggingface_repo": "fishaudio/fish-speech-1.4"
+    },
+    "name": "fish-speech-1.4",
+    "open_weights": {
+      "commercial_use": false,
+      "license": "cc-by-nc-sa-4.0",
+      "url": "https://huggingface.co/fishaudio/fish-speech-1.4"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.fish.audio/model",
+        "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2024-09-10",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "fishaudio/fish-speech-1.5",
+    "languages": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "pl",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "meta": {
+      "huggingface_repo": "fishaudio/fish-speech-1.5"
+    },
+    "name": "fish-speech-1.5",
+    "open_weights": {
+      "commercial_use": false,
+      "license": "cc-by-nc-sa-4.0",
+      "url": "https://huggingface.co/fishaudio/fish-speech-1.5"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.fish.audio/model",
+        "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2024-11-24",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "fishaudio/s1-mini",
+    "languages": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "pl",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "meta": {
+      "gated": true,
+      "huggingface_repo": "fishaudio/s1-mini"
+    },
+    "name": "s1-mini",
+    "open_weights": {
+      "commercial_use": false,
+      "license": "cc-by-nc-sa-4.0",
+      "url": "https://huggingface.co/fishaudio/s1-mini"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.fish.audio/model",
+        "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2025-05-31",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "fishaudio/s2-pro",
+    "languages": [
+      "af",
+      "am",
+      "ar",
+      "as",
+      "az",
+      "be",
+      "bg",
+      "bn",
+      "bo",
+      "br",
+      "bs",
+      "ca",
+      "cs",
+      "cy",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "et",
+      "eu",
+      "fa",
+      "fi",
+      "fo",
+      "fr",
+      "gl",
+      "gu",
+      "he",
+      "hi",
+      "hr",
+      "ht",
+      "hu",
+      "hy",
+      "id",
+      "is",
+      "it",
+      "ja",
+      "jv",
+      "ka",
+      "kk",
+      "km",
+      "kn",
+      "ko",
+      "la",
+      "lt",
+      "lv",
+      "mi",
+      "ml",
+      "mn",
+      "mr",
+      "ms",
+      "my",
+      "ne",
+      "nl",
+      "nn",
+      "no",
+      "pa",
+      "pl",
+      "ps",
+      "pt",
+      "ro",
+      "ru",
+      "sa",
+      "sd",
+      "si",
+      "sk",
+      "sl",
+      "sn",
+      "sq",
+      "sr",
+      "sv",
+      "sw",
+      "ta",
+      "te",
+      "th",
+      "tl",
+      "tr",
+      "uk",
+      "ur",
+      "vi",
+      "yi",
+      "yo",
+      "zh"
+    ],
+    "meta": {
+      "huggingface_repo": "fishaudio/s2-pro"
+    },
+    "name": "s2-pro",
+    "open_weights": {
+      "commercial_use": false,
+      "license": "fish-audio-research-license",
+      "url": "https://huggingface.co/fishaudio/s2-pro"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.fish.audio/model",
+        "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=fishaudio&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-03-09",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
     "audio_formats": [
       "mp3",
       "opus",
