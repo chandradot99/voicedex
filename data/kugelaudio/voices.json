@@ -2962,6 +2962,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-06",
     "description": "Mehmet sounds like an experienced team lead: friendly, direct, and in-control without being “too formal.” His rich Turkish accent and conversational delivery feel like you’re speaking to someone you already know—confident enough to lead, relaxed enough to de-escalate naturally.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -2974,7 +2975,7 @@
       "quality": "mid"
     },
     "name": "Mehmet Kaya",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-06",
     "use_cases": [
       "conversational"
     ]

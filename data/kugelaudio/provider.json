@@ -1,27 +1,27 @@
 {
   "access": "self_serve",
   "api_urls": [
-    "https://api.kugelaudio.com/v1/voices"
+    "https://api.elbic.com/v1/voices"
   ],
-  "description": "KugelAudio GmbH is a Berlin, Germany voice-AI company that builds and hosts its models in Europe. It sells a multilingual text-to-speech API (Kugel 3 family, 39 languages, zero-shot voice cloning), Kugel Ear speech-to-text for nine European languages, the Kugel Fluid speech-to-speech voice-agent model (beta) and Clarity speech enhancement.",
+  "description": "KugelAudio GmbH is a Berlin, Germany voice-AI company that builds and hosts its models in Europe; since late 2026 it sells them under the brand elbic. Its API offers multilingual text-to-speech (Kugel 3.5 and Kugel 3, with zero-shot voice cloning), Kugel Ear speech-to-text in ten languages, the Kugel Fluid speech-to-speech voice-agent model and Clarity speech enhancement, with a geo-routed endpoint, a direct EU endpoint or on-premise deployment.",
   "docs_urls": [
-    "https://docs.kugelaudio.com/models.md",
-    "https://docs.kugelaudio.com/features/speech-to-text.md",
-    "https://docs.kugelaudio.com/api-reference/tts/audio-formats.md",
-    "https://docs.kugelaudio.com/features/text-processing.md",
-    "https://kugelaudio.com/pricing",
-    "https://docs.kugelaudio.com/speech-to-speech/overview.md",
-    "https://docs.kugelaudio.com/speech-to-speech/limits.md"
+    "https://docs.elbic.com/models.md",
+    "https://docs.elbic.com/features/speech-to-text.md",
+    "https://docs.elbic.com/api-reference/tts/audio-formats.md",
+    "https://docs.elbic.com/features/text-processing.md",
+    "https://elbic.com/pricing/",
+    "https://docs.elbic.com/speech-to-speech/overview.md",
+    "https://docs.elbic.com/speech-to-speech/limits.md"
   ],
   "headquarters": "DE",
   "id": "kugelaudio",
-  "last_synced": "2026-11-18",
+  "last_synced": "2026-12-06",
   "links": {
-    "api_reference": "https://docs.kugelaudio.com/api-reference/introduction",
-    "docs": "https://docs.kugelaudio.com/",
-    "pricing": "https://kugelaudio.com/pricing"
+    "api_reference": "https://docs.elbic.com/api-reference/introduction",
+    "docs": "https://docs.elbic.com/",
+    "pricing": "https://elbic.com/pricing/"
   },
-  "name": "KugelAudio",
+  "name": "elbic (KugelAudio)",
   "regions": [
     "eu",
     "us"
@@ -29,11 +29,11 @@
   "source": "mixed",
   "type": "both",
   "voices_source": {
-    "as_of": "2026-11-18",
+    "as_of": "2026-12-06",
     "method": "api",
     "urls": [
-      "https://api.kugelaudio.com/v1/voices"
+      "https://api.elbic.com/v1/voices"
     ]
   },
-  "website": "https://kugelaudio.com"
+  "website": "https://elbic.com"
 }
