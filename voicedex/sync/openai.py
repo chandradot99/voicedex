@@ -56,6 +56,7 @@ _VOICES_GUIDANCE = (
 class OpenAISyncer(ProviderSyncer):
     provider_id = "openai"
     source = "docs"
+    open_weights_authors = ["openai"]          # Whisper weights on Hugging Face
 
     async def sync(self) -> SyncResult:
         ai_key = settings.anthropic_api_key or None

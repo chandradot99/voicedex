@@ -1,5 +1,9 @@
 {
   "access": "self_serve",
+  "api_urls": [
+    "https://huggingface.co/api/models?author=openai&pipeline_tag=automatic-speech-recognition",
+    "https://huggingface.co/api/models?author=openai&pipeline_tag=text-to-speech"
+  ],
   "compliance": [
     "soc2",
     "iso27001",
