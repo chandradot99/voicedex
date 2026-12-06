@@ -139,7 +139,7 @@ Merge rules (`voicedex/catalog/merge.py`):
 - new → `first_seen`/`updated_at` = today; unchanged → untouched (no date churn); changed → `updated_at` = today
 - incoming `None`/`[]` = unknown → existing value is kept (a docs page omitting pricing never erases it)
 - missing upstream → kept and marked deprecated (`lifecycle=deprecated` + `deprecated_at`, `is_default=false`); reappears → revived
-- **guard**: refuses if upstream returns nothing for a non-empty section, or would deprecate >25% of ≥4 active records. Investigate first; `--allow-shrink` overrides.
+- **guard**: refuses if upstream returns nothing for a non-empty section, or would deprecate >25% of ≥4 active records (models past their `eol_date` don't count: `--reuse-docs` drops them, and voices that only ran on them). Investigate first; `--allow-shrink` overrides.
 - rejects duplicate ids, >1 default per type, unknown capability terms; drops wrong-modality capabilities
 
 Provider API keys go in `.env` (see `.env.example`). Google STT additionally uses Application Default
