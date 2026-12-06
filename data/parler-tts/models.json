@@ -39,6 +39,41 @@
     "updated_at": "2026-11-24"
   },
   {
+    "first_seen": "2026-12-06",
+    "id": "parler-tts/parler-tts-mini-multilingual-v1.1",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ],
+    "meta": {
+      "huggingface_repo": "parler-tts/parler-tts-mini-multilingual-v1.1"
+    },
+    "name": "parler-tts-mini-multilingual-v1.1",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/parler-tts/parler-tts-mini-multilingual-v1.1"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=parler-tts&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=parler-tts&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2024-11-22",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
     "capabilities": [
       "prosody_control",
       "voice_design"

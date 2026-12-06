@@ -247,6 +247,59 @@
     "updated_at": "2026-11-24"
   },
   {
+    "first_seen": "2026-12-06",
+    "id": "microsoft/speecht5_asr",
+    "meta": {
+      "huggingface_repo": "microsoft/speecht5_asr"
+    },
+    "name": "speecht5_asr",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "mit",
+      "url": "https://huggingface.co/microsoft/speecht5_asr"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=microsoft&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=microsoft&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2023-02-02",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "microsoft/unispeech-sat-base-100h-libri-ft",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "huggingface_repo": "microsoft/unispeech-sat-base-100h-libri-ft"
+    },
+    "name": "unispeech-sat-base-100h-libri-ft",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/microsoft/unispeech-sat-base-100h-libri-ft"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=microsoft&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=microsoft&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2022-03-02",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
     "benchmarks": [
       {
         "as_of": "2026-11-25",

@@ -26,10 +26,11 @@ from voicedex.sync.base import HTTP_TIMEOUT, ProviderSyncer, SyncModel, SyncResu
 from voicedex.sync.language import normalize_languages
 
 _API = "https://huggingface.co/api/models"
-_EXPAND = ("downloads", "likes", "pipeline_tag", "cardData", "gated", "createdAt", "tags")
+_EXPAND = ("downloads", "downloadsAllTime", "likes", "pipeline_tag", "cardData", "gated", "createdAt", "tags")
 
 MIN_DOWNLOADS_30D = 20_000
 MIN_LIKES = 200
+MIN_DOWNLOADS_ALL_TIME = 1_000_000   # durable workhorses: the same all-time floor the org bar uses
 
 PIPELINES: dict[str, str] = {
     "automatic-speech-recognition": "stt",
@@ -37,7 +38,7 @@ PIPELINES: dict[str, str] = {
 }
 
 _REPACKAGED = re.compile(
-    r"(gguf|onnx|mlx|awq|gptq|exl2|int4|int8|fp8|bnb|4bit|8bit|quant|ct2|coreml|openvino|tflite|-hf-?\d*$)",
+    r"(gguf|onnx|mlx|awq|gptq|exl2|int4|int8|fp8|bnb|4bit|8bit|quant|ct2|coreml|openvino|tflite|audio-?cpp|-hf-?\d*$)",
     re.IGNORECASE,
 )
 _LANG = re.compile(r"^[a-z]{2,3}(-[A-Z]{2})?$")
@@ -141,7 +142,7 @@ class HuggingFaceSyncer(ProviderSyncer):
                 seen.add(m.model_id)
                 models[m.type].append(m)
         notes = (f"{len(models['stt'])} STT + {len(models['tts'])} TTS repos above the bar "
-                 f"(≥{MIN_DOWNLOADS_30D:,} downloads/30d or ≥{MIN_LIKES} likes) of {len(rows)} candidates.")
+                 f"(≥{MIN_DOWNLOADS_30D:,} downloads/30d, ≥{MIN_LIKES} likes or ≥{MIN_DOWNLOADS_ALL_TIME:,} all-time) of {len(rows)} candidates.")
         docs: list[str] = []
         for kind, seeds, guidance in (("stt", self.stt_docs, self.stt_guidance),
                                       ("tts", self.tts_docs, self.tts_guidance),
@@ -168,7 +169,8 @@ class HuggingFaceSyncer(ProviderSyncer):
             return None
         if self.exclude and re.search(self.exclude, repo):
             return None
-        if (r.get("downloads") or 0) < MIN_DOWNLOADS_30D and (r.get("likes") or 0) < MIN_LIKES:
+        if ((r.get("downloads") or 0) < MIN_DOWNLOADS_30D and (r.get("likes") or 0) < MIN_LIKES
+                and (r.get("downloadsAllTime") or 0) < MIN_DOWNLOADS_ALL_TIME):
             return None
         card = r.get("cardData") or {}
         lic = _license(card, r.get("tags") or [])

@@ -74,6 +74,62 @@
     "updated_at": "2026-11-24"
   },
   {
+    "first_seen": "2026-12-06",
+    "id": "myshell-ai/MeloTTS-French",
+    "languages": [
+      "ko"
+    ],
+    "meta": {
+      "huggingface_repo": "myshell-ai/MeloTTS-French"
+    },
+    "name": "MeloTTS-French",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "mit",
+      "url": "https://huggingface.co/myshell-ai/MeloTTS-French"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=myshell-ai&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=myshell-ai&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2024-02-29",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "myshell-ai/MeloTTS-Japanese",
+    "languages": [
+      "ko"
+    ],
+    "meta": {
+      "huggingface_repo": "myshell-ai/MeloTTS-Japanese"
+    },
+    "name": "MeloTTS-Japanese",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "mit",
+      "url": "https://huggingface.co/myshell-ai/MeloTTS-Japanese"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=myshell-ai&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=myshell-ai&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2024-02-29",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
     "capabilities": [
       "prosody_control"
     ],
@@ -109,6 +165,34 @@
     "streaming": false,
     "type": "tts",
     "updated_at": "2026-11-24"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "myshell-ai/MeloTTS-Spanish",
+    "languages": [
+      "ko"
+    ],
+    "meta": {
+      "huggingface_repo": "myshell-ai/MeloTTS-Spanish"
+    },
+    "name": "MeloTTS-Spanish",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "mit",
+      "url": "https://huggingface.co/myshell-ai/MeloTTS-Spanish"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=myshell-ai&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=myshell-ai&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2024-02-29",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
   },
   {
     "capabilities": [
