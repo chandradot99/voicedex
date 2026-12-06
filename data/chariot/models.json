@@ -1,0 +1,246 @@
+[
+  {
+    "audio_formats": [
+      "alaw",
+      "mulaw",
+      "pcm"
+    ],
+    "batch": true,
+    "capabilities": [
+      "language_detection"
+    ],
+    "description": "Chariot's realtime speech recognition model for English and 11 Indian languages, also usable for file and async batch transcription.",
+    "first_seen": "2026-12-06",
+    "id": "chariot-1-asr-realtime",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "en",
+      "hi",
+      "bn",
+      "gu",
+      "kn",
+      "ml",
+      "mr",
+      "or",
+      "pa",
+      "sa",
+      "ta",
+      "te"
+    ],
+    "meta": {
+      "encodings": "pcm_s16le mono 8-48 kHz, G.711 mu-law/A-law 8 kHz (streaming)",
+      "file_transcription": "Beta",
+      "launch_post": "https://chariot.in/news/introducing-chariot-1-asr-realtime/",
+      "modes": [
+        "balanced",
+        "high_accuracy (only mode for file/async)"
+      ],
+      "styles": [
+        "codemix",
+        "native"
+      ]
+    },
+    "name": "Chariot 1 ASR Realtime",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "currency": "INR",
+      "notes": "Credits only, from the same monthly INR plans as TTS (no pay-as-you-go); 1.5 credits per second of audio sent (5,400 per hour), same in every language and mode. Price = Starter plan (₹499 for 100,000 credits/month); variants = effective rate of each larger plan's credits. Excl. taxes. Free plan: 10,000 credits.",
+      "price": 26.946,
+      "source_url": "https://chariot.in/speech-to-text/",
+      "unit": "hour",
+      "variants": [
+        {
+          "applies_to": "Creator plan (₹999/mo, 250,000 credits)",
+          "price": 21.5784,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Startup plan (₹4,999/mo, 1,500,000 credits)",
+          "price": 17.9964,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Scale plan (₹29,999/mo, 10,000,000 credits)",
+          "price": 16.19946,
+          "unit": "hour"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.chariot.in/guides/models.md",
+        "https://docs.chariot.in/guides/speech-to-text/modes-and-languages.md",
+        "https://docs.chariot.in/guides/speech-to-text/audio-formats.md",
+        "https://docs.chariot.in/guides/resources/credits.md",
+        "https://chariot.in/speech-to-text/",
+        "https://docs.chariot.in/guides/text-to-speech/overview.md",
+        "https://chariot.in/text-to-speech/"
+      ]
+    },
+    "released_on": "2026-10-22",
+    "sample_rates_hz": [
+      8000,
+      16000,
+      22050,
+      24000,
+      32000,
+      44100,
+      48000
+    ],
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "voice_cloning"
+    ],
+    "description": "Chariot's multilingual text-to-speech model for English and 11 Indian languages, with code-mixing and context-aware reading of numbers, dates and symbols.",
+    "first_seen": "2026-12-06",
+    "id": "chariot-multilingual-v1",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "languages": [
+      "bn",
+      "gu",
+      "hi",
+      "kn",
+      "ml",
+      "mr",
+      "or",
+      "pa",
+      "ta",
+      "te",
+      "ur",
+      "en"
+    ],
+    "max_text_chars": 1000,
+    "meta": {
+      "code_mixing": "any two supported languages in one sentence",
+      "languages_note": "Launch post lists 11 Indic languages + English; the product page says '15+ languages' incl. German and Chinese without a per-model list",
+      "launch_post": "https://chariot.in/news/introducing-chariot-1-tts-multilingual/",
+      "marketing_name": "Chariot-1-TTS-Multilingual",
+      "speed": "extra rates per voice (models[].speeds)"
+    },
+    "name": "Chariot Multilingual v1",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "currency": "INR",
+      "notes": "Credits only, sold through monthly INR plans (no pay-as-you-go); 1 credit per input character. Price = Starter plan (₹499 for 100,000 credits/month); variants = effective rate of each larger plan's included credits; annual billing gives 2 months free. Excl. taxes. Free plan: 10,000 credits, first 5 downloads, no commercial use.",
+      "price": 0.00499,
+      "source_url": "https://chariot.in/text-to-speech/",
+      "unit": "character",
+      "variants": [
+        {
+          "applies_to": "Creator plan (₹999/mo, 250,000 credits)",
+          "price": 0.003996,
+          "unit": "character"
+        },
+        {
+          "applies_to": "Startup plan (₹4,999/mo, 1,500,000 credits)",
+          "price": 0.00333267,
+          "unit": "character"
+        },
+        {
+          "applies_to": "Scale plan (₹29,999/mo, 10,000,000 credits)",
+          "price": 0.0029999,
+          "unit": "character"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.chariot.in/guides/models.md",
+        "https://docs.chariot.in/guides/speech-to-text/modes-and-languages.md",
+        "https://docs.chariot.in/guides/speech-to-text/audio-formats.md",
+        "https://docs.chariot.in/guides/resources/credits.md",
+        "https://chariot.in/speech-to-text/",
+        "https://docs.chariot.in/guides/text-to-speech/overview.md",
+        "https://chariot.in/text-to-speech/"
+      ]
+    },
+    "released_on": "2026-11-12",
+    "sample_rates_hz": [
+      44100
+    ],
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "pcm",
+      "wav"
+    ],
+    "description": "Chariot's original text-to-speech model, used when no model_type is given.",
+    "first_seen": "2026-12-06",
+    "id": "chariot-v0",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "max_text_chars": 700,
+    "meta": {
+      "legacy_alias": "v0",
+      "limits": "700 characters sync; 500 characters per HTTP stream / WebSocket buffer",
+      "speed": "1.0 only"
+    },
+    "name": "Chariot v0",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "currency": "INR",
+      "notes": "Credits only, sold through monthly INR plans (no pay-as-you-go); 1 credit per input character. Price = Starter plan (₹499 for 100,000 credits/month); variants = effective rate of each larger plan's included credits; annual billing gives 2 months free. Excl. taxes. Free plan: 10,000 credits, first 5 downloads, no commercial use.",
+      "price": 0.00499,
+      "source_url": "https://chariot.in/text-to-speech/",
+      "unit": "character",
+      "variants": [
+        {
+          "applies_to": "Creator plan (₹999/mo, 250,000 credits)",
+          "price": 0.003996,
+          "unit": "character"
+        },
+        {
+          "applies_to": "Startup plan (₹4,999/mo, 1,500,000 credits)",
+          "price": 0.00333267,
+          "unit": "character"
+        },
+        {
+          "applies_to": "Scale plan (₹29,999/mo, 10,000,000 credits)",
+          "price": 0.0029999,
+          "unit": "character"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.chariot.in/guides/models.md",
+        "https://docs.chariot.in/guides/speech-to-text/modes-and-languages.md",
+        "https://docs.chariot.in/guides/speech-to-text/audio-formats.md",
+        "https://docs.chariot.in/guides/resources/credits.md",
+        "https://chariot.in/speech-to-text/",
+        "https://docs.chariot.in/guides/text-to-speech/overview.md",
+        "https://chariot.in/text-to-speech/"
+      ]
+    },
+    "sample_rates_hz": [
+      44100
+    ],
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  }
+]

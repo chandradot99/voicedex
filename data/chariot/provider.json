@@ -1,0 +1,25 @@
+{
+  "access": "self_serve",
+  "description": "Chariot Artificial Intelligence Pvt Ltd is an AI research lab headquartered in Delhi, India, that builds its own speech models. Its API sells text-to-speech in English and Indian languages with instant voice cloning, and realtime and file speech-to-text for English and 11 Indian languages, metered in credits from monthly INR plans. Text-to-speech inputs and audio are processed in India.",
+  "docs_urls": [
+    "https://docs.chariot.in/guides/models.md",
+    "https://docs.chariot.in/guides/speech-to-text/modes-and-languages.md",
+    "https://docs.chariot.in/guides/speech-to-text/audio-formats.md",
+    "https://docs.chariot.in/guides/resources/credits.md",
+    "https://chariot.in/speech-to-text/",
+    "https://docs.chariot.in/guides/text-to-speech/overview.md",
+    "https://chariot.in/text-to-speech/"
+  ],
+  "headquarters": "IN",
+  "id": "chariot",
+  "last_synced": "2026-12-06",
+  "links": {
+    "api_reference": "https://docs.chariot.in/api-reference/openapi.json",
+    "docs": "https://docs.chariot.in/guides/introduction",
+    "pricing": "https://chariot.in/text-to-speech/#pricing"
+  },
+  "name": "Chariot AI",
+  "source": "docs",
+  "type": "both",
+  "website": "https://chariot.in"
+}
