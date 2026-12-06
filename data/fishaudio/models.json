@@ -72,13 +72,12 @@
       "speaker_diarization",
       "word_timestamps"
     ],
-    "description": "Recommended file transcription model for clips up to 60-minute recordings, with speaker turns and emotion/vocal-event cues.",
+    "description": "Previous-generation file transcription model for recordings up to 60 minutes, with speaker turns and emotion/vocal-event cues.",
     "first_seen": "2026-11-16",
     "id": "transcribe-1-pro",
     "interfaces": [
       "http"
     ],
-    "is_default": true,
     "max_audio_seconds": 3600,
     "meta": {
       "audio_event_tags": true,
@@ -111,7 +110,94 @@
       "unit": "hour"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.fish.audio/llms.txt",
+        "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
+        "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
+        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+        "https://docs.fish.audio/features/speech-to-text"
+      ]
+    },
+    "recommended": false,
+    "recommended_for": "recorded audio, short clips to long recordings",
+    "released_on": "2026-09-18",
+    "replaces": [
+      "transcribe-1"
+    ],
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "aac",
+      "flac",
+      "m4a",
+      "mp3",
+      "ogg",
+      "opus",
+      "wav",
+      "webm"
+    ],
+    "batch": true,
+    "capabilities": [
+      "custom_vocabulary",
+      "language_detection",
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Recommended file transcription model for recordings up to 60 minutes, with diarization, key terms and audio tags.",
+    "first_seen": "2026-12-06",
+    "id": "transcribe-2-pro",
+    "interfaces": [
+      "http"
+    ],
+    "is_default": true,
+    "max_audio_seconds": 3600,
+    "meta": {
+      "audio_event_tags": true,
+      "benchmark_languages_fleurs": 39,
+      "docs_sources": [
+        "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
+        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+        "https://docs.fish.audio/features/speech-to-text",
+        "https://fish.audio/blog/fish-audio-transcribe-2/"
+      ],
+      "endpoint": "POST /v1/asr (header model: transcribe-2-pro)",
+      "input_formats_raw": [
+        "wav",
+        "mp3",
+        "aac",
+        "m4a",
+        "mp4",
+        "flac",
+        "ogg-opus",
+        "ogg-vorbis",
+        "webm",
+        "matroska",
+        "mov"
+      ],
+      "max_keyterms": 128
+    },
+    "name": "Transcribe 2 Pro",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "Launch promo $0.06 per audio hour through 2026-12-31, then $0.16; billed per second rounded up.",
+      "price_usd": 0.06,
+      "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+      "unit": "hour",
+      "variants": [
+        {
+          "applies_to": "list price from 2027-01-01",
+          "price_usd": 0.16,
+          "unit": "hour"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://docs.fish.audio/llms.txt",
@@ -122,14 +208,15 @@
       ]
     },
     "recommended": true,
-    "recommended_for": "recorded audio, short clips to long recordings",
-    "released_on": "2026-09-18",
+    "recommended_for": "recordings with speakers, audio tags and key terms",
+    "released_on": "2026-12-02",
     "replaces": [
+      "transcribe-1-pro",
       "transcribe-1"
     ],
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -200,7 +287,7 @@
       "unit": "hour"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://docs.fish.audio/llms.txt",
@@ -210,7 +297,7 @@
         "https://docs.fish.audio/features/speech-to-text"
       ]
     },
-    "recommended": true,
+    "recommended": false,
     "recommended_for": "live audio, voice agents",
     "released_on": "2026-10-20",
     "sample_rates_hz": [
@@ -224,7 +311,115 @@
       48000
     ],
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "pcm"
+    ],
+    "capabilities": [
+      "custom_vocabulary",
+      "language_detection",
+      "speaker_diarization"
+    ],
+    "description": "Recommended realtime WebSocket transcription for voice agents, with turn detection, eager end-of-turn and diarization.",
+    "first_seen": "2026-12-06",
+    "id": "transcribe-stream-2",
+    "interfaces": [
+      "websocket"
+    ],
+    "languages": [
+      "ar",
+      "zh",
+      "cs",
+      "da",
+      "nl",
+      "en",
+      "fi",
+      "fr",
+      "de",
+      "el",
+      "hi",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "mk",
+      "ms",
+      "fa",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "es",
+      "sv",
+      "tl",
+      "th",
+      "tr",
+      "vi"
+    ],
+    "max_audio_seconds": 3600,
+    "meta": {
+      "audio_encodings": [
+        "pcm_s16le"
+      ],
+      "docs_sources": [
+        "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
+        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+        "https://docs.fish.audio/features/speech-to-text/realtime",
+        "https://fish.audio/blog/fish-audio-transcribe-2/"
+      ],
+      "eager_end_of_turn": true,
+      "endpoint": "wss://api.fish.audio/v1/asr/realtime (header model: transcribe-stream-2)",
+      "max_turn_seconds": 60,
+      "primary_speaker_mode": true,
+      "turn_detection": true
+    },
+    "name": "Transcribe Stream 2",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "Per session hour, billed per second. Launch promo $0.12 through 2026-12-31, then $0.26.",
+      "price_usd": 0.12,
+      "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+      "unit": "hour",
+      "variants": [
+        {
+          "applies_to": "list price from 2027-01-01",
+          "price_usd": 0.26,
+          "unit": "hour"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.fish.audio/llms.txt",
+        "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
+        "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
+        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+        "https://docs.fish.audio/features/speech-to-text"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "live audio for voice agents",
+    "released_on": "2026-12-02",
+    "replaces": [
+      "transcribe-stream-1"
+    ],
+    "sample_rates_hz": [
+      8000,
+      12000,
+      16000,
+      22050,
+      24000,
+      32000,
+      44100,
+      48000
+    ],
+    "type": "stt",
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -259,8 +454,8 @@
       ],
       "language_tags_experimental": true,
       "pricing_raw": {
-        "as_of": "2026-11-16",
-        "notes": "Launch promo $10.00 / M UTF-8 bytes through 2026-11-30",
+        "as_of": "2026-12-06",
+        "notes": "Promo $10.00 / M UTF-8 bytes through December 14, 2026 (until Dec 15 00:00 PT); list $50.00",
         "price_usd_per_million_utf8_bytes": 50.0,
         "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
         "unit": "utf8_byte_million"
@@ -269,21 +464,21 @@
     },
     "name": "Drama 3",
     "pricing": {
-      "as_of": "2026-11-16",
-      "notes": "Billed per 1M UTF-8 bytes of input text ($50 per 1M bytes); bytes = characters only for ASCII text.",
-      "price_usd": 5e-05,
+      "as_of": "2026-12-06",
+      "notes": "Launch promo $10.00 per 1M UTF-8 bytes through 2026-12-14 (80% off), then $50.00 per 1M bytes; bytes = characters only for ASCII text.",
+      "price_usd": 1e-05,
       "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
       "unit": "byte",
       "variants": [
         {
-          "applies_to": "promotional rate through 2026-11-30",
-          "price_usd": 1e-05,
+          "applies_to": "list price from 2026-12-15",
+          "price_usd": 5e-05,
           "unit": "byte"
         }
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://docs.fish.audio/llms.txt",
@@ -304,7 +499,7 @@
     ],
     "streaming": false,
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -493,7 +688,7 @@
       "multi_speaker",
       "voice_cloning"
     ],
-    "description": "Recommended production TTS model, an improved S2-Pro with natural-language [bracket] control across 83 languages.",
+    "description": "Previous-generation S2.1 TTS model with natural-language [bracket] control across 83 languages; still serves requests that send no model header.",
     "family": "s2-pro",
     "first_seen": "2026-11-16",
     "id": "s2.1-pro",
@@ -501,7 +696,6 @@
       "http",
       "websocket"
     ],
-    "is_default": true,
     "languages": [
       "*"
     ],
@@ -536,7 +730,7 @@
       "unit": "byte"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://docs.fish.audio/llms.txt",
@@ -546,7 +740,7 @@
         "https://docs.fish.audio/features/speech-to-text"
       ]
     },
-    "recommended": true,
+    "recommended": false,
     "recommended_for": "production text-to-speech",
     "released_on": "2026-06-23",
     "replaces": [
@@ -562,7 +756,7 @@
       48000
     ],
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -576,6 +770,7 @@
       "multi_speaker",
       "voice_cloning"
     ],
+    "deprecated_at": "2026-12-06",
     "description": "The same model as S2.1-Pro offered free for development and testing under fair-use limits, without TTFA or DPA guarantees.",
     "first_seen": "2026-11-16",
     "id": "s2.1-pro-free",
@@ -594,6 +789,7 @@
       "qualifier": "median",
       "source_url": "https://fish.audio/blog/tts-inference-optimization-s2-pro-free/"
     },
+    "lifecycle": "deprecated",
     "meta": {
       "declared_language_count": 83,
       "docs_sources": [
@@ -641,6 +837,155 @@
       48000
     ],
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "mp3",
+      "opus",
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "emotion",
+      "multi_speaker",
+      "style_control",
+      "voice_cloning"
+    ],
+    "description": "Flagship TTS model with square-bracket direction, scoped tags, multi-speaker dialogue and instant voice cloning across 68 languages.",
+    "first_seen": "2026-12-06",
+    "id": "s3-pro",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "*"
+    ],
+    "meta": {
+      "declared_language_count": 68,
+      "docs_sources": [
+        "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
+        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+        "https://docs.fish.audio/developer-guide/getting-started/changelog",
+        "https://fish.audio/blog/fish-audio-s3-pro/"
+      ],
+      "language_tiers": {
+        "conversational": 14,
+        "extended": 28,
+        "fluent": 15,
+        "native": 11
+      },
+      "ttfa_dpa_guarantees": true
+    },
+    "name": "Fish Audio S3 Pro",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "Billed per 1M UTF-8 bytes of input text ($15 per 1M bytes); bytes = characters only for ASCII text. TTFA/DPA/ZDR guarantees under an enterprise agreement.",
+      "price_usd": 1.5e-05,
+      "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+      "unit": "byte"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.fish.audio/llms.txt",
+        "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
+        "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
+        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+        "https://docs.fish.audio/features/speech-to-text"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "production text-to-speech",
+    "released_on": "2026-12-02",
+    "sample_rates_hz": [
+      8000,
+      16000,
+      24000,
+      32000,
+      44100,
+      48000
+    ],
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "mp3",
+      "opus",
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "emotion",
+      "multi_speaker",
+      "style_control",
+      "voice_cloning"
+    ],
+    "description": "The same model as S3 Pro at no charge under fair-use limits, for testing, prototyping and development, without enterprise guarantees.",
+    "first_seen": "2026-12-06",
+    "id": "s3-pro-free",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "languages": [
+      "*"
+    ],
+    "meta": {
+      "declared_language_count": 68,
+      "docs_sources": [
+        "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
+        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+        "https://docs.fish.audio/developer-guide/getting-started/changelog",
+        "https://fish.audio/blog/fish-audio-s3-pro/"
+      ],
+      "language_tiers": {
+        "conversational": 14,
+        "extended": 28,
+        "fluent": 15,
+        "native": 11
+      },
+      "same_model_as": "s3-pro",
+      "ttfa_dpa_guarantees": false
+    },
+    "name": "Fish Audio S3 Pro Free",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "Listed at $0.00 per 1M UTF-8 bytes under fair-use limits; latency \"low\" not available. The launch blog banner says available through 2026-12-31; the pricing page gives no end date.",
+      "price_usd": 0.0,
+      "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+      "unit": "byte"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.fish.audio/llms.txt",
+        "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
+        "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
+        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+        "https://docs.fish.audio/features/speech-to-text"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "testing, prototyping and development",
+    "released_on": "2026-12-02",
+    "replaces": [
+      "s2.1-pro-free"
+    ],
+    "sample_rates_hz": [
+      8000,
+      16000,
+      24000,
+      32000,
+      44100,
+      48000
+    ],
+    "type": "tts",
+    "updated_at": "2026-12-06"
   }
 ]
