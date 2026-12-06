@@ -1,0 +1,615 @@
+[
+  {
+    "batch": true,
+    "capabilities": [
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Arabic-only transcription.",
+    "first_seen": "2026-12-06",
+    "id": "bayan_ar",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "languages": [
+      "ar"
+    ],
+    "max_audio_seconds": 14400,
+    "meta": {
+      "fast_max_audio_seconds": 1800,
+      "fast_transcription": true,
+      "options": "ITN and redaction are batch options"
+    },
+    "name": "Bayan Arabic",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "currency": "SAR",
+      "notes": "Batch ASR rate per audio hour, no-plan credit rate (0.667 SAR per 1,000 credits); plan rows need a monthly plan (49-649 SAR/month). Realtime ASR, which takes no model key, is 1.80 SAR per audio hour without a plan. The page gives no separate rate for fast transcription. 5,000 free credits on sign-up.",
+      "price": 1.0,
+      "source_url": "https://voice.humain.com/#pricing",
+      "unit": "hour",
+      "variants": [
+        {
+          "applies_to": "Starter plan",
+          "price": 0.98,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Basic plan",
+          "price": 0.9,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Premium plan",
+          "price": 0.84,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Pro plan",
+          "price": 0.82,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Scale plan",
+          "price": 0.75,
+          "unit": "hour"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.voice.humain.com/en/models",
+        "https://docs.voice.humain.com/en/concepts",
+        "https://docs.voice.humain.com/en/api-guides/batch-rest",
+        "https://docs.voice.humain.com/en/api-guides/errors-and-rate-limits",
+        "https://voice.humain.com/#pricing",
+        "https://docs.voice.humain.com/en/api-guides/http-tts-openai",
+        "https://docs.voice.humain.com/en/recipes/emotion-and-style"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "Arabic-only recordings",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "batch": true,
+    "capabilities": [
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Model used for language `auto`; the docs list its languages as 'Any' and no SDK constant exists.",
+    "first_seen": "2026-12-06",
+    "id": "bayan_auto",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "max_audio_seconds": 14400,
+    "meta": {
+      "fast_max_audio_seconds": 1800,
+      "fast_transcription": true,
+      "languages_as_documented": "Any"
+    },
+    "name": "Bayan auto",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "currency": "SAR",
+      "notes": "Batch ASR rate per audio hour, no-plan credit rate (0.667 SAR per 1,000 credits); plan rows need a monthly plan (49-649 SAR/month). Realtime ASR, which takes no model key, is 1.80 SAR per audio hour without a plan. The page gives no separate rate for fast transcription. 5,000 free credits on sign-up.",
+      "price": 1.0,
+      "source_url": "https://voice.humain.com/#pricing",
+      "unit": "hour",
+      "variants": [
+        {
+          "applies_to": "Starter plan",
+          "price": 0.98,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Basic plan",
+          "price": 0.9,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Premium plan",
+          "price": 0.84,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Pro plan",
+          "price": 0.82,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Scale plan",
+          "price": 0.75,
+          "unit": "hour"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.voice.humain.com/en/models",
+        "https://docs.voice.humain.com/en/concepts",
+        "https://docs.voice.humain.com/en/api-guides/batch-rest",
+        "https://docs.voice.humain.com/en/api-guides/errors-and-rate-limits",
+        "https://voice.humain.com/#pricing",
+        "https://docs.voice.humain.com/en/api-guides/http-tts-openai",
+        "https://docs.voice.humain.com/en/recipes/emotion-and-style"
+      ]
+    },
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "alias_of": "bayan_cs_ar_en_v2",
+    "batch": true,
+    "capabilities": [
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Arabic, English and code-switched speech; the key follows the latest release.",
+    "first_seen": "2026-12-06",
+    "id": "bayan_cs_ar_en",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "max_audio_seconds": 14400,
+    "meta": {
+      "fast_max_audio_seconds": 1800,
+      "fast_transcription": true,
+      "options": "ITN and redaction are batch options"
+    },
+    "name": "Bayan Arabic-English code-switch",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "currency": "SAR",
+      "notes": "Batch ASR rate per audio hour, no-plan credit rate (0.667 SAR per 1,000 credits); plan rows need a monthly plan (49-649 SAR/month). Realtime ASR, which takes no model key, is 1.80 SAR per audio hour without a plan. The page gives no separate rate for fast transcription. 5,000 free credits on sign-up.",
+      "price": 1.0,
+      "source_url": "https://voice.humain.com/#pricing",
+      "unit": "hour",
+      "variants": [
+        {
+          "applies_to": "Starter plan",
+          "price": 0.98,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Basic plan",
+          "price": 0.9,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Premium plan",
+          "price": 0.84,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Pro plan",
+          "price": 0.82,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Scale plan",
+          "price": 0.75,
+          "unit": "hour"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.voice.humain.com/en/models",
+        "https://docs.voice.humain.com/en/concepts",
+        "https://docs.voice.humain.com/en/api-guides/batch-rest",
+        "https://docs.voice.humain.com/en/api-guides/errors-and-rate-limits",
+        "https://voice.humain.com/#pricing",
+        "https://docs.voice.humain.com/en/api-guides/http-tts-openai",
+        "https://docs.voice.humain.com/en/recipes/emotion-and-style"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "Arabic, English or mixed speech",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "batch": true,
+    "capabilities": [
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Arabic, English and code-switched speech, pinned to the current release.",
+    "first_seen": "2026-12-06",
+    "id": "bayan_cs_ar_en_v2",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "max_audio_seconds": 14400,
+    "meta": {
+      "fast_max_audio_seconds": 1800,
+      "fast_transcription": true,
+      "options": "ITN and redaction are batch options"
+    },
+    "name": "Bayan Arabic-English code-switch v2",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "currency": "SAR",
+      "notes": "Batch ASR rate per audio hour, no-plan credit rate (0.667 SAR per 1,000 credits); plan rows need a monthly plan (49-649 SAR/month). Realtime ASR, which takes no model key, is 1.80 SAR per audio hour without a plan. The page gives no separate rate for fast transcription. 5,000 free credits on sign-up.",
+      "price": 1.0,
+      "source_url": "https://voice.humain.com/#pricing",
+      "unit": "hour",
+      "variants": [
+        {
+          "applies_to": "Starter plan",
+          "price": 0.98,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Basic plan",
+          "price": 0.9,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Premium plan",
+          "price": 0.84,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Pro plan",
+          "price": 0.82,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Scale plan",
+          "price": 0.75,
+          "unit": "hour"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.voice.humain.com/en/models",
+        "https://docs.voice.humain.com/en/concepts",
+        "https://docs.voice.humain.com/en/api-guides/batch-rest",
+        "https://docs.voice.humain.com/en/api-guides/errors-and-rate-limits",
+        "https://voice.humain.com/#pricing",
+        "https://docs.voice.humain.com/en/api-guides/http-tts-openai",
+        "https://docs.voice.humain.com/en/recipes/emotion-and-style"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "results that must not change when a new release ships",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "batch": true,
+    "capabilities": [
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Listed with status 'Supported'; the docs give no languages for it.",
+    "first_seen": "2026-12-06",
+    "id": "fast_en",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "max_audio_seconds": 14400,
+    "meta": {
+      "fast_max_audio_seconds": 1800,
+      "fast_transcription": true,
+      "status": "Supported"
+    },
+    "name": "Fast English",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "currency": "SAR",
+      "notes": "Batch ASR rate per audio hour, no-plan credit rate (0.667 SAR per 1,000 credits); plan rows need a monthly plan (49-649 SAR/month). Realtime ASR, which takes no model key, is 1.80 SAR per audio hour without a plan. The page gives no separate rate for fast transcription. 5,000 free credits on sign-up.",
+      "price": 1.0,
+      "source_url": "https://voice.humain.com/#pricing",
+      "unit": "hour",
+      "variants": [
+        {
+          "applies_to": "Starter plan",
+          "price": 0.98,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Basic plan",
+          "price": 0.9,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Premium plan",
+          "price": 0.84,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Pro plan",
+          "price": 0.82,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Scale plan",
+          "price": 0.75,
+          "unit": "hour"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.voice.humain.com/en/models",
+        "https://docs.voice.humain.com/en/concepts",
+        "https://docs.voice.humain.com/en/api-guides/batch-rest",
+        "https://docs.voice.humain.com/en/api-guides/errors-and-rate-limits",
+        "https://voice.humain.com/#pricing",
+        "https://docs.voice.humain.com/en/api-guides/http-tts-openai",
+        "https://docs.voice.humain.com/en/recipes/emotion-and-style"
+      ]
+    },
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "batch": true,
+    "capabilities": [
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Arabic transcription of 8 kHz phone-call recordings; batch only.",
+    "first_seen": "2026-12-06",
+    "id": "nida_8k_ar",
+    "interfaces": [
+      "http"
+    ],
+    "languages": [
+      "ar"
+    ],
+    "max_audio_seconds": 14400,
+    "meta": {
+      "fast_transcription": false,
+      "options": "ITN and redaction are batch options"
+    },
+    "name": "Nida Arabic telephony (8 kHz)",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "currency": "SAR",
+      "notes": "Batch ASR rate per audio hour, no-plan credit rate (0.667 SAR per 1,000 credits); plan rows need a monthly plan (49-649 SAR/month). Realtime ASR, which takes no model key, is 1.80 SAR per audio hour without a plan. The page gives no separate rate for fast transcription. 5,000 free credits on sign-up.",
+      "price": 1.0,
+      "source_url": "https://voice.humain.com/#pricing",
+      "unit": "hour",
+      "variants": [
+        {
+          "applies_to": "Starter plan",
+          "price": 0.98,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Basic plan",
+          "price": 0.9,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Premium plan",
+          "price": 0.84,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Pro plan",
+          "price": 0.82,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Scale plan",
+          "price": 0.75,
+          "unit": "hour"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.voice.humain.com/en/models",
+        "https://docs.voice.humain.com/en/concepts",
+        "https://docs.voice.humain.com/en/api-guides/batch-rest",
+        "https://docs.voice.humain.com/en/api-guides/errors-and-rate-limits",
+        "https://voice.humain.com/#pricing",
+        "https://docs.voice.humain.com/en/api-guides/http-tts-openai",
+        "https://docs.voice.humain.com/en/recipes/emotion-and-style"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "8 kHz phone-call recordings in Arabic",
+    "sample_rates_hz": [
+      8000
+    ],
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "batch": true,
+    "capabilities": [
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Listed with status 'Supported'; the docs give no languages for it.",
+    "first_seen": "2026-12-06",
+    "id": "nida_ar",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "max_audio_seconds": 14400,
+    "meta": {
+      "fast_max_audio_seconds": 1800,
+      "fast_transcription": true,
+      "status": "Supported"
+    },
+    "name": "Nida Arabic",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "currency": "SAR",
+      "notes": "Batch ASR rate per audio hour, no-plan credit rate (0.667 SAR per 1,000 credits); plan rows need a monthly plan (49-649 SAR/month). Realtime ASR, which takes no model key, is 1.80 SAR per audio hour without a plan. The page gives no separate rate for fast transcription. 5,000 free credits on sign-up.",
+      "price": 1.0,
+      "source_url": "https://voice.humain.com/#pricing",
+      "unit": "hour",
+      "variants": [
+        {
+          "applies_to": "Starter plan",
+          "price": 0.98,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Basic plan",
+          "price": 0.9,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Premium plan",
+          "price": 0.84,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Pro plan",
+          "price": 0.82,
+          "unit": "hour"
+        },
+        {
+          "applies_to": "Scale plan",
+          "price": 0.75,
+          "unit": "hour"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.voice.humain.com/en/models",
+        "https://docs.voice.humain.com/en/concepts",
+        "https://docs.voice.humain.com/en/api-guides/batch-rest",
+        "https://docs.voice.humain.com/en/api-guides/errors-and-rate-limits",
+        "https://voice.humain.com/#pricing",
+        "https://docs.voice.humain.com/en/api-guides/http-tts-openai",
+        "https://docs.voice.humain.com/en/recipes/emotion-and-style"
+      ]
+    },
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "mp3",
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "emotion",
+      "style_control",
+      "voice_cloning"
+    ],
+    "description": "HUMAIN Voice's only text-to-speech model; voices speak Arabic in their own dialect and English, chosen by the script of the text.",
+    "first_seen": "2026-12-06",
+    "id": "nebula",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "max_text_chars": 1500,
+    "meta": {
+      "emotion_style_note": "tags such as [happy] or a news style, where the voice's profile lists them",
+      "voice_cloning_note": "voice_references: one mono PCM16 WAV clip (up to 15 s) and its transcript adapt the voice to a speaker; not on the OpenAI-compatible route"
+    },
+    "name": "Nebula",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "currency": "SAR",
+      "notes": "0.224 SAR per 1,000 characters at the no-plan credit rate; plan rows need a monthly plan (49-649 SAR/month). 5,000 free credits on sign-up.",
+      "price": 0.000224,
+      "source_url": "https://voice.humain.com/#pricing",
+      "unit": "character",
+      "variants": [
+        {
+          "applies_to": "Starter plan",
+          "price": 0.00022,
+          "unit": "character"
+        },
+        {
+          "applies_to": "Basic plan",
+          "price": 0.000202,
+          "unit": "character"
+        },
+        {
+          "applies_to": "Premium plan",
+          "price": 0.000189,
+          "unit": "character"
+        },
+        {
+          "applies_to": "Pro plan",
+          "price": 0.000184,
+          "unit": "character"
+        },
+        {
+          "applies_to": "Scale plan",
+          "price": 0.000169,
+          "unit": "character"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.voice.humain.com/en/models",
+        "https://docs.voice.humain.com/en/concepts",
+        "https://docs.voice.humain.com/en/api-guides/batch-rest",
+        "https://docs.voice.humain.com/en/api-guides/errors-and-rate-limits",
+        "https://voice.humain.com/#pricing",
+        "https://docs.voice.humain.com/en/api-guides/http-tts-openai",
+        "https://docs.voice.humain.com/en/recipes/emotion-and-style"
+      ]
+    },
+    "sample_rates_hz": [
+      16000,
+      24000
+    ],
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  }
+]

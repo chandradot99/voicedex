@@ -1,0 +1,38 @@
+{
+  "access": "self_serve",
+  "description": "HUMAIN Voice is the Arabic-first speech platform of HUMAIN, built in Saudi Arabia, with data residency in the Kingdom. Its API sells batch, fast and realtime speech-to-text for Arabic, English and code-switched speech (including an 8 kHz Arabic telephony model), text-to-speech in Saudi, Levantine, Moroccan and Egyptian Arabic voices that also speak English, and a hosted Voice Agent in beta. Usage is billed in prepaid credits priced in Saudi riyals.",
+  "docs_urls": [
+    "https://docs.voice.humain.com/en/models",
+    "https://docs.voice.humain.com/en/concepts",
+    "https://docs.voice.humain.com/en/api-guides/batch-rest",
+    "https://docs.voice.humain.com/en/api-guides/errors-and-rate-limits",
+    "https://voice.humain.com/#pricing",
+    "https://docs.voice.humain.com/en/api-guides/http-tts-openai",
+    "https://docs.voice.humain.com/en/recipes/emotion-and-style"
+  ],
+  "headquarters": "SA",
+  "id": "humain",
+  "last_synced": "2026-12-06",
+  "links": {
+    "api_reference": "https://docs.voice.humain.com/en/api-reference",
+    "docs": "https://docs.voice.humain.com/en",
+    "pricing": "https://voice.humain.com/#pricing"
+  },
+  "name": "HUMAIN",
+  "source": "docs",
+  "type": "both",
+  "voices_source": {
+    "as_of": "2026-12-06",
+    "method": "docs",
+    "urls": [
+      "https://docs.voice.humain.com/en/models",
+      "https://docs.voice.humain.com/en/concepts",
+      "https://docs.voice.humain.com/en/api-guides/batch-rest",
+      "https://docs.voice.humain.com/en/api-guides/errors-and-rate-limits",
+      "https://voice.humain.com/#pricing",
+      "https://docs.voice.humain.com/en/api-guides/http-tts-openai",
+      "https://docs.voice.humain.com/en/recipes/emotion-and-style"
+    ]
+  },
+  "website": "https://voice.humain.com"
+}

@@ -1,0 +1,144 @@
+[
+  {
+    "accent": "saudi",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "first_seen": "2026-12-06",
+    "id": "mul_abdulaziz",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "meta": {
+      "dialect": "ars",
+      "id_note": "The API takes the voice profile UUID from the tts_voice_list event (ids differ per environment); this is the documented label.",
+      "label": "mul_abdulaziz"
+    },
+    "name": "Abdulaziz",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "saudi",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "first_seen": "2026-12-06",
+    "id": "mul_abdullah",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "meta": {
+      "dialect": "ars",
+      "id_note": "The API takes the voice profile UUID from the tts_voice_list event (ids differ per environment); this is the documented label.",
+      "label": "mul_abdullah"
+    },
+    "name": "Abdullah",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "levantine",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "first_seen": "2026-12-06",
+    "id": "mul_fadi",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "meta": {
+      "dialect": "apc",
+      "id_note": "The API takes the voice profile UUID from the tts_voice_list event (ids differ per environment); this is the documented label.",
+      "label": "mul_fadi"
+    },
+    "name": "Fadi",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "saudi",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "first_seen": "2026-12-06",
+    "id": "mul_nourah",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "meta": {
+      "default_voice_agent": true,
+      "dialect": "ars",
+      "id_note": "The API takes the voice profile UUID from the tts_voice_list event (ids differ per environment); this is the documented label.",
+      "label": "mul_nourah"
+    },
+    "name": "Nourah",
+    "preview_url": "https://docs.voice.humain.com/tts-delivery-samples/nourah_neutral_en.mp3",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "saudi",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "first_seen": "2026-12-06",
+    "id": "mul_sara",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "meta": {
+      "dialect": "ars",
+      "id_note": "The API takes the voice profile UUID from the tts_voice_list event (ids differ per environment); this is the documented label.",
+      "label": "mul_sara"
+    },
+    "name": "Sara",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "moroccan",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "first_seen": "2026-12-06",
+    "id": "mul_yassin",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "meta": {
+      "dialect": "ary",
+      "id_note": "The API takes the voice profile UUID from the tts_voice_list event (ids differ per environment); this is the documented label.",
+      "label": "mul_yassin"
+    },
+    "name": "Yassin",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "egyptian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "first_seen": "2026-12-06",
+    "id": "mul_youssef",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "meta": {
+      "dialect": "arz",
+      "id_note": "The API takes the voice profile UUID from the tts_voice_list event (ids differ per environment); this is the documented label.",
+      "label": "mul_youssef"
+    },
+    "name": "Youssef",
+    "updated_at": "2026-12-06"
+  }
+]
