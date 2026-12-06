@@ -4,7 +4,7 @@
     "https://huggingface.co/api/models?author=moonshine-ai&pipeline_tag=automatic-speech-recognition",
     "https://huggingface.co/api/models?author=moonshine-ai&pipeline_tag=text-to-speech"
   ],
-  "description": "Moonshine AI is a US company that publishes Moonshine Voice, an open-source toolkit for on-device voice interfaces, and its own speech-to-text models trained from scratch. They run locally on phones, desktops, browsers (WebAssembly) and Raspberry Pi with no account or API key, and it sells no hosted API. English and all streaming models are MIT-licensed; legacy non-streaming models for other languages use the non-commercial Moonshine Community License.",
+  "description": "Moonshine Voice is an open-source toolkit for on-device voice interfaces with its own speech-to-text models trained from scratch, first built by the US startup Moonshine AI. The company went into liquidation in November 2026; its founder bought the IP, data and code and continues the project on GitHub, funded by existing customers. The models run locally on phones, desktops, browsers (WebAssembly) and Raspberry Pi with no account or API key, and there is no hosted API. English and all streaming models are MIT-licensed; legacy non-streaming models for other languages use the non-commercial Moonshine Community License.",
   "headquarters": "US",
   "id": "moonshine",
   "integrations": [
