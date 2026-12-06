@@ -1,0 +1,62 @@
+[
+  {
+    "capabilities": [
+      "barge_in",
+      "emotion",
+      "function_calling",
+      "transcription",
+      "turn_detection",
+      "voice_cloning"
+    ],
+    "description": "Deepslate's end-to-end speech-to-speech model for realtime voice agents; it understands speech directly and speaks through Deepslate-hosted voices (or an external TTS).",
+    "first_seen": "2026-12-06",
+    "id": "opal-v2.1",
+    "interfaces": [
+      "webrtc",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "*"
+    ],
+    "meta": {
+      "access_param": "model id appended to the realtime WebSocket path (.../realtime/opal-v2.1); platform default when omitted",
+      "compliance_note": "Homepage: GDPR compliant, ISO 27001 certified, all data processed and stored in the EU",
+      "excluded": "opal-v3.0-preview (Preview; must be enabled per organization on request)",
+      "languages_note": "27 languages (not listed by name)",
+      "other_transports": [
+        "sip"
+      ],
+      "tts_output": "Hosted TTS (Deepslate voices or inline voice clone from 10-15 s reference audio) or ElevenLabs with your own key; without TTS config the model streams text"
+    },
+    "name": "Opal v2.1",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "currency": "EUR",
+      "free_quota": {
+        "amount": 750.0,
+        "period": "once",
+        "unit": "minute"
+      },
+      "notes": "Promo: release pricing for early builders, pay-as-you-go, 2 ct/min instead of the regular 10 ct/min; 'available for a limited time' and 'may change for new sign-ups after the launch period' (no end date published). Excl. VAT. €15 starter credit (750 minutes at the release rate), no card. 10 concurrent calls included; extra lines 99 €/mo (+10) or 249 €/mo (30 total). Enterprise custom.",
+      "price": 0.02,
+      "source_url": "https://deepslate.eu/",
+      "unit": "minute"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://docs.deepslate.eu/opal.md",
+        "https://docs.deepslate.eu/api-reference/realtime.md",
+        "https://docs.deepslate.eu/websocket.md",
+        "https://deepslate.eu/"
+      ]
+    },
+    "regions": [
+      "eu"
+    ],
+    "type": "sts",
+    "updated_at": "2026-12-06"
+  }
+]

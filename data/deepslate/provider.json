@@ -1,0 +1,29 @@
+{
+  "access": "self_serve",
+  "compliance": [
+    "gdpr",
+    "iso27001"
+  ],
+  "description": "Deepslate GmbH is a German company that builds Opal, its own end-to-end speech-to-speech model for realtime voice agents in 27 languages. It sells pay-as-you-go access per minute through a self-serve platform with assistants (inbound calls) and agents (outbound calls), WebSocket and WebRTC APIs, SIP, Python and Node SDKs and LiveKit and Pipecat plugins. Data is processed and stored in the EU; enterprise customers can self-host.",
+  "docs_urls": [
+    "https://docs.deepslate.eu/opal.md",
+    "https://docs.deepslate.eu/api-reference/realtime.md",
+    "https://docs.deepslate.eu/websocket.md",
+    "https://deepslate.eu/"
+  ],
+  "headquarters": "DE",
+  "id": "deepslate",
+  "last_synced": "2026-12-06",
+  "links": {
+    "api_reference": "https://docs.deepslate.eu/api-reference/introduction",
+    "docs": "https://docs.deepslate.eu",
+    "pricing": "https://deepslate.eu/#pricing"
+  },
+  "name": "deepslate",
+  "regions": [
+    "eu"
+  ],
+  "source": "docs",
+  "type": "sts",
+  "website": "https://deepslate.eu"
+}
