@@ -1,0 +1,39 @@
+{
+  "access": "self_serve",
+  "api_urls": [
+    "https://api.paxalabs.com/v1/models",
+    "https://api.paxalabs.com/v1/voices"
+  ],
+  "description": "Paxa Labs is a Bangkok-based company selling one credit-billed HTTP API for Thai, English and Mandarin Chinese text-to-speech, multilingual speech-to-text, document OCR and translation. Its TTS models (Paxa TTS Flash and Flash v2) stream over HTTP and WebSocket, and its speech-to-text models, for recordings and realtime voice agents, are research previews. The API also serves OpenAI-compatible speech and transcription endpoints.",
+  "docs_urls": [
+    "https://paxalabs.com/docs/speech-to-text.md",
+    "https://paxalabs.com/docs/api/stt.md",
+    "https://paxalabs.com/docs/api/stt-live.md",
+    "https://paxalabs.com/speech-to-text.md",
+    "https://paxalabs.com/docs/text-to-speech.md",
+    "https://paxalabs.com/docs/api/text-to-speech.md",
+    "https://paxalabs.com/docs/live-streaming.md",
+    "https://paxalabs.com/text-to-speech.md",
+    "https://paxalabs.com/pricing"
+  ],
+  "headquarters": "TH",
+  "id": "paxalabs",
+  "last_synced": "2026-12-06",
+  "links": {
+    "api_reference": "https://paxalabs.com/docs/api/models",
+    "docs": "https://paxalabs.com/docs",
+    "pricing": "https://paxalabs.com/pricing"
+  },
+  "name": "Paxa Labs",
+  "source": "mixed",
+  "type": "both",
+  "voices_source": {
+    "as_of": "2026-12-06",
+    "method": "api",
+    "urls": [
+      "https://api.paxalabs.com/v1/models",
+      "https://api.paxalabs.com/v1/voices"
+    ]
+  },
+  "website": "https://paxalabs.com"
+}

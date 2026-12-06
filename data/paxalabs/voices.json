@@ -1,0 +1,1220 @@
+[
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Patient, reassuring voice for coaching, wellbeing lessons, and step-by-step explanations.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "baitoey",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Bai Toey",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Sweet, youthful voice for characters and light stories.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "bualoi",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Bua Loi",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Hesitant, heartfelt voice for love stories, visual novels, and tender scenes.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "chormuang",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Chor Muang",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Clear, knowledgeable lecturer for classes, e-learning, and explainers.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "chuchi",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Chu Chi",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Kind, attentive English voice for support lines and onboarding.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "cookie",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Cookie",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1"
+    ],
+    "description": "Cheerful English voice for promos and demos.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "donut",
+    "languages": [
+      "en"
+    ],
+    "name": "Donut",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Deep, dark, unhurried English reader for long fiction, documentaries, and trailers.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "espresso",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Espresso",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Captivating narrator for long reads and explainers.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "foithong",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Foi Thong",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Noble, resonant voice for fantasy heroes, epic audio drama, and games.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "hormok",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Hor Mok",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Rough, menacing villain voice for games, audio drama, and animation.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "kaengpa",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Kaeng Pa",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Big, dramatic voice for movie trailers, game reveals, and launch films.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "kaengphet",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Kaeng Phet",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "emotion",
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Easygoing male voice that changes mood with emotion tags written into the text: happy, sad, angry, or afraid.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "kaprao",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "meta": {
+      "emotion_tags": [
+        "neutral",
+        "calm",
+        "normal",
+        "plain",
+        "happy",
+        "excited",
+        "cheerful",
+        "joyful",
+        "amazed",
+        "laughing",
+        "sad",
+        "crying",
+        "sorrowful",
+        "gloomy",
+        "disappointed",
+        "angry",
+        "shouting",
+        "furious",
+        "annoyed",
+        "frustrated",
+        "afraid",
+        "scared",
+        "fearful",
+        "nervous",
+        "terrified",
+        "anxious"
+      ],
+      "experimental_on": [
+        "paxa-tts-flash-v1"
+      ]
+    },
+    "name": "Kaprao",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "High-energy commentator for esports, match highlights, and launch trailers.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "khaijiao",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Khai Jiao",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "emotion",
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Natural conversational voice that changes mood with emotion tags written into the text: happy, sad, angry, or afraid.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "khanomchan",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "meta": {
+      "emotion_tags": [
+        "neutral",
+        "calm",
+        "normal",
+        "plain",
+        "happy",
+        "excited",
+        "cheerful",
+        "joyful",
+        "amazed",
+        "laughing",
+        "sad",
+        "crying",
+        "sorrowful",
+        "gloomy",
+        "disappointed",
+        "angry",
+        "shouting",
+        "furious",
+        "annoyed",
+        "frustrated",
+        "afraid",
+        "scared",
+        "fearful",
+        "nervous",
+        "terrified",
+        "anxious"
+      ],
+      "experimental_on": [
+        "paxa-tts-flash-v1"
+      ]
+    },
+    "name": "Khanom Chan",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Calm, unhurried elder voice and the roster's male lead: documentary, heritage storytelling, and narration.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "khanomkrok",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Khanom Krok",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Low, gentle male voice for love stories, audio drama, and sleep tracks.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "khaolam",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Khao Lam",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Low, unhurried male voice for guided breathing, wellbeing narration, and slow documentary.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "khaoniao",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Khao Niao",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "northern",
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1"
+    ],
+    "description": "Northern-accented voice with a soft Lanna cadence.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "khaosoi",
+    "languages": [
+      "th"
+    ],
+    "name": "Khao Soi",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Good-humored fatherly voice for family brands, how-to clips, and everyday stories.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "khaotom",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Khao Tom",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Goofy, good-natured sidekick for cartoons, kids' content, and playful ads.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "kluaytod",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Kluay Tod",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Unhurried, kindly grandfather voice for bedtime stories, folk tales, and life lessons.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "krayasat",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Krayasat",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Machine-like voice for sci-fi characters, games, and system announcements.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "krongkraeng",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Krong Kraeng",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "isan",
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1"
+    ],
+    "description": "Isan-accented male voice for regional content.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "larb",
+    "languages": [
+      "th"
+    ],
+    "name": "Larb",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Polished English voice for brand films.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "latte",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Latte",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Slow, close-mic delivery for mindfulness sessions and sleep audio.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "lodchong",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Lod Chong",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Light, childlike voice for characters and playful spots.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "lukchup",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Luk Chup",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Cold, cutting voice for villainesses, sorceresses, and dark fantasy.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "makham",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Makham",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Deep, steady leading-man voice for trailers, drama, and announcements.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "massaman",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Massaman",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Unhurried, precise voice-over for documentaries, travel films, and museum guides.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "matum",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Matum",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Stern, commanding elder voice for grandmother roles, folk tales, and ghost stories.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "miangkham",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Miang Kham",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Close, gentle, low-volume English voice for bedtime, wellness, and companion speech.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "mocha",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Mocha",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Confident, streetwise voice for ads and shorts.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "mooping",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Moo Ping",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Motivating, high-tempo voice for workouts, fitness apps, and training videos.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "nammanao",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Nam Manao",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Husky, low alto for brand stories, drama, and late-night talk.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "namprik",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Nam Prik",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Bright, energetic voice and the roster's female lead: promos, social clips, and everyday product speech.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "nomyen",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Nom Yen",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Relaxed low drawl for chill content and late-night radio.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "oliang",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Oliang",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Low, rich Mandarin narrator for audio novels, brand reads, and late-night stories.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "oolong",
+    "languages": [
+      "zh",
+      "en",
+      "th"
+    ],
+    "name": "Oolong",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1"
+    ],
+    "description": "Thai-English code-switching MC for events and lifestyle content.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "padthai",
+    "languages": [
+      "th"
+    ],
+    "name": "Pad Thai",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Polished, theatrical delivery with a stage actor's gravitas.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "panang",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Panang",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Laid-back student voice for campus content, study vlogs, and everyday chat.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "plathu",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Pla Thu",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Sweet, cheerful idol voice for VTubers, virtual hosts, and fan content.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "puifai",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Pui Fai",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "southern",
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1"
+    ],
+    "description": "Southern-accented voice with a quick coastal cadence.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "roti",
+    "languages": [
+      "th"
+    ],
+    "name": "Roti",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Crisp, composed voice for AI assistants, smart devices, and in-app guidance.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "saku",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Saku",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Easy, chatty everyday voice for vlogs, reviews, and lifestyle clips.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "salim",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Salim",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Warm, magnetic voice with a late-night glow.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "sanaechan",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Sanae Chan",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Quiet male voice for sleep tracks and slow narration.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "sangkaya",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Sangkaya",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Bold, youthful lead for anime dubs, games, and TV series.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "satay",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Satay",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "isan",
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1"
+    ],
+    "description": "Isan-accented voice with local warmth.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "somtam",
+    "languages": [
+      "th"
+    ],
+    "name": "Som Tam",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Easygoing reader for audiobooks, recaps, and explainers.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "tako",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Tako",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Tender, melancholy Mandarin voice for drama recaps, audio novels, and companion speech.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "taohuay",
+    "languages": [
+      "zh",
+      "en",
+      "th"
+    ],
+    "name": "Tao Huay",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Crisp, authoritative read for news bulletins and corporate updates.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "thongek",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Thong Ek",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Bright, spirited lead for anime dubs, games, and TV series.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "thongyod",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Thong Yod",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1"
+    ],
+    "description": "Plain-spoken everyday English voice for tutorials.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "toast",
+    "languages": [
+      "en"
+    ],
+    "name": "Toast",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Room-lifting host voice for events, shows, and live announcements.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "todmun",
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "name": "Tod Mun",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Fast, hot, chatty best-friend voice for drama recaps, entertainment news, and social clips.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "tomyum",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Tom Yum",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Low, intimate delivery for late-night reads.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "tubtimkrob",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Tub Tim Krob",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1",
+      "paxa-tts-flash-v2"
+    ],
+    "description": "Hushed, breathy read for wind-downs and bedtime.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "woon",
+    "languages": [
+      "th",
+      "en",
+      "zh"
+    ],
+    "name": "Woon",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "paxa-tts-flash-v1"
+    ],
+    "description": "One of Paxa Labs' co-founders: a conversational podcast host with an easy live-mic feel.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "yoyo",
+    "languages": [
+      "th"
+    ],
+    "name": "Yoyo",
+    "updated_at": "2026-12-06"
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "audio_formats": [
+      "mulaw",
+      "pcm"
+    ],
+    "batch": false,
+    "capabilities": [
+      "custom_vocabulary",
+      "language_detection",
+      "word_timestamps"
+    ],
+    "description": "Research-preview realtime transcription over WebSocket for voice agents, with built-in turn detection and one final transcript per turn.",
+    "first_seen": "2026-12-06",
+    "id": "paxa-stt-lite-realtime-v1-preview",
+    "interfaces": [
+      "websocket"
+    ],
+    "languages": [
+      "*"
+    ],
+    "lifecycle": "beta",
+    "meta": {
+      "credits_per_hour": 750,
+      "encodings": [
+        "pcm_s16le",
+        "mulaw"
+      ],
+      "max_session_seconds": 14400,
+      "min_request_credits": 0.1
+    },
+    "name": "Paxa STT Lite Realtime",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "750 credits per hour of audio at 1,000 credits = $1 (pay-as-you-go refill); same rate on every plan.",
+      "price_usd": 0.75,
+      "source_url": "https://paxalabs.com/pricing",
+      "unit": "hour"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.paxalabs.com/v1/models",
+        "https://api.paxalabs.com/v1/voices"
+      ]
+    },
+    "released_on": "2026-09-23",
+    "sample_rates_hz": [
+      8000,
+      16000,
+      48000
+    ],
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "aac",
+      "flac",
+      "m4a",
+      "mp3",
+      "ogg",
+      "wav",
+      "webm"
+    ],
+    "batch": true,
+    "capabilities": [
+      "custom_vocabulary",
+      "language_detection",
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Research-preview transcription of recordings up to 120 minutes, verbatim in the language spoken (Thai, English, Mandarin or another language), with optional word timestamps, speaker turns and subtitles.",
+    "first_seen": "2026-12-06",
+    "id": "paxa-stt-lite-v1-preview",
+    "interfaces": [
+      "http"
+    ],
+    "languages": [
+      "*"
+    ],
+    "lifecycle": "beta",
+    "max_audio_seconds": 7200,
+    "meta": {
+      "credits_per_hour": 500,
+      "diarization_limit_seconds": 7200,
+      "max_bytes": 99614720,
+      "min_request_credits": 0.1
+    },
+    "name": "Paxa STT Lite",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "500 credits per hour of audio at 1,000 credits = $1 (pay-as-you-go refill); same rate on every plan.",
+      "price_usd": 0.5,
+      "source_url": "https://paxalabs.com/pricing",
+      "unit": "hour"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.paxalabs.com/v1/models",
+        "https://api.paxalabs.com/v1/voices"
+      ]
+    },
+    "released_on": "2026-09-09",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "mp3",
+      "opus",
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "emotion",
+      "prosody_control"
+    ],
+    "description": "First Paxa TTS model; each voice is designed around one language (Thai, English or Mandarin), with two experimental voices that read emotion tags.",
+    "first_seen": "2026-12-06",
+    "id": "paxa-tts-flash-v1",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "max_text_chars": 5000,
+    "meta": {
+      "credits_per_1k_chars": 10,
+      "max_stream_chars": 20000,
+      "min_request_credits": 0.1
+    },
+    "name": "Paxa TTS Flash",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "10 credits per 1,000 characters at 1,000 credits = $1 (pay-as-you-go refill); same rate on every plan. Timestamps bill at 1.25x, designed voices at 1.25x.",
+      "price_usd": 1e-05,
+      "source_url": "https://paxalabs.com/pricing",
+      "unit": "character"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.paxalabs.com/v1/models",
+        "https://api.paxalabs.com/v1/voices"
+      ]
+    },
+    "released_on": "2026-08-03",
+    "sample_rates_hz": [
+      24000
+    ],
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "alaw",
+      "mp3",
+      "mulaw",
+      "opus",
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "multi_speaker",
+      "prosody_control",
+      "ssml",
+      "style_control",
+      "voice_design"
+    ],
+    "description": "Flagship Thai, English and Mandarin Chinese TTS model; every voice speaks all three, with direction tags, SSML and designed voices.",
+    "first_seen": "2026-12-06",
+    "id": "paxa-tts-flash-v2",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "en",
+      "th",
+      "zh"
+    ],
+    "max_text_chars": 5000,
+    "meta": {
+      "credits_per_1k_chars": 10,
+      "max_stream_chars": 20000,
+      "min_request_credits": 0.1
+    },
+    "name": "Paxa TTS Flash v2",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "10 credits per 1,000 characters at 1,000 credits = $1 (pay-as-you-go refill); same rate on every plan. Timestamps bill at 1.25x, designed voices at 1.25x.",
+      "price_usd": 1e-05,
+      "source_url": "https://paxalabs.com/pricing",
+      "unit": "character"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.paxalabs.com/v1/models",
+        "https://api.paxalabs.com/v1/voices"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "Thai, English and Mandarin speech",
+    "released_on": "2026-10-16",
+    "sample_rates_hz": [
+      8000,
+      16000,
+      22050,
+      24000,
+      32000,
+      44100,
+      48000
+    ],
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  }
+]
