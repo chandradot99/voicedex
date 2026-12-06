@@ -1,0 +1,19 @@
+{
+  "access": "open_weights",
+  "api_urls": [
+    "https://huggingface.co/api/models?author=reazon-research&pipeline_tag=automatic-speech-recognition",
+    "https://huggingface.co/api/models?author=reazon-research&pipeline_tag=text-to-speech"
+  ],
+  "description": "ReazonSpeech is a Japanese speech-recognition project from Reazon Human Interaction Lab, the research lab of Tokyo-based Reazon Holdings. It publishes an open Japanese speech corpus of about 35,000 hours and speech-to-text models trained on it (NeMo, k2 and ESPnet versions), plus Japanese wav2vec2, HuBERT and Zipformer speech models. Models and the toolkit are Apache-2.0 and download from Hugging Face; there is no hosted API.",
+  "headquarters": "JP",
+  "id": "reazon",
+  "last_synced": "2026-12-06",
+  "links": {
+    "api_reference": "https://research.reazon.jp/projects/ReazonSpeech/api/index.html",
+    "docs": "https://research.reazon.jp/projects/ReazonSpeech/"
+  },
+  "name": "ReazonSpeech",
+  "source": "api",
+  "type": "stt",
+  "website": "https://research.reazon.jp/projects/ReazonSpeech/"
+}

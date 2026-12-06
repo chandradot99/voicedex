@@ -1,0 +1,30 @@
+[
+  {
+    "first_seen": "2026-12-06",
+    "id": "reazon-research/reazonspeech-nemo-v2",
+    "languages": [
+      "ja"
+    ],
+    "meta": {
+      "huggingface_repo": "reazon-research/reazonspeech-nemo-v2"
+    },
+    "name": "reazonspeech-nemo-v2",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/reazon-research/reazonspeech-nemo-v2"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=reazon-research&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=reazon-research&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2024-01-30",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  }
+]
