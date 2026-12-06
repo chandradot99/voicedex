@@ -156,7 +156,7 @@ Retired orgs with live weights: coqui (XTTS-v2, CPML), resemble (Chatterbox), hu
 
 ## 5. Watchlist (re-check next quarter; not enough evidence yet)
 
-Last discovery pass: 2026-11-18 (`/catalog-refresh discover` updates this line).
+Last discovery pass: 2026-12-06 (`/catalog-refresh discover` updates this line).
 
 Viettel AI (API docs browser-only, prices on request), Lahajati (docs 404), Ramsa (AED), Narakeet (are the voices its own?), Argmax
 WhisperKit, Fireworks streaming ASR, Soniqo, Sanas, Krisp translation, T-Bank VoiceKit, Muxlisa (UZ), AyaSpeech (GH),
@@ -181,7 +181,20 @@ successor clears 10k), China Telecom AI (on Artificial Analysis STT; not yet vet
 $0.055/min; add as a Lokutor sts model in a docs pass).
 Excluded 2026-11-30: ThunderPhone (orchestrator over third-party engines + margin), Sprag (hosts Qwen3-Omni/ASR/TTS;
 §6 candidate), Otter (meeting app; no speech API), Talkscriber (pivoted to an insurance co-pilot; no key path).
-Left the watchlist: Baidu, Krutrim, Vbee, Aivis (added); Kotoba (being acquired by ElevenLabs, announced 2026-11-17).
+Added 2026-12-06: Youdao 有道智云 (CN; own TTS/ASR with public docs and CNY prices, but docs are partly login-rendered —
+next pass), VNPT SmartVoice (VN; VND prices, docs are a JS app — needs a browser pass), Vosk / Alpha Cephei (STT; 15.3k
+stars, weights hosted on alphacephei.com, not HF — needs a custom syncer), Amphion (MaskGCT/Vevo; 10.4k stars but a
+toolkit, MaskGCT cc-by-nc), ESPnet and SpeechBrain (toolkits at the 10k-star line; policy call: toolkit ≠ model
+publisher), Salesforce SOV-Transcribe-1 / SOV-Omni-1-Mini (below the bar), Neuphonic NeuTTS Air (915 likes; attach as
+neuphonic open weights at 1k), StepFun Step-Audio-2-mini and Tencent AuK (below the bar), inclusionAI Ming TTS, Mobvoi
+(CN-only, browser docs), Fano Labs, Revolab, MERaLiON (gated), Hakim AI (ownership unclear), BharatGen (non-commercial,
+API waitlist), Cybernet AI, HeyBreez, Voqal (no API yet), nineninesix gepard (196k/30d, near the bar), DeepL translated
+speech (Aure v2, no model id), Amazon Transcribe Turbo (preview, no model id), Kotoba (ElevenLabs deal not closed).
+Excluded 2026-12-06: Voiser (no developer API), Vozy (platform), Simplismart (host), Telnyx resale of Fish Audio,
+Sakura AI Engine (hosts VOICEVOX), Zalo AI (no docs), Weverse Brain (B2B), Fairy Devices mimi (no docs/prices), Spark-TTS
+(no push in 12 months), anomalous-download repos (ai-coustics, Replica-Harf, uzbek-stt, kokoro tuner), CrisperWhisper.
+Left the watchlist: Baidu, Krutrim, Vbee, Aivis (added); Kotoba (being acquired by ElevenLabs, announced 2026-11-17);
+HUMAIN and higurashi (added 2026-12-06).
 **Coverage holes with no viable vendor found:** Nepal (Reverie covers ne), Indonesia (Prosa only), Persian (Iran is
 sanctioned; no API), Burmese, Khmer, Sinhala, LatAm independents. Filled 2026-11: Philippines (Proto), Mongolia (Chimege).
 
@@ -246,3 +259,13 @@ Added 7 providers: palabra (GB; realtime speech translation, STT, TTS), lokutor 
 language TTS, INR), kalpa (US; TTS, enterprise), heygen (US; HeyGen Voice 1 TTS), silma (Arabic/English TTS; API
 syncer on its public model list), moonshine (US; open-weights on-device STT). Open weights attached to alibaba, ibm
 and meta. Watchlist and exclusions updated in §5.
+
+## Status — 2026-12-06, full pass (branch `refresh/2026-12-06`)
+
+Four segments (US/EU + clouds, East/SE Asia, India/MENA/Africa/LatAm/CIS, open weights + news). Added 8 providers:
+deepslate (DE; Opal STS), aircaps (US; STT), chariot (IN; Indic TTS/STT), humain (SA; Arabic dialect STT/TTS, SAR),
+fanar (QA; Aura STT/TTS, enterprise), paxalabs (TH; Thai TTS/STT, keyless model API), reazon (JP; ReazonSpeech open
+weights), higurashi (JP; Haru full-duplex STS open weights). Open weights attached to gradium (Phonon) and zhipu
+(GLM-ASR/TTS). HF repo bar now also admits ≥1M all-time downloads (matches the org bar). KugelAudio renamed elbic;
+Moonshine's company liquidated (project continues as open source). New models for alibaba, google-cloud, fishaudio,
+azure, elevenlabs, rime; lifecycle dates for alibaba and openai.
