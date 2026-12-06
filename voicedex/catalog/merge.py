@@ -250,10 +250,12 @@ def _merge_section(
 
     active_old = [r for r in existing if r.deprecated_at is None]
     to_deprecate = [r for r in active_old if r.id not in new_ids]
+    # A record whose published shutdown date has passed is an expected removal, not a sign of a partial fetch.
+    unexpected = [r for r in to_deprecate if not (getattr(r, "eol_date", None) and r.eol_date <= today)]
     if not allow_shrink:
         if active_old and not incoming:
             raise GuardError(f"{section}: upstream returned nothing but {len(active_old)} active records exist")
-        if len(active_old) >= SHRINK_MIN_ACTIVE and len(to_deprecate) / len(active_old) > SHRINK_LIMIT:
+        if len(active_old) >= SHRINK_MIN_ACTIVE and len(unexpected) / len(active_old) > SHRINK_LIMIT:
             raise GuardError(
                 f"{section}: would deprecate {len(to_deprecate)}/{len(active_old)} active records "
                 f"(> {SHRINK_LIMIT:.0%}) — looks like a partial fetch"

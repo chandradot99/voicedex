@@ -90,8 +90,12 @@ def seed_cache_from_data(provider_id: str, data_dir: Path) -> list[str]:
         return []
     pd = read_provider_dir(pdir)
     seeded = []
+    # Models past their published shutdown date are not reused, so merge deprecates them (deprecation policy),
+    # and voices that only worked with them go too.
+    today = date.today()
+    shut = {m.id for m in pd.models if m.eol_date and m.eol_date <= today}
     for t in ("stt", "tts", "sts"):
-        recs = [m for m in pd.models if m.type == t and m.deprecated_at is None
+        recs = [m for m in pd.models if m.type == t and m.deprecated_at is None and m.id not in shut
                 and m.provenance is not None and m.provenance.method == "docs"]
         path = _models_path(provider_id, t)
         if recs and not path.exists():
@@ -101,13 +105,16 @@ def seed_cache_from_data(provider_id: str, data_dir: Path) -> list[str]:
     vs = pd.provider.voices_source
     all_docs = vs is not None and vs.method == "docs"
     # API-voiced providers can carry docs-extracted voices too (meta.source == "docs", e.g. Deepgram Flux TTS)
-    voices = [v for v in pd.voices if v.deprecated_at is None and (all_docs or v.meta.get("source") == "docs")]
+    voices = [v for v in pd.voices if v.deprecated_at is None and (all_docs or v.meta.get("source") == "docs")
+              and not (v.compatible_models and "*" not in v.compatible_models and set(v.compatible_models) <= shut)]
     if voices and not _voices_path(provider_id).exists():
         rows = []
         for v in voices:
             d = v.model_dump(mode="json", exclude_none=True)
             for k in ("first_seen", "updated_at", "deprecated_at"):
                 d.pop(k, None)
+            if shut and d.get("compatible_models"):
+                d["compatible_models"] = [c for c in d["compatible_models"] if c not in shut]
             d["voice_id"] = d.pop("id")
             d["display_name"] = d.pop("name")
             rows.append(d)

@@ -102,3 +102,20 @@ def test_seed_docs_voices_of_an_api_voiced_provider(tmp_path):
     assert sync_script.seed_cache_from_data("acme", tmp_path / "data") == ["voices (1)"]
     import json
     assert [v["voice_id"] for v in json.loads(Path(".sync-cache/acme_voices.json").read_text())] == ["flux-y"]
+
+
+def test_reuse_skips_models_past_their_shutdown_date(tmp_path):
+    """Past-eol models aren't reused, so merge deprecates them; the shrink guard doesn't count them."""
+    models = [SyncModel(f"m{i}", f"M{i}", "tts", source="docs") for i in range(2)] + [
+        SyncModel(f"old{i}", f"Old{i}", "tts", source="docs", eol_date="2026-01-01") for i in range(2)]
+    result = SyncResult(stt_models=[], tts_models=models, tts_voices=[], source="docs")
+    pd, _ = merge(None, result, provider_id="acme", display_name="Acme", seeded_type="tts", today=date(2025, 12, 1))
+    write_provider_dir(tmp_path / "data" / "acme", pd)
+    sync_script.seed_cache_from_data("acme", tmp_path / "data")
+    cached = read_models_cache("acme", "tts")
+    assert sorted(m.model_id for m in cached) == ["m0", "m1"]
+    again = SyncResult(stt_models=[], tts_models=cached, tts_voices=[], source="docs")
+    # 2 of 4 would trip the 25% guard, but both removals are scheduled shutdowns
+    new, report = merge(read_provider_dir(tmp_path / "data" / "acme"), again, provider_id="acme",
+                        display_name="Acme", seeded_type="tts", today=date(2026, 12, 6))
+    assert {m.id for m in new.models if m.deprecated_at} == {"old0", "old1"}
