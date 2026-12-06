@@ -1,0 +1,19 @@
+{
+  "access": "open_weights",
+  "api_urls": [
+    "https://huggingface.co/api/models?author=higurashi-ai&pipeline_tag=automatic-speech-recognition",
+    "https://huggingface.co/api/models?author=higurashi-ai&pipeline_tag=text-to-speech",
+    "https://huggingface.co/api/models?author=higurashi-ai&pipeline_tag=audio-to-audio"
+  ],
+  "description": "higurashi Inc. (being renamed from DubGuild Inc.) is a Tokyo, Japan company founded in 2024 that researches speech foundation models. It publishes Haru, low-latency multilingual full-duplex spoken-dialogue models that listen and speak at the same time, as open weights on Hugging Face (Haru-4B and Haru-122B-A10B-Preview), with inference code on GitHub. It has no self-serve API; API and product integrations are by contact.",
+  "headquarters": "JP",
+  "id": "higurashi",
+  "last_synced": "2026-12-06",
+  "links": {
+    "docs": "https://www.higurashi.ai/haru4b/"
+  },
+  "name": "higurashi",
+  "source": "api",
+  "type": "sts",
+  "website": "https://www.higurashi.ai/"
+}

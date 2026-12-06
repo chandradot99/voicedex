@@ -1,0 +1,39 @@
+[
+  {
+    "first_seen": "2026-12-06",
+    "id": "higurashi-ai/Haru-4B",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "ja",
+      "ko",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "meta": {
+      "huggingface_repo": "higurashi-ai/Haru-4B"
+    },
+    "name": "Haru-4B",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/higurashi-ai/Haru-4B"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=higurashi-ai&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=higurashi-ai&pipeline_tag=text-to-speech",
+        "https://huggingface.co/api/models?author=higurashi-ai&pipeline_tag=audio-to-audio"
+      ]
+    },
+    "released_on": "2026-11-12",
+    "streaming": false,
+    "type": "sts",
+    "updated_at": "2026-12-06"
+  }
+]
