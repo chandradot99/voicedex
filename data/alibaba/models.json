@@ -294,6 +294,71 @@
     "updated_at": "2026-11-24"
   },
   {
+    "description": "Real-time full-duplex voice conversation model that keeps talking with the user while the application (Client mode) or a Model Studio backend model (Responses mode) works on the task.",
+    "first_seen": "2026-12-06",
+    "id": "qwen-audio-3.1-live",
+    "interfaces": [
+      "websocket"
+    ],
+    "meta": {
+      "deployment_regions": [
+        "Singapore"
+      ],
+      "docs_sources": [
+        "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live",
+        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+      ],
+      "function_calling_note": "intro says both modes integrate business tools via function calling; the capability table marks Function Calling 'Unsupported'",
+      "input_modalities": [
+        "text",
+        "audio"
+      ],
+      "max_concurrent_connections": 5,
+      "max_instruction_tokens": 65536,
+      "modes": [
+        "Client",
+        "Responses"
+      ],
+      "output_modalities": [
+        "text",
+        "audio"
+      ]
+    },
+    "name": "Qwen-Audio 3.1 Live",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "Singapore (international), billed per second of session duration, minimum 3 s per connection. China (Beijing) region: $0.000471/s. A backend model invoked in Responses mode is billed separately by tokens.",
+      "price_usd": 0.00071,
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live",
+      "unit": "second"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://www.alibabacloud.com/help/en/model-studio/models",
+        "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+        "https://www.alibabacloud.com/help/en/model-studio/model-depreciation.md",
+        "https://www.alibabacloud.com/help/en/model-studio/asr-model",
+        "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-api-reference",
+        "https://www.alibabacloud.com/help/en/model-studio/tts-model",
+        "https://www.alibabacloud.com/help/en/model-studio/non-realtime-tts-user-guide",
+        "https://www.alibabacloud.com/help/en/model-studio/s2s-model",
+        "https://www.alibabacloud.com/help/en/model-studio/realtime",
+        "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-realtime-user-guides",
+        "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-voice-list",
+        "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-voice-list",
+        "https://www.alibabacloud.com/help/en/model-studio/cosyvoice-voice-list"
+      ]
+    },
+    "regions": [
+      "asia"
+    ],
+    "released_on": "2026-11-23",
+    "type": "sts",
+    "updated_at": "2026-12-06"
+  },
+  {
     "audio_formats": [
       "pcm"
     ],
@@ -619,6 +684,7 @@
       "video_input"
     ],
     "description": "Previous-generation Qwen3-Omni real-time model snapshot over WebSocket.",
+    "eol_date": "2027-03-01",
     "family": "qwen3-omni-flash-realtime",
     "first_seen": "2026-11-16",
     "id": "qwen3-omni-flash-realtime-2025-09-15",
@@ -659,11 +725,13 @@
         "Singapore"
       ],
       "deployment_scope": "International",
+      "deprecation_notice": "Scheduled for retirement on 2027-03-01 (UTC+8; 'time subject to change') in Alibaba's 'Notice on the Decommissioning of Selected Legacy Models'; new purchases close 2026-12-30. No replacement named on the page.",
       "docs_sources": [
         "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
         "https://www.alibabacloud.com/help/en/model-studio/s2s-model",
         "https://www.alibabacloud.com/help/en/model-studio/client-events",
-        "https://www.alibabacloud.com/help/en/model-studio/realtime"
+        "https://www.alibabacloud.com/help/en/model-studio/realtime",
+        "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
       ],
       "docs_urls": [
         "https://www.alibabacloud.com/help/en/model-studio/s2s-model",
@@ -714,7 +782,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://www.alibabacloud.com/help/en/model-studio/models",
@@ -738,7 +806,7 @@
     "released_on": "2025-09-17",
     "snapshot_date": "2025-09-15",
     "type": "sts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "alias_of": "qwen3.5-livetranslate-flash-realtime-2026-05-19",
@@ -3604,6 +3672,7 @@
       "language_detection"
     ],
     "description": "Qwen3-ASR synchronous recognition of recordings up to 5 minutes via OpenAI-compatible or DashScope APIs, with optional streaming output.",
+    "eol_date": "2027-03-01",
     "first_seen": "2026-11-16",
     "id": "qwen3-asr-flash",
     "interfaces": [
@@ -3650,8 +3719,10 @@
         "Singapore",
         "US (Virginia)"
       ],
+      "deprecation_notice": "Scheduled for retirement on 2027-03-01 (UTC+8; 'time subject to change') in Alibaba's 'Notice on the Decommissioning of Selected Legacy Models'; new purchases close 2026-12-30. No replacement named on the page.",
       "docs_sources": [
-        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+        "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
       ],
       "docs_urls": [
         "https://www.alibabacloud.com/help/en/model-studio/asr-model",
@@ -3680,7 +3751,7 @@
       "unit": "second"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://www.alibabacloud.com/help/en/model-studio/models",
@@ -3708,7 +3779,7 @@
     ],
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -3736,6 +3807,7 @@
       "word_timestamps"
     ],
     "description": "Qwen3-ASR asynchronous transcription of files up to 12 hours (DashScope async API only).",
+    "eol_date": "2027-03-01",
     "first_seen": "2026-11-16",
     "id": "qwen3-asr-flash-filetrans",
     "interfaces": [
@@ -3781,8 +3853,10 @@
         "Singapore"
       ],
       "deployment_scope": "International",
+      "deprecation_notice": "Scheduled for retirement on 2027-03-01 (UTC+8; 'time subject to change') in Alibaba's 'Notice on the Decommissioning of Selected Legacy Models'; new purchases close 2026-12-30. No replacement named on the page.",
       "docs_sources": [
-        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+        "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
       ],
       "docs_urls": [
         "https://www.alibabacloud.com/help/en/model-studio/asr-model",
@@ -3809,7 +3883,7 @@
       "unit": "second"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://www.alibabacloud.com/help/en/model-studio/models",
@@ -3836,7 +3910,7 @@
     ],
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -3854,6 +3928,7 @@
       "language_detection"
     ],
     "description": "Qwen3-ASR real-time recognition over WebSocket with Base64 audio in JSON events and server VAD or client-committed turns.",
+    "eol_date": "2027-03-01",
     "first_seen": "2026-11-16",
     "id": "qwen3-asr-flash-realtime",
     "interfaces": [
@@ -3898,8 +3973,10 @@
         "Singapore"
       ],
       "deployment_scope": "International",
+      "deprecation_notice": "Scheduled for retirement on 2027-03-01 (UTC+8; 'time subject to change') in Alibaba's 'Notice on the Decommissioning of Selected Legacy Models'; new purchases close 2026-12-30. No replacement named on the page.",
       "docs_sources": [
-        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+        "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
       ],
       "docs_urls": [
         "https://www.alibabacloud.com/help/en/model-studio/asr-model",
@@ -3925,7 +4002,7 @@
       "unit": "second"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://www.alibabacloud.com/help/en/model-studio/models",
@@ -3952,7 +4029,7 @@
       16000
     ],
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
   },
   {
     "first_seen": "2026-11-30",
@@ -4219,6 +4296,7 @@
       "voice_cloning"
     ],
     "description": "CosyVoice v3 high-quality speech synthesis (WebSocket streaming).",
+    "eol_date": "2027-03-01",
     "family": "cosyvoice-v3",
     "first_seen": "2026-11-16",
     "id": "cosyvoice-v3-plus",
@@ -4258,8 +4336,10 @@
         "Singapore"
       ],
       "deployment_scope": "International",
+      "deprecation_notice": "Scheduled for retirement on 2027-03-01 (UTC+8; 'time subject to change') in Alibaba's 'Notice on the Decommissioning of Selected Legacy Models'; new purchases close 2026-12-30. No replacement named on the page.",
       "docs_sources": [
-        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+        "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
       ],
       "docs_urls": [
         "https://www.alibabacloud.com/help/en/model-studio/tts-model",
@@ -4295,7 +4375,7 @@
       "unit": "character"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://www.alibabacloud.com/help/en/model-studio/models",
@@ -4326,7 +4406,7 @@
       48000
     ],
     "type": "tts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -4953,6 +5033,7 @@
       }
     ],
     "description": "Qwen3-TTS non-real-time HTTP speech synthesis with multilingual and Chinese dialect system voices.",
+    "eol_date": "2027-03-01",
     "family": "qwen3-tts",
     "first_seen": "2026-11-16",
     "id": "qwen3-tts-flash",
@@ -4987,6 +5068,10 @@
         "Singapore"
       ],
       "deployment_scope": "International",
+      "deprecation_notice": "Scheduled for retirement on 2027-03-01 (UTC+8; 'time subject to change') in Alibaba's 'Notice on the Decommissioning of Selected Legacy Models'; new purchases close 2026-12-30. No replacement named on the page.",
+      "docs_sources": [
+        "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
+      ],
       "docs_urls": [
         "https://www.alibabacloud.com/help/en/model-studio/tts-model",
         "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api",
@@ -5011,7 +5096,7 @@
       "unit": "character"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://www.alibabacloud.com/help/en/model-studio/models",
@@ -5033,7 +5118,7 @@
       "asia"
     ],
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -5045,6 +5130,7 @@
       "prosody_control"
     ],
     "description": "Qwen3-TTS real-time WebSocket speech synthesis with incremental text input.",
+    "eol_date": "2027-03-01",
     "family": "qwen3-tts",
     "first_seen": "2026-11-16",
     "id": "qwen3-tts-flash-realtime",
@@ -5081,8 +5167,10 @@
         "Singapore"
       ],
       "deployment_scope": "International",
+      "deprecation_notice": "Scheduled for retirement on 2027-03-01 (UTC+8; 'time subject to change') in Alibaba's 'Notice on the Decommissioning of Selected Legacy Models'; new purchases close 2026-12-30. No replacement named on the page.",
       "docs_sources": [
-        "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-realtime-client-events"
+        "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-realtime-client-events",
+        "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
       ],
       "docs_urls": [
         "https://www.alibabacloud.com/help/en/model-studio/tts-model",
@@ -5103,7 +5191,7 @@
       "unit": "character"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://www.alibabacloud.com/help/en/model-studio/models",
@@ -5131,6 +5219,6 @@
       48000
     ],
     "type": "tts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   }
 ]
