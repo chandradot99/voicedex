@@ -42,7 +42,7 @@ _MAX_STT_PAGES = 50
 
 _STT_DOCS_URLS = [
     "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe",
-    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/release-notes",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes",
     "https://azure.microsoft.com/en-us/pricing/details/speech/",
 ]
 _STT_DOCS_GUIDANCE = (

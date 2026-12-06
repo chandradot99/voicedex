@@ -14,7 +14,7 @@
   "description": "Azure Speech is the speech service in Microsoft Azure's AI services; Microsoft is headquartered in Redmond, USA. It provides real-time and batch speech-to-text (including MAI-Transcribe models), neural and MAI-Voice text-to-speech with custom voice, and the Voice Live API for realtime speech-to-speech agents. It is deployed per Azure region.",
   "docs_urls": [
     "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe",
-    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/release-notes",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes",
     "https://azure.microsoft.com/en-us/pricing/details/speech/",
     "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live",
     "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-language-support"
@@ -63,7 +63,7 @@
       "url": "https://docs.retellai.com/build/asr-providers"
     }
   ],
-  "last_synced": "2026-11-18",
+  "last_synced": "2026-12-06",
   "links": {
     "api_reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text",
     "docs": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/",
@@ -79,7 +79,7 @@
   "source": "mixed",
   "type": "both",
   "voices_source": {
-    "as_of": "2026-11-18",
+    "as_of": "2026-12-06",
     "method": "api",
     "urls": [
       "https://{region}.tts.speech.microsoft.com/cognitiveservices/voices/list",

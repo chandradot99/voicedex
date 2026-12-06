@@ -442,6 +442,8 @@
     "audio_formats": [
       "flac",
       "mp3",
+      "ogg",
+      "opus",
       "wav"
     ],
     "batch": true,
@@ -530,9 +532,11 @@
       "api": "POST /speechtotext/transcriptions:transcribe (enhancedMode.model)",
       "azure_regions": [
         "centralindia",
+        "centralus",
         "eastus",
         "northeurope",
         "southeastasia",
+        "swedencentral",
         "westeurope",
         "westus",
         "westus2"
@@ -542,6 +546,7 @@
         "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes",
         "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
       ],
+      "max_phrase_list": "200 keywords",
       "transcribe_styles": [
         "verbatim",
         "clean"
@@ -558,11 +563,11 @@
       "unit": "hour"
     },
     "provenance": {
-      "as_of": "2026-11-18",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe",
-        "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/release-notes",
+        "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes",
         "https://azure.microsoft.com/en-us/pricing/details/speech/",
         "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live",
         "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-language-support"
@@ -578,7 +583,7 @@
     "released_on": "2026-09",
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
   },
   {
     "benchmarks": [
@@ -705,6 +710,152 @@
     ],
     "type": "stt",
     "updated_at": "2026-11-25"
+  },
+  {
+    "audio_formats": [
+      "flac",
+      "mp3",
+      "ogg",
+      "opus",
+      "wav"
+    ],
+    "batch": true,
+    "capabilities": [
+      "custom_vocabulary",
+      "language_detection",
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Microsoft AI's newest transcription model (65 languages) called through the Fast Transcription API's enhanced mode, with diarization, word timestamps, keyword biasing up to 10,000 words and automatic language identification.",
+    "first_seen": "2026-12-06",
+    "id": "MAI-Transcribe-2.5",
+    "interfaces": [
+      "http"
+    ],
+    "languages": [
+      "af",
+      "ar",
+      "as",
+      "az",
+      "bg",
+      "bn",
+      "bs",
+      "ca",
+      "cs",
+      "cy",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "et",
+      "fa",
+      "fi",
+      "fil",
+      "fr",
+      "gl",
+      "gu",
+      "he",
+      "hi",
+      "hr",
+      "hu",
+      "hy",
+      "id",
+      "is",
+      "it",
+      "ja",
+      "jv",
+      "kk",
+      "kn",
+      "ko",
+      "lt",
+      "lv",
+      "mk",
+      "ml",
+      "mr",
+      "ms",
+      "my",
+      "nb",
+      "ne",
+      "nl",
+      "or",
+      "pa",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sk",
+      "sl",
+      "sr",
+      "sv",
+      "sw",
+      "ta",
+      "te",
+      "th",
+      "tr",
+      "uk",
+      "ur",
+      "vi",
+      "yue",
+      "zh"
+    ],
+    "meta": {
+      "api": "POST /speechtotext/transcriptions:transcribe (enhancedMode.model)",
+      "azure_regions": [
+        "centralindia",
+        "centralus",
+        "eastus",
+        "northeurope",
+        "southeastasia",
+        "swedencentral",
+        "westeurope",
+        "westus",
+        "westus2"
+      ],
+      "code_switching": true,
+      "docs_sources": [
+        "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe",
+        "https://ai.azure.com/catalog/models/MAI-Transcribe-2.5",
+        "https://microsoft.ai/news/mai-transcribe-2-5/"
+      ],
+      "foundry_status": "Generally available (GA)",
+      "foundry_version": "2026-12-03",
+      "max_phrase_list": "10,000 words",
+      "transcribe_styles": [
+        "verbatim",
+        "clean"
+      ]
+    },
+    "name": "MAI-Transcribe-2.5",
+    "pricing": {
+      "as_of": "2026-12-06",
+      "notes": "$0.10 per hour of audio (Microsoft AI announcement); not yet on the Azure Speech pricing page or retail price meters.",
+      "price_usd": 0.1,
+      "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "unit": "hour"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe",
+        "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes",
+        "https://azure.microsoft.com/en-us/pricing/details/speech/",
+        "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live",
+        "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-language-support"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "recorded audio, fast transcription",
+    "regions": [
+      "asia",
+      "eu",
+      "us"
+    ],
+    "released_on": "2026-12-03",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
   },
   {
     "batch": true,
@@ -1471,7 +1622,6 @@
       "zh-TW",
       "zu-ZA"
     ],
-    "lifecycle": "beta",
     "meta": {
       "docs_sources": [
         "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes",
@@ -1494,7 +1644,7 @@
     },
     "name": "Azure Dragon HD Omni Latest Neural",
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "api",
       "urls": [
         "https://{region}.tts.speech.microsoft.com/cognitiveservices/voices/list",
@@ -1508,7 +1658,183 @@
       24000
     ],
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "ssml"
+    ],
+    "first_seen": "2026-12-06",
+    "id": "DragonHDV3.1Neural",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "languages": [
+      "en-IN"
+    ],
+    "lifecycle": "beta",
+    "meta": {
+      "model_series": [
+        "HDV3"
+      ],
+      "source": [
+        "Azure"
+      ],
+      "voice_count": 1,
+      "voice_type": [
+        "NeuralHD"
+      ]
+    },
+    "name": "Azure Dragon HD V3.1Neural",
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://{region}.tts.speech.microsoft.com/cognitiveservices/voices/list",
+        "https://{region}.api.cognitive.microsoft.com/speechtotext/v3.2/models/base"
+      ]
+    },
+    "sample_rates_hz": [
+      24000
+    ],
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "ssml"
+    ],
+    "first_seen": "2026-12-06",
+    "id": "DragonHDV3Neural",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "languages": [
+      "af-ZA",
+      "am-ET",
+      "ar-EG",
+      "ar-SA",
+      "az-AZ",
+      "bg-BG",
+      "bn-BD",
+      "bn-IN",
+      "bs-BA",
+      "ca-ES",
+      "cs-CZ",
+      "cy-GB",
+      "da-DK",
+      "de-AT",
+      "de-CH",
+      "de-DE",
+      "el-GR",
+      "en-AU",
+      "en-CA",
+      "en-GB",
+      "en-IE",
+      "en-IN",
+      "en-US",
+      "es-ES",
+      "es-MX",
+      "et-EE",
+      "eu-ES",
+      "fa-IR",
+      "fi-FI",
+      "fil-PH",
+      "fr-BE",
+      "fr-CA",
+      "fr-CH",
+      "fr-FR",
+      "ga-IE",
+      "gl-ES",
+      "he-IL",
+      "hi-IN",
+      "hr-HR",
+      "hu-HU",
+      "hy-AM",
+      "id-ID",
+      "is-IS",
+      "it-IT",
+      "ja-JP",
+      "jv-ID",
+      "ka-GE",
+      "kk-KZ",
+      "km-KH",
+      "kn-IN",
+      "ko-KR",
+      "lo-LA",
+      "lt-LT",
+      "lv-LV",
+      "mk-MK",
+      "ml-IN",
+      "mn-MN",
+      "ms-MY",
+      "mt-MT",
+      "my-MM",
+      "nb-NO",
+      "ne-NP",
+      "nl-BE",
+      "nl-NL",
+      "pl-PL",
+      "ps-AF",
+      "pt-BR",
+      "pt-PT",
+      "ro-RO",
+      "ru-RU",
+      "si-LK",
+      "sk-SK",
+      "sl-SI",
+      "so-SO",
+      "sq-AL",
+      "sr-RS",
+      "su-ID",
+      "sv-SE",
+      "sw-KE",
+      "ta-IN",
+      "te-IN",
+      "th-TH",
+      "tr-TR",
+      "uk-UA",
+      "ur-PK",
+      "uz-UZ",
+      "vi-VN",
+      "zh-CN",
+      "zh-HK",
+      "zh-TW",
+      "zu-ZA"
+    ],
+    "lifecycle": "beta",
+    "meta": {
+      "model_series": [
+        "HDV3"
+      ],
+      "source": [
+        "Azure"
+      ],
+      "voice_capabilities": [
+        "context-aware",
+        "multi-lingual"
+      ],
+      "voice_count": 18,
+      "voice_type": [
+        "NeuralHD"
+      ]
+    },
+    "name": "Azure Dragon HD V3Neural",
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://{region}.tts.speech.microsoft.com/cognitiveservices/voices/list",
+        "https://{region}.api.cognitive.microsoft.com/speechtotext/v3.2/models/base"
+      ]
+    },
+    "sample_rates_hz": [
+      24000
+    ],
+    "type": "tts",
+    "updated_at": "2026-12-06"
   },
   {
     "capabilities": [
