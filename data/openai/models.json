@@ -357,13 +357,13 @@
       "voice_cloning"
     ],
     "description": "OpenAI's premier model for natural, expressive voice conversations with smooth interruption handling.",
+    "eol_date": "2027-06-01",
     "first_seen": "2026-11-16",
     "id": "gpt-live-1",
     "interfaces": [
       "webrtc",
       "websocket"
     ],
-    "is_default": true,
     "latency": {
       "as_of": "2026-11-25",
       "conditions": "Full Duplex Bench v1 turn-taking latency (reply start after user turn)",
@@ -384,12 +384,14 @@
       },
       "custom_voices": true,
       "default_voice": "marin",
+      "deprecation_notice": "2026-12-01",
       "docs_sources": [
         "https://developers.openai.com/api/docs/changelog",
         "https://developers.openai.com/api/docs/models/gpt-live-1",
         "https://developers.openai.com/api/docs/guides/live-conversations",
         "https://developers.openai.com/api/docs/guides/custom-voices",
-        "https://openai.com/index/introducing-gpt-live-1-in-the-api/"
+        "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
+        "https://developers.openai.com/api/docs/deprecations"
       ],
       "endpoints": [
         "v1/live/sessions"
@@ -397,6 +399,7 @@
       "full_duplex": true,
       "function_calling": true,
       "knowledge_cutoff": "2025-07-31",
+      "replacement": "gpt-live-1.1",
       "sip": true
     },
     "name": "GPT-Live 1",
@@ -415,7 +418,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-20",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://developers.openai.com/api/docs/models/all",
@@ -426,6 +429,7 @@
         "https://developers.openai.com/api/docs/guides/live-conversations"
       ]
     },
+    "recommended": false,
     "released_on": "2026-09-10",
     "sample_rates_hz": [
       8000,
@@ -433,7 +437,7 @@
       24000
     ],
     "type": "sts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
@@ -454,6 +458,7 @@
       "webrtc",
       "websocket"
     ],
+    "is_default": true,
     "meta": {
       "audio_format_detail": [
         "audio/pcm@24000",
@@ -499,7 +504,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-20",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://developers.openai.com/api/docs/models/all",
@@ -513,13 +518,16 @@
     "recommended": true,
     "recommended_for": "full-duplex voice conversations",
     "released_on": "2026-11-19",
+    "replaces": [
+      "gpt-live-1"
+    ],
     "sample_rates_hz": [
       8000,
       16000,
       24000
     ],
     "type": "sts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-06"
   },
   {
     "alias_of": "gpt-realtime-2025-08-28",
@@ -721,6 +729,7 @@
       "turn_detection"
     ],
     "description": "Realtime reasoning voice model with tool use and configurable reasoning effort.",
+    "eol_date": "2027-06-01",
     "first_seen": "2026-11-16",
     "id": "gpt-realtime-2",
     "interfaces": [
@@ -736,11 +745,13 @@
     },
     "meta": {
       "context_window": 128000,
+      "deprecation_notice": "2026-12-01",
       "docs_sources": [
         "https://developers.openai.com/api/docs/changelog",
         "https://developers.openai.com/api/docs/models/gpt-realtime-2",
         "https://developers.openai.com/api/docs/guides/realtime-conversations",
-        "https://developers.openai.com/api/docs/guides/realtime-vad"
+        "https://developers.openai.com/api/docs/guides/realtime-vad",
+        "https://developers.openai.com/api/docs/deprecations"
       ],
       "endpoints": [
         "v1/realtime"
@@ -750,7 +761,8 @@
       "knowledge_cutoff": "2024-09-30",
       "max_output_tokens": 32000,
       "max_session_minutes": 60,
-      "reasoning": true
+      "reasoning": true,
+      "replacement": "gpt-realtime-2.1"
     },
     "name": "GPT-Realtime-2",
     "pricing": {
@@ -788,7 +800,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-06",
       "method": "docs",
       "urls": [
         "https://developers.openai.com/api/docs/models/all",
@@ -799,12 +811,13 @@
         "https://developers.openai.com/api/docs/guides/live-conversations"
       ]
     },
+    "recommended": false,
     "released_on": "2026-05-07",
     "sample_rates_hz": [
       24000
     ],
     "type": "sts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-06"
   },
   {
     "audio_formats": [
