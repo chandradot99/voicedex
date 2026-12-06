@@ -171,3 +171,15 @@ class SupertoneOpenSyncer(HuggingFaceSyncer):
 class MoonshineSyncer(HuggingFaceSyncer):
     provider_id = "moonshine"          # on-device STT; GitHub moonshine-ai/moonshine clears the 10k-star bar
     hf_authors = ["moonshine-ai"]
+
+
+class ReazonSyncer(HuggingFaceSyncer):
+    provider_id = "reazon"             # Reazon Holdings (JP): ReazonSpeech Japanese ASR; nemo-v2 > 1M all-time downloads
+    hf_authors = ["reazon-research"]
+
+
+class HigurashiSyncer(HuggingFaceSyncer):
+    # higurashi Inc. (JP): Haru full-duplex spoken-dialogue models, tagged audio-to-audio.
+    provider_id = "higurashi"
+    hf_authors = ["higurashi-ai"]
+    extra_pipelines = {"audio-to-audio": "sts"}

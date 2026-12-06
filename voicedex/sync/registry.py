@@ -94,7 +94,7 @@ REGISTRY: list[SyncerEntry] = [
     SyncerEntry('modulate'         , 'Modulate', 'stt', "voicedex.sync.modulate.ModulateSyncer"),
     SyncerEntry('voicegain'        , 'Voicegain', 'stt', "voicedex.sync.voicegain.VoicegainSyncer"),
     SyncerEntry('picovoice'        , 'Picovoice', 'both', "voicedex.sync.picovoice.PicovoiceSyncer"),
-    SyncerEntry('kugelaudio'       , 'KugelAudio', 'tts', "voicedex.sync.kugelaudio.KugelAudioSyncer"),
+    SyncerEntry('kugelaudio'       , 'elbic (KugelAudio)', 'tts', "voicedex.sync.kugelaudio.KugelAudioSyncer"),
     SyncerEntry('vatis'            , 'Vatis Tech', 'stt', "voicedex.sync.vatis.VatisSyncer"),
     SyncerEntry('shunya'           , 'Shunya Labs', 'stt', "voicedex.sync.shunya.ShunyaSyncer"),
     SyncerEntry('zyphra'           , 'Zyphra', 'tts', "voicedex.sync.zyphra.ZyphraSyncer"),
@@ -188,6 +188,15 @@ REGISTRY: list[SyncerEntry] = [
     SyncerEntry("heygen",            "HeyGen",            "tts",  "voicedex.sync.heygen.HeygenSyncer"),
     SyncerEntry("silma",             "SILMA AI",          "tts",  "voicedex.sync.silma.SilmaSyncer"),
     SyncerEntry("moonshine",         "Moonshine AI",      "stt",  "voicedex.sync.open_weights.MoonshineSyncer"),
+    # Added 2026-12-06 (discovery pass)
+    SyncerEntry("deepslate",         "deepslate",         "sts",  "voicedex.sync.deepslate.DeepslateSyncer"),
+    SyncerEntry("aircaps",           "AirCaps",           "stt",  "voicedex.sync.aircaps.AirCapsSyncer"),
+    SyncerEntry("chariot",           "Chariot AI",        "both", "voicedex.sync.chariot.ChariotSyncer"),
+    SyncerEntry("humain",            "HUMAIN",            "both", "voicedex.sync.humain.HumainSyncer"),
+    SyncerEntry("fanar",             "Fanar",             "both", "voicedex.sync.fanar.FanarSyncer"),
+    SyncerEntry("paxalabs",          "Paxa Labs",         "both", "voicedex.sync.paxalabs.PaxaLabsSyncer"),
+    SyncerEntry("reazon",            "ReazonSpeech",      "stt",  "voicedex.sync.open_weights.ReazonSyncer"),
+    SyncerEntry("higurashi",         "higurashi",         "sts",  "voicedex.sync.open_weights.HigurashiSyncer"),
 ]
 
 BY_ID: dict[str, SyncerEntry] = {e.provider_id: e for e in REGISTRY}
