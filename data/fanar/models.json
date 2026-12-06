@@ -1,0 +1,126 @@
+[
+  {
+    "batch": true,
+    "capabilities": [
+      "speaker_diarization"
+    ],
+    "description": "Transcription live over WebSocket or of a recorded file of any length, with optional speaker labels and a Qur'an recitation mode for live audio.",
+    "first_seen": "2026-12-06",
+    "id": "Fanar-3.0-Aura-Transcribe",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "meta": {
+      "fanar_release": "Fanar 3.0",
+      "live_audio": "16 kHz mono PCM16 or float32",
+      "live_session_default_max_seconds": 600,
+      "max_file_mb": 100,
+      "output_formats": [
+        "text",
+        "srt",
+        "json"
+      ],
+      "recitation_mode": true,
+      "replaces_deprecated": [
+        "Fanar-Aura-STT-1",
+        "Fanar-Aura-STT-LF-1"
+      ]
+    },
+    "name": "Fanar 3.0 Aura Transcribe",
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://api.fanar.qa/openapi.json",
+        "https://api.fanar.qa/docs",
+        "https://fanar.qa/en/models"
+      ]
+    },
+    "released_on": "2026-10",
+    "sample_rates_hz": [
+      16000
+    ],
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "mp3",
+      "wav"
+    ],
+    "capabilities": [
+      "emotion",
+      "voice_cloning"
+    ],
+    "description": "Expressive Arabic and English speech with dialect voices, emotional delivery on supported voices, and voice personalisation from a few seconds of audio.",
+    "first_seen": "2026-12-06",
+    "id": "Fanar-3.0-Aura-Speak",
+    "interfaces": [
+      "http"
+    ],
+    "is_default": true,
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "meta": {
+      "fanar_release": "Fanar 3.0",
+      "pronunciation_dictionaries": true,
+      "replaces_deprecated": [
+        "Fanar-Aura-TTS-2"
+      ],
+      "voice_cloning_note": "personalised voices need extra authorization from Fanar (support@fanar.qa)"
+    },
+    "name": "Fanar 3.0 Aura Speak",
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://api.fanar.qa/openapi.json",
+        "https://api.fanar.qa/docs",
+        "https://fanar.qa/en/models"
+      ]
+    },
+    "released_on": "2026-11",
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "audio_formats": [
+      "mp3",
+      "wav"
+    ],
+    "description": "Reads Qur'anic text aloud in the voice of a chosen reciter, validating and tagging verses and hadith in the input first.",
+    "first_seen": "2026-12-06",
+    "id": "Fanar-Sadiq-TTS-1",
+    "interfaces": [
+      "http"
+    ],
+    "languages": [
+      "ar"
+    ],
+    "meta": {
+      "fanar_release": "Fanar 2.0",
+      "quran_reciters": [
+        "abdul-basit",
+        "maher-al-muaiqly",
+        "mahmoud-al-husary"
+      ]
+    },
+    "name": "Fanar Sadiq TTS 1",
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "docs",
+      "urls": [
+        "https://api.fanar.qa/openapi.json",
+        "https://api.fanar.qa/docs",
+        "https://fanar.qa/en/models"
+      ]
+    },
+    "released_on": "2025-12",
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  }
+]

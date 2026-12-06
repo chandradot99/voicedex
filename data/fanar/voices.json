@@ -1,0 +1,292 @@
+[
+  {
+    "accent": "algerian",
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "Abdallah-Algerian",
+    "languages": [
+      "ar"
+    ],
+    "name": "Abdallah Algerian",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Abdallah-Algerian",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "emotion"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "Abdulrahman",
+    "languages": [
+      "ar"
+    ],
+    "meta": {
+      "accent": "Standard"
+    },
+    "name": "Abdulrahman",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Abdulrahman",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "jordanian",
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "Abdulrahman-Jordanian",
+    "languages": [
+      "ar"
+    ],
+    "name": "Abdulrahman Jordanian",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Abdulrahman-Jordanian",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "british",
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "Amelia",
+    "languages": [
+      "en"
+    ],
+    "name": "Amelia",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/en/Amelia",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "moroccan",
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "Dalila-Moroccan",
+    "languages": [
+      "ar"
+    ],
+    "name": "Dalila Moroccan",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Dalila-Moroccan",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "Emily",
+    "languages": [
+      "en"
+    ],
+    "name": "Emily",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/en/Emily",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "palestinian",
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "Ghada-Palestinian",
+    "languages": [
+      "ar"
+    ],
+    "name": "Ghada Palestinian",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Ghada-Palestinian",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "Hamad",
+    "languages": [
+      "ar"
+    ],
+    "meta": {
+      "accent": "Standard"
+    },
+    "name": "Hamad",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Hamad",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "british",
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "Harry",
+    "languages": [
+      "en"
+    ],
+    "name": "Harry",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/en/Harry",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "egyptian",
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "Hesham-Egyptian",
+    "languages": [
+      "ar"
+    ],
+    "name": "Hesham Egyptian",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Hesham-Egyptian",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "Huda",
+    "languages": [
+      "ar"
+    ],
+    "meta": {
+      "accent": "Standard"
+    },
+    "name": "Huda",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Huda",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "Jake",
+    "languages": [
+      "en"
+    ],
+    "name": "Jake",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/en/Jake",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "Jasim",
+    "languages": [
+      "ar"
+    ],
+    "meta": {
+      "accent": "Standard"
+    },
+    "name": "Jasim",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Jasim",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "moroccan",
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "Kamal-Moroccan",
+    "languages": [
+      "ar"
+    ],
+    "name": "Kamal Moroccan",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Kamal-Moroccan",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "Noor",
+    "languages": [
+      "ar"
+    ],
+    "meta": {
+      "accent": "Standard"
+    },
+    "name": "Noor",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Noor",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "capabilities": [
+      "emotion"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "Radwa",
+    "languages": [
+      "ar"
+    ],
+    "meta": {
+      "accent": "Standard"
+    },
+    "name": "Radwa",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Radwa",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "egyptian",
+    "category": "premade",
+    "compatible_models": [
+      "Fanar-3.0-Aura-Speak"
+    ],
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "Radwa-Egyptian",
+    "languages": [
+      "ar"
+    ],
+    "name": "Radwa Egyptian",
+    "preview_url": "https://chat.fanar.qa/api/sample-voices/ar/Radwa-Egyptian",
+    "updated_at": "2026-12-06"
+  }
+]

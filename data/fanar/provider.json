@@ -1,0 +1,29 @@
+{
+  "access": "enterprise",
+  "description": "Fanar is Qatar's Arabic generative AI platform, developed by the Qatar Computing Research Institute (QCRI) at Hamad Bin Khalifa University with support from Qatar's Ministry of Communications and Information Technology. Its API serves Arabic and English speech recognition (live and file transcription, diarization) and text-to-speech with Arabic dialect voices, alongside Arabic LLMs, translation and a Qur'an recitation voice model. API keys are issued on request.",
+  "docs_urls": [
+    "https://api.fanar.qa/openapi.json",
+    "https://api.fanar.qa/docs",
+    "https://fanar.qa/en/models"
+  ],
+  "headquarters": "QA",
+  "id": "fanar",
+  "last_synced": "2026-12-06",
+  "links": {
+    "api_reference": "https://api.fanar.qa/openapi.json",
+    "docs": "https://api.fanar.qa/docs"
+  },
+  "name": "Fanar",
+  "source": "docs",
+  "type": "both",
+  "voices_source": {
+    "as_of": "2026-12-06",
+    "method": "docs",
+    "urls": [
+      "https://api.fanar.qa/openapi.json",
+      "https://api.fanar.qa/docs",
+      "https://fanar.qa/en/models"
+    ]
+  },
+  "website": "https://fanar.qa"
+}
