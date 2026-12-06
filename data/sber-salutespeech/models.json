@@ -32,6 +32,54 @@
     "updated_at": "2026-11-18"
   },
   {
+    "first_seen": "2026-12-06",
+    "id": "ai-sage/GigaAM-Multilingual-v2",
+    "languages": [
+      "az",
+      "ba",
+      "be",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hy",
+      "it",
+      "ka",
+      "kk",
+      "ky",
+      "nl",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "tg",
+      "tk",
+      "tt",
+      "uz"
+    ],
+    "meta": {
+      "huggingface_repo": "ai-sage/GigaAM-Multilingual-v2"
+    },
+    "name": "GigaAM-Multilingual-v2",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "mit",
+      "url": "https://huggingface.co/ai-sage/GigaAM-Multilingual-v2"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=ai-sage&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=ai-sage&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-11-26",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-06"
+  },
+  {
     "first_seen": "2026-11-18",
     "id": "ai-sage/GigaAM-v3",
     "languages": [
