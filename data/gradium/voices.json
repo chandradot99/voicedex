@@ -467,6 +467,30 @@
     "compatible_models": [
       "*"
     ],
+    "description": "Clear, smooth Castilian voice in a comfortable middle register. Confident and helpful, he explains steps plainly and keeps calls moving.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "0ZeGeVkXIbNr2MSq",
+    "languages": [
+      "es-ES"
+    ],
+    "name": "Jacobo",
+    "tags": [
+      "confident",
+      "helpful",
+      "steady"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
+    ]
+  },
+  {
+    "age": "middle age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Rounded, low-set tone with even phrasing and consonants that stay crisp through a handset.",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -2439,6 +2463,32 @@
     ]
   },
   {
+    "accent": "american",
+    "age": "middle age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Clear, crisp American voice with a polite, composed manner and a youthful edge. Suited to support lines and helpful phone agents.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "3ZFJotntJMBwFIHQ",
+    "languages": [
+      "en-US"
+    ],
+    "name": "Owen",
+    "tags": [
+      "calm",
+      "friendly",
+      "helpful",
+      "sincere"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
+    ]
+  },
+  {
     "age": "middle age",
     "category": "premade",
     "compatible_models": [
@@ -3104,6 +3154,32 @@
     "updated_at": "2026-11-16",
     "use_cases": [
       "Character & Animation"
+    ]
+  },
+  {
+    "accent": "american",
+    "age": "young adult",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Soft, gentle young American voice, upbeat and friendly without ever getting loud. Made for support calls that need warmth and patience.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "4E45q0XDPBKgotfA",
+    "languages": [
+      "en-US"
+    ],
+    "name": "Laurel",
+    "tags": [
+      "cheerful",
+      "friendly",
+      "gentle",
+      "warm"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
     ]
   },
   {
@@ -5174,6 +5250,35 @@
     "updated_at": "2026-11-16",
     "use_cases": [
       "Narration"
+    ]
+  },
+  {
+    "age": "young adult",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Warm, friendly young Brazilian Portuguese voice, high and resonant, with a full tone that makes support calls feel personal.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "7YBUCmsJrzuIWlCq",
+    "languages": [
+      "pt-BR"
+    ],
+    "meta": {
+      "texture": [
+        "resonant"
+      ]
+    },
+    "name": "Yasmin",
+    "tags": [
+      "friendly",
+      "warm",
+      "welcoming"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
     ]
   },
   {
@@ -9573,6 +9678,30 @@
     ]
   },
   {
+    "age": "middle age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Bright, crisp Mexican Spanish voice in a middle register. Patient and attentive, he keeps explanations clear and calls on track.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "Ey9vhSH3otM9xVLd",
+    "languages": [
+      "es-MX"
+    ],
+    "name": "Gerardo",
+    "tags": [
+      "attentive",
+      "helpful",
+      "steady"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
+    ]
+  },
+  {
     "age": "young adult",
     "category": "premade",
     "compatible_models": [
@@ -12661,6 +12790,30 @@
     ]
   },
   {
+    "age": "young adult",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Cheerful, upbeat young French voice, high and light, with a bright energy that keeps customer service and booking calls friendly.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "Jided0Po87wnTKys",
+    "languages": [
+      "fr-FR"
+    ],
+    "name": "Héloïse",
+    "tags": [
+      "cheerful",
+      "friendly",
+      "upbeat"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
+    ]
+  },
+  {
     "age": "middle age",
     "category": "premade",
     "compatible_models": [
@@ -13225,6 +13378,30 @@
     "updated_at": "2026-11-16",
     "use_cases": [
       "Narration"
+    ]
+  },
+  {
+    "age": "young adult",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Soft, gentle young European Portuguese voice with a cheerful lift on key words. Pleasant and patient on everyday support calls.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "KRLi4obes4LDvou1",
+    "languages": [
+      "pt-PT"
+    ],
+    "name": "Filipa",
+    "tags": [
+      "cheerful",
+      "friendly",
+      "gentle"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
     ]
   },
   {
@@ -19397,6 +19574,30 @@
     "compatible_models": [
       "*"
     ],
+    "description": "Low, soft Castilian voice with a patient, attentive manner. Unhurried and reassuring, a good fit for support that needs calm.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "TCrHJ4GSgA4nhZWr",
+    "languages": [
+      "es-ES"
+    ],
+    "name": "Fermín",
+    "tags": [
+      "attentive",
+      "calm",
+      "reassuring"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
+    ]
+  },
+  {
+    "age": "middle age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Gravel-edged and low, with real command in every order and dynamics that climb from a conspiratorial hush to a full bellow.",
     "first_seen": "2026-11-16",
     "gender": "male",
@@ -19810,6 +20011,35 @@
     ]
   },
   {
+    "age": "young adult",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Bright, welcoming young Brazilian Portuguese voice with a slightly textured edge and lively pitch. Friendly and present on front-line support.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "TyMwFVpu7gU511No",
+    "languages": [
+      "pt-BR"
+    ],
+    "meta": {
+      "texture": [
+        "grainy"
+      ]
+    },
+    "name": "Rayssa",
+    "tags": [
+      "friendly",
+      "upbeat",
+      "welcoming"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
+    ]
+  },
+  {
     "age": "middle age",
     "category": "premade",
     "compatible_models": [
@@ -20179,6 +20409,30 @@
     "updated_at": "2026-11-16",
     "use_cases": [
       "Ads & Social Media"
+    ]
+  },
+  {
+    "age": "young adult",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Light, airy young German voice that sits high and stays friendly. Confident and helpful, with an easy lift that keeps routine support calls pleasant.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "V1bohHluxfJ0KP3X",
+    "languages": [
+      "de-DE"
+    ],
+    "name": "Imke",
+    "tags": [
+      "confident",
+      "friendly",
+      "helpful"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
     ]
   },
   {
@@ -21937,6 +22191,30 @@
     ]
   },
   {
+    "age": "middle age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Warm, friendly European Portuguese voice, low and smooth, with a clear, settled delivery. Easy to trust on customer service lines.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "XgO859OrnhjfzS22",
+    "languages": [
+      "pt-PT"
+    ],
+    "name": "Gonçalo",
+    "tags": [
+      "friendly",
+      "reassuring",
+      "warm"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
+    ]
+  },
+  {
     "age": "young adult",
     "category": "premade",
     "compatible_models": [
@@ -23025,6 +23303,35 @@
       "playful"
     ],
     "updated_at": "2026-11-16",
+    "use_cases": [
+      "Customer Service"
+    ]
+  },
+  {
+    "age": "middle age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Low, calm Brazilian Portuguese voice with a dry, direct tone. Reassuring and steady, he keeps support calls simple and trustworthy.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "ZZBDmAcLvpNP7vT0",
+    "languages": [
+      "pt-BR"
+    ],
+    "meta": {
+      "texture": [
+        "Deep"
+      ]
+    },
+    "name": "Renan",
+    "tags": [
+      "calm",
+      "reassuring",
+      "steady"
+    ],
+    "updated_at": "2026-12-06",
     "use_cases": [
       "Customer Service"
     ]
@@ -31885,6 +32192,37 @@
     ]
   },
   {
+    "accent": "american",
+    "age": "middle age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Rich, resonant American voice with a confident, helpful tone. Steady and reassuring on support calls, account help and service lines.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "mUplbvRdB2FlFUb2",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "texture": [
+        "resonant"
+      ]
+    },
+    "name": "Dean",
+    "tags": [
+      "confident",
+      "helpful",
+      "reassuring",
+      "warm"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
+    ]
+  },
+  {
     "accent": "irish",
     "age": "young adult",
     "category": "premade",
@@ -35462,6 +35800,30 @@
     ]
   },
   {
+    "age": "young adult",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Cheerful, upbeat young Castilian voice, high and slightly breathy, with an easy smile in it. Suits friendly support and booking lines.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "sL39ghGDpUhXO7y2",
+    "languages": [
+      "es-ES"
+    ],
+    "name": "Leyre",
+    "tags": [
+      "cheerful",
+      "friendly",
+      "upbeat"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
+    ]
+  },
+  {
     "accent": "southern",
     "age": "young adult",
     "category": "premade",
@@ -37498,6 +37860,30 @@
     ]
   },
   {
+    "age": "young adult",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Bright, direct young German voice with a dry, clean tone and clear consonants.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "vPz7kQwIwbhPZLcC",
+    "languages": [
+      "de-DE"
+    ],
+    "name": "Merle",
+    "tags": [
+      "confident",
+      "friendly",
+      "welcoming"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
+    ]
+  },
+  {
     "accent": "american",
     "age": "middle age",
     "category": "premade",
@@ -38589,6 +38975,30 @@
     ]
   },
   {
+    "age": "middle age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Light, airy French voice with a patient, attentive manner and a lively pitch. Approachable and clear on support and onboarding calls.",
+    "first_seen": "2026-12-06",
+    "gender": "male",
+    "id": "x7b22W95zSLZopBh",
+    "languages": [
+      "fr-FR"
+    ],
+    "name": "Timothée",
+    "tags": [
+      "attentive",
+      "friendly",
+      "helpful"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
+    ]
+  },
+  {
     "accent": "scottish",
     "age": "older adult",
     "category": "premade",
@@ -38932,6 +39342,30 @@
     "use_cases": [
       "Conversational",
       "Journalism"
+    ]
+  },
+  {
+    "age": "young adult",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Cheerful, upbeat young Mexican Spanish voice, high and light, with a bright, friendly energy that suits support and onboarding calls.",
+    "first_seen": "2026-12-06",
+    "gender": "female",
+    "id": "xlmBZwhtVofyDHBv",
+    "languages": [
+      "es-MX"
+    ],
+    "name": "Fernanda",
+    "tags": [
+      "cheerful",
+      "friendly",
+      "upbeat"
+    ],
+    "updated_at": "2026-12-06",
+    "use_cases": [
+      "Customer Service"
     ]
   },
   {

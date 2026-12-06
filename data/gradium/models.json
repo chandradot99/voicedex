@@ -274,5 +274,158 @@
     "released_on": "2026-09-30",
     "type": "tts",
     "updated_at": "2026-11-25"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "gradium/phonon-31m-en",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "huggingface_repo": "gradium/phonon-31m-en"
+    },
+    "name": "phonon-31m-en",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/gradium/phonon-31m-en"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.gradium.ai/api/voices/",
+        "https://huggingface.co/api/models?author=gradium&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=gradium&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-10-19",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "gradium/phonon-40m-de",
+    "languages": [
+      "de"
+    ],
+    "meta": {
+      "gated": true,
+      "huggingface_repo": "gradium/phonon-40m-de"
+    },
+    "name": "phonon-40m-de",
+    "open_weights": {
+      "commercial_use": false,
+      "license": "cc-by-nc-4.0",
+      "url": "https://huggingface.co/gradium/phonon-40m-de"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.gradium.ai/api/voices/",
+        "https://huggingface.co/api/models?author=gradium&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=gradium&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-10-19",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "gradium/phonon-40m-es",
+    "languages": [
+      "es"
+    ],
+    "meta": {
+      "gated": true,
+      "huggingface_repo": "gradium/phonon-40m-es"
+    },
+    "name": "phonon-40m-es",
+    "open_weights": {
+      "commercial_use": false,
+      "license": "cc-by-nc-4.0",
+      "url": "https://huggingface.co/gradium/phonon-40m-es"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.gradium.ai/api/voices/",
+        "https://huggingface.co/api/models?author=gradium&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=gradium&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-10-19",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "gradium/phonon-40m-fr",
+    "languages": [
+      "fr"
+    ],
+    "meta": {
+      "gated": true,
+      "huggingface_repo": "gradium/phonon-40m-fr"
+    },
+    "name": "phonon-40m-fr",
+    "open_weights": {
+      "commercial_use": false,
+      "license": "cc-by-nc-4.0",
+      "url": "https://huggingface.co/gradium/phonon-40m-fr"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.gradium.ai/api/voices/",
+        "https://huggingface.co/api/models?author=gradium&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=gradium&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-10-19",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "first_seen": "2026-12-06",
+    "id": "gradium/phonon-40m-multilingual",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "pt"
+    ],
+    "meta": {
+      "gated": true,
+      "huggingface_repo": "gradium/phonon-40m-multilingual"
+    },
+    "name": "phonon-40m-multilingual",
+    "open_weights": {
+      "commercial_use": false,
+      "license": "cc-by-nc-4.0",
+      "url": "https://huggingface.co/gradium/phonon-40m-multilingual"
+    },
+    "provenance": {
+      "as_of": "2026-12-06",
+      "method": "api",
+      "urls": [
+        "https://api.gradium.ai/api/voices/",
+        "https://huggingface.co/api/models?author=gradium&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=gradium&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-10-19",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-06"
   }
 ]

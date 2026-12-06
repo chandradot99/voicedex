@@ -45,6 +45,7 @@ _ACCENT_TAGS = {"accent", "region"}
 class GradiumSyncer(ProviderSyncer):
     provider_id = "gradium"
     source = "mixed"
+    open_weights_authors = ["gradium"]          # Phonon on-device TTS (phonon-31m-en > 250k downloads/30d)
 
     async def sync(self) -> SyncResult:
         if not settings.gradium_api_key:
