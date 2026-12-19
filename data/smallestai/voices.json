@@ -659,12 +659,14 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "mexican/latin-american",
     "age": "middle aged",
     "category": "premade",
     "compatible_models": [
       "lightning_v3.1_pro"
     ],
     "first_seen": "2026-11-16",
+    "gender": "male",
     "id": "alejandro",
     "languages": [
       "es",
@@ -679,7 +681,7 @@
       "ru"
     ],
     "name": "Alejandro",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Insurance agent",
       "Narration"
@@ -773,12 +775,14 @@
     ]
   },
   {
+    "accent": "mexican/latin-american",
     "age": "middle aged",
     "category": "premade",
     "compatible_models": [
       "lightning_v3.1_pro"
     ],
     "first_seen": "2026-11-16",
+    "gender": "male",
     "id": "alonso",
     "languages": [
       "es",
@@ -793,7 +797,7 @@
       "ru"
     ],
     "name": "Alonso",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Insurance agent",
       "Educational"
@@ -2591,12 +2595,14 @@
     ]
   },
   {
+    "accent": "mexican/latin-american",
     "age": "middle aged",
     "category": "premade",
     "compatible_models": [
       "lightning_v3.1_pro"
     ],
     "first_seen": "2026-11-16",
+    "gender": "female",
     "id": "camila",
     "languages": [
       "es",
@@ -2611,7 +2617,7 @@
       "ru"
     ],
     "name": "Camila",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Insurance agent",
       "Narration"
@@ -2687,6 +2693,7 @@
     "compatible_models": [
       "lightning_v3.1_pro"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "carlos",
@@ -2703,7 +2710,7 @@
       "ru"
     ],
     "name": "Carlos",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Narration",
       "Educational",
@@ -2711,12 +2718,14 @@
     ]
   },
   {
+    "accent": "mexican/latin-american",
     "age": "middle aged",
     "category": "premade",
     "compatible_models": [
       "lightning_v3.1_pro"
     ],
     "first_seen": "2026-11-16",
+    "gender": "female",
     "id": "carmen",
     "languages": [
       "es",
@@ -2731,7 +2740,7 @@
       "ru"
     ],
     "name": "Carmen",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Insurance agent",
       "Narration"
@@ -4302,12 +4311,14 @@
     ]
   },
   {
+    "accent": "mexican/latin-american",
     "age": "middle aged",
     "category": "premade",
     "compatible_models": [
       "lightning_v3.1_pro"
     ],
     "first_seen": "2026-11-16",
+    "gender": "male",
     "id": "emiliano",
     "languages": [
       "es",
@@ -4322,7 +4333,7 @@
       "ru"
     ],
     "name": "Emiliano",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Insurance agent",
       "Narration"
@@ -4711,6 +4722,7 @@
       "lightning_v3.1_pro"
     ],
     "first_seen": "2026-11-16",
+    "gender": "male",
     "id": "fernando",
     "languages": [
       "es",
@@ -4725,7 +4737,7 @@
       "ru"
     ],
     "name": "Fernando",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Insurance agent",
       "Educational"
@@ -10042,6 +10054,7 @@
     "compatible_models": [
       "lightning_v3.1_pro"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "navya",
@@ -10059,7 +10072,7 @@
       "ml"
     ],
     "name": "Navya",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Customer support agent",
       "Conversational"
@@ -11505,9 +11518,8 @@
     "age": "young",
     "category": "premade",
     "compatible_models": [
-      "lightning_v3.1"
+      "lightning_v3.1_pro"
     ],
-    "deprecated_at": "2026-12-06",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "raju",
@@ -11520,7 +11532,7 @@
       "ml"
     ],
     "name": "Raju",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Conversational",
       "Narration"
@@ -12338,6 +12350,7 @@
     "compatible_models": [
       "lightning_v3.1_pro"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "saanvi",
@@ -12351,7 +12364,7 @@
       "ml"
     ],
     "name": "Saanvi",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Insurance agent",
       "Educational"
@@ -13563,12 +13576,14 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "mexican/latin-american",
     "age": "middle aged",
     "category": "premade",
     "compatible_models": [
       "lightning_v3.1_pro"
     ],
     "first_seen": "2026-11-16",
+    "gender": "female",
     "id": "sofía",
     "languages": [
       "es",
@@ -13583,7 +13598,7 @@
       "ru"
     ],
     "name": "Sofía",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Insurance agent",
       "Educational"
@@ -13700,6 +13715,7 @@
     "compatible_models": [
       "lightning_v3.1_pro"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "soumya",
@@ -13713,7 +13729,7 @@
       "hi"
     ],
     "name": "Soumya",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Insurance agent",
       "Educational"
@@ -13854,6 +13870,7 @@
     "compatible_models": [
       "lightning_v3.1_pro"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "sreenath",
@@ -13871,7 +13888,7 @@
       "kn"
     ],
     "name": "Sreenath",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "Conversational",
       "Advertisement",
