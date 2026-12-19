@@ -1664,6 +1664,142 @@
     "capabilities": [
       "ssml"
     ],
+    "first_seen": "2026-12-19",
+    "id": "DragonHDOmniV2Neural",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "languages": [
+      "af-ZA",
+      "am-ET",
+      "ar-EG",
+      "ar-SA",
+      "az-AZ",
+      "bg-BG",
+      "bn-BD",
+      "bn-IN",
+      "bs-BA",
+      "ca-ES",
+      "cs-CZ",
+      "cy-GB",
+      "da-DK",
+      "de-AT",
+      "de-CH",
+      "de-DE",
+      "el-GR",
+      "en-AU",
+      "en-CA",
+      "en-GB",
+      "en-IE",
+      "en-IN",
+      "en-US",
+      "es-ES",
+      "es-MX",
+      "et-EE",
+      "eu-ES",
+      "fa-IR",
+      "fi-FI",
+      "fil-PH",
+      "fr-BE",
+      "fr-CA",
+      "fr-CH",
+      "fr-FR",
+      "ga-IE",
+      "gl-ES",
+      "he-IL",
+      "hi-IN",
+      "hr-HR",
+      "hu-HU",
+      "hy-AM",
+      "id-ID",
+      "is-IS",
+      "it-IT",
+      "ja-JP",
+      "jv-ID",
+      "ka-GE",
+      "kk-KZ",
+      "km-KH",
+      "kn-IN",
+      "ko-KR",
+      "lo-LA",
+      "lt-LT",
+      "lv-LV",
+      "mk-MK",
+      "ml-IN",
+      "mn-MN",
+      "ms-MY",
+      "mt-MT",
+      "my-MM",
+      "nb-NO",
+      "ne-NP",
+      "nl-BE",
+      "nl-NL",
+      "pl-PL",
+      "ps-AF",
+      "pt-BR",
+      "pt-PT",
+      "ro-RO",
+      "ru-RU",
+      "si-LK",
+      "sk-SK",
+      "sl-SI",
+      "so-SO",
+      "sq-AL",
+      "sr-RS",
+      "su-ID",
+      "sv-SE",
+      "sw-KE",
+      "ta-IN",
+      "te-IN",
+      "th-TH",
+      "tr-TR",
+      "uk-UA",
+      "ur-PK",
+      "uz-UZ",
+      "vi-VN",
+      "zh-CN",
+      "zh-HK",
+      "zh-TW",
+      "zu-ZA"
+    ],
+    "lifecycle": "beta",
+    "meta": {
+      "model_series": [
+        "HDOmni"
+      ],
+      "source": [
+        "Azure"
+      ],
+      "voice_capabilities": [
+        "context-aware",
+        "multi-lingual"
+      ],
+      "voice_count": 8,
+      "voice_type": [
+        "NeuralHD"
+      ]
+    },
+    "name": "Azure Dragon HD Omni V2Neural",
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "api",
+      "urls": [
+        "https://{region}.tts.speech.microsoft.com/cognitiveservices/voices/list",
+        "https://{region}.api.cognitive.microsoft.com/speechtotext/v3.2/models/base"
+      ]
+    },
+    "sample_rates_hz": [
+      24000
+    ],
+    "type": "tts",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "capabilities": [
+      "ssml"
+    ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-12-06",
     "id": "DragonHDV3.1Neural",
     "interfaces": [
@@ -1673,7 +1809,7 @@
     "languages": [
       "en-IN"
     ],
-    "lifecycle": "beta",
+    "lifecycle": "deprecated",
     "meta": {
       "model_series": [
         "HDV3"
@@ -1699,7 +1835,7 @@
       24000
     ],
     "type": "tts",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "capabilities": [
@@ -1816,14 +1952,14 @@
         "context-aware",
         "multi-lingual"
       ],
-      "voice_count": 18,
+      "voice_count": 19,
       "voice_type": [
         "NeuralHD"
       ]
     },
     "name": "Azure Dragon HD V3Neural",
     "provenance": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://{region}.tts.speech.microsoft.com/cognitiveservices/voices/list",
@@ -1834,7 +1970,7 @@
       24000
     ],
     "type": "tts",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "capabilities": [

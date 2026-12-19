@@ -4022,6 +4022,131 @@
     "updated_at": "2026-11-16"
   },
   {
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "DragonHDV3Neural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "el-GR-Athina:DragonHDV3Neural",
+    "languages": [
+      "el-GR",
+      "af-ZA",
+      "am-ET",
+      "ar-EG",
+      "ar-SA",
+      "az-AZ",
+      "bg-BG",
+      "bn-BD",
+      "bn-IN",
+      "bs-BA",
+      "ca-ES",
+      "cs-CZ",
+      "cy-GB",
+      "da-DK",
+      "de-AT",
+      "de-CH",
+      "de-DE",
+      "en-AU",
+      "en-CA",
+      "en-GB",
+      "en-IE",
+      "en-IN",
+      "en-US",
+      "es-ES",
+      "es-MX",
+      "et-EE",
+      "eu-ES",
+      "fa-IR",
+      "fi-FI",
+      "fil-PH",
+      "fr-BE",
+      "fr-CA",
+      "fr-CH",
+      "fr-FR",
+      "ga-IE",
+      "gl-ES",
+      "he-IL",
+      "hi-IN",
+      "hr-HR",
+      "hu-HU",
+      "hy-AM",
+      "id-ID",
+      "is-IS",
+      "it-IT",
+      "ja-JP",
+      "jv-ID",
+      "ka-GE",
+      "kk-KZ",
+      "km-KH",
+      "kn-IN",
+      "ko-KR",
+      "lo-LA",
+      "lt-LT",
+      "lv-LV",
+      "mk-MK",
+      "ml-IN",
+      "mn-MN",
+      "ms-MY",
+      "mt-MT",
+      "my-MM",
+      "nb-NO",
+      "ne-NP",
+      "nl-BE",
+      "nl-NL",
+      "pl-PL",
+      "ps-AF",
+      "pt-BR",
+      "pt-PT",
+      "ro-RO",
+      "ru-RU",
+      "si-LK",
+      "sk-SK",
+      "sl-SI",
+      "so-SO",
+      "sq-AL",
+      "sr-RS",
+      "su-ID",
+      "sv-SE",
+      "sw-KE",
+      "ta-IN",
+      "te-IN",
+      "th-TH",
+      "tr-TR",
+      "uk-UA",
+      "ur-PK",
+      "uz-UZ",
+      "vi-VN",
+      "zh-CN",
+      "zh-HK",
+      "zh-TW",
+      "zu-ZA"
+    ],
+    "meta": {
+      "locale_name": "Greek (Greece)",
+      "sample_rate_hz": 24000,
+      "status": "Preview",
+      "voice_capabilities": [
+        "context-aware",
+        "multi-lingual"
+      ]
+    },
+    "name": "Athina",
+    "tags": [
+      "Crisp",
+      "Bright",
+      "Clear"
+    ],
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "Advertisement",
+      "Chat"
+    ]
+  },
+  {
     "category": "premade",
     "compatible_models": [
       "Neural"
@@ -4112,6 +4237,31 @@
     "use_cases": [
       "Audiobook",
       "Narration"
+    ]
+  },
+  {
+    "accent": "australian",
+    "category": "premade",
+    "compatible_models": [
+      "DragonHDOmniLatestNeural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "en-AU-Cyanspark:DragonHDOmniLatestNeural",
+    "languages": [
+      "en-AU"
+    ],
+    "meta": {
+      "locale_name": "English (Australia)",
+      "sample_rate_hz": 24000,
+      "status": "GA"
+    },
+    "name": "Cyanspark",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "customer service",
+      "call center",
+      "conversation"
     ]
   },
   {
@@ -4544,6 +4694,46 @@
     "accent": "australian",
     "category": "premade",
     "compatible_models": [
+      "DragonHDOmniLatestNeural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "en-AU-Siennatopaz:DragonHDOmniLatestNeural",
+    "languages": [
+      "en-AU"
+    ],
+    "meta": {
+      "locale_name": "English (Australia)",
+      "sample_rate_hz": 24000,
+      "status": "GA"
+    },
+    "name": "Siennatopaz",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "australian",
+    "category": "premade",
+    "compatible_models": [
+      "DragonHDOmniV2Neural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "en-AU-Siennatopaz:DragonHDOmniV2Neural",
+    "languages": [
+      "en-AU"
+    ],
+    "meta": {
+      "locale_name": "English (Australia)",
+      "sample_rate_hz": 24000,
+      "status": "Preview"
+    },
+    "name": "Siennatopaz",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "australian",
+    "category": "premade",
+    "compatible_models": [
       "Neural"
     ],
     "first_seen": "2026-11-16",
@@ -4581,6 +4771,26 @@
     },
     "name": "Tina",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "australian",
+    "category": "premade",
+    "compatible_models": [
+      "DragonHDOmniV2Neural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "en-AU-William:DragonHDOmniV2Neural",
+    "languages": [
+      "en-AU"
+    ],
+    "meta": {
+      "locale_name": "English (Australia)",
+      "sample_rate_hz": 24000,
+      "status": "Preview"
+    },
+    "name": "William",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "australian",
@@ -7101,6 +7311,7 @@
     "compatible_models": [
       "DragonHDV3.1Neural"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-12-06",
     "gender": "female",
     "id": "en-IN-Diya:DragonHDV3.1Neural",
@@ -7113,7 +7324,7 @@
       "status": "Preview"
     },
     "name": "Diya",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -9036,6 +9247,123 @@
     ],
     "category": "premade",
     "compatible_models": [
+      "DragonHDOmniV2Neural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "en-US-Andrew:DragonHDOmniV2Neural",
+    "languages": [
+      "en-US",
+      "af-ZA",
+      "am-ET",
+      "ar-EG",
+      "ar-SA",
+      "az-AZ",
+      "bg-BG",
+      "bn-BD",
+      "bn-IN",
+      "bs-BA",
+      "ca-ES",
+      "cs-CZ",
+      "cy-GB",
+      "da-DK",
+      "de-AT",
+      "de-CH",
+      "de-DE",
+      "el-GR",
+      "en-AU",
+      "en-CA",
+      "en-GB",
+      "en-IE",
+      "en-IN",
+      "es-ES",
+      "es-MX",
+      "et-EE",
+      "eu-ES",
+      "fa-IR",
+      "fi-FI",
+      "fil-PH",
+      "fr-BE",
+      "fr-CA",
+      "fr-CH",
+      "fr-FR",
+      "ga-IE",
+      "gl-ES",
+      "he-IL",
+      "hi-IN",
+      "hr-HR",
+      "hu-HU",
+      "hy-AM",
+      "id-ID",
+      "is-IS",
+      "it-IT",
+      "ja-JP",
+      "jv-ID",
+      "ka-GE",
+      "kk-KZ",
+      "km-KH",
+      "kn-IN",
+      "ko-KR",
+      "lo-LA",
+      "lt-LT",
+      "lv-LV",
+      "mk-MK",
+      "ml-IN",
+      "mn-MN",
+      "ms-MY",
+      "mt-MT",
+      "my-MM",
+      "nb-NO",
+      "ne-NP",
+      "nl-BE",
+      "nl-NL",
+      "pl-PL",
+      "ps-AF",
+      "pt-BR",
+      "pt-PT",
+      "ro-RO",
+      "ru-RU",
+      "si-LK",
+      "sk-SK",
+      "sl-SI",
+      "so-SO",
+      "sq-AL",
+      "sr-RS",
+      "su-ID",
+      "sv-SE",
+      "sw-KE",
+      "ta-IN",
+      "te-IN",
+      "th-TH",
+      "tr-TR",
+      "uk-UA",
+      "ur-PK",
+      "uz-UZ",
+      "vi-VN",
+      "zh-CN",
+      "zh-HK",
+      "zh-TW",
+      "zu-ZA"
+    ],
+    "meta": {
+      "locale_name": "English (United States)",
+      "sample_rate_hz": 24000,
+      "status": "Preview",
+      "voice_capabilities": [
+        "context-aware",
+        "multi-lingual"
+      ]
+    },
+    "name": "Andrew",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "american",
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
       "DragonHDV3Neural"
     ],
     "first_seen": "2026-12-06",
@@ -9890,6 +10218,240 @@
     ],
     "category": "premade",
     "compatible_models": [
+      "DragonHDOmniLatestNeural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "en-US-Ava:DragonHDOmniLatestNeural",
+    "languages": [
+      "en-US",
+      "af-ZA",
+      "am-ET",
+      "ar-EG",
+      "ar-SA",
+      "az-AZ",
+      "bg-BG",
+      "bn-BD",
+      "bn-IN",
+      "bs-BA",
+      "ca-ES",
+      "cs-CZ",
+      "cy-GB",
+      "da-DK",
+      "de-AT",
+      "de-CH",
+      "de-DE",
+      "el-GR",
+      "en-AU",
+      "en-CA",
+      "en-GB",
+      "en-IE",
+      "en-IN",
+      "es-ES",
+      "es-MX",
+      "et-EE",
+      "eu-ES",
+      "fa-IR",
+      "fi-FI",
+      "fil-PH",
+      "fr-BE",
+      "fr-CA",
+      "fr-CH",
+      "fr-FR",
+      "ga-IE",
+      "gl-ES",
+      "he-IL",
+      "hi-IN",
+      "hr-HR",
+      "hu-HU",
+      "hy-AM",
+      "id-ID",
+      "is-IS",
+      "it-IT",
+      "ja-JP",
+      "jv-ID",
+      "ka-GE",
+      "kk-KZ",
+      "km-KH",
+      "kn-IN",
+      "ko-KR",
+      "lo-LA",
+      "lt-LT",
+      "lv-LV",
+      "mk-MK",
+      "ml-IN",
+      "mn-MN",
+      "ms-MY",
+      "mt-MT",
+      "my-MM",
+      "nb-NO",
+      "ne-NP",
+      "nl-BE",
+      "nl-NL",
+      "pl-PL",
+      "ps-AF",
+      "pt-BR",
+      "pt-PT",
+      "ro-RO",
+      "ru-RU",
+      "si-LK",
+      "sk-SK",
+      "sl-SI",
+      "so-SO",
+      "sq-AL",
+      "sr-RS",
+      "su-ID",
+      "sv-SE",
+      "sw-KE",
+      "ta-IN",
+      "te-IN",
+      "th-TH",
+      "tr-TR",
+      "uk-UA",
+      "ur-PK",
+      "uz-UZ",
+      "vi-VN",
+      "zh-CN",
+      "zh-HK",
+      "zh-TW",
+      "zu-ZA"
+    ],
+    "meta": {
+      "locale_name": "English (United States)",
+      "sample_rate_hz": 24000,
+      "status": "GA",
+      "voice_capabilities": [
+        "context-aware",
+        "multi-lingual"
+      ]
+    },
+    "name": "Ava",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "american",
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "DragonHDOmniV2Neural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "en-US-Ava:DragonHDOmniV2Neural",
+    "languages": [
+      "en-US",
+      "af-ZA",
+      "am-ET",
+      "ar-EG",
+      "ar-SA",
+      "az-AZ",
+      "bg-BG",
+      "bn-BD",
+      "bn-IN",
+      "bs-BA",
+      "ca-ES",
+      "cs-CZ",
+      "cy-GB",
+      "da-DK",
+      "de-AT",
+      "de-CH",
+      "de-DE",
+      "el-GR",
+      "en-AU",
+      "en-CA",
+      "en-GB",
+      "en-IE",
+      "en-IN",
+      "es-ES",
+      "es-MX",
+      "et-EE",
+      "eu-ES",
+      "fa-IR",
+      "fi-FI",
+      "fil-PH",
+      "fr-BE",
+      "fr-CA",
+      "fr-CH",
+      "fr-FR",
+      "ga-IE",
+      "gl-ES",
+      "he-IL",
+      "hi-IN",
+      "hr-HR",
+      "hu-HU",
+      "hy-AM",
+      "id-ID",
+      "is-IS",
+      "it-IT",
+      "ja-JP",
+      "jv-ID",
+      "ka-GE",
+      "kk-KZ",
+      "km-KH",
+      "kn-IN",
+      "ko-KR",
+      "lo-LA",
+      "lt-LT",
+      "lv-LV",
+      "mk-MK",
+      "ml-IN",
+      "mn-MN",
+      "ms-MY",
+      "mt-MT",
+      "my-MM",
+      "nb-NO",
+      "ne-NP",
+      "nl-BE",
+      "nl-NL",
+      "pl-PL",
+      "ps-AF",
+      "pt-BR",
+      "pt-PT",
+      "ro-RO",
+      "ru-RU",
+      "si-LK",
+      "sk-SK",
+      "sl-SI",
+      "so-SO",
+      "sq-AL",
+      "sr-RS",
+      "su-ID",
+      "sv-SE",
+      "sw-KE",
+      "ta-IN",
+      "te-IN",
+      "th-TH",
+      "tr-TR",
+      "uk-UA",
+      "ur-PK",
+      "uz-UZ",
+      "vi-VN",
+      "zh-CN",
+      "zh-HK",
+      "zh-TW",
+      "zu-ZA"
+    ],
+    "meta": {
+      "locale_name": "English (United States)",
+      "sample_rate_hz": 24000,
+      "status": "Preview",
+      "voice_capabilities": [
+        "context-aware",
+        "multi-lingual"
+      ]
+    },
+    "name": "Ava",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "american",
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
       "DragonHDV3Neural"
     ],
     "first_seen": "2026-12-06",
@@ -10314,6 +10876,31 @@
     "use_cases": [
       "Documentary",
       "Narration"
+    ]
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "DragonHDOmniLatestNeural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "en-US-Blushzephyr:DragonHDOmniLatestNeural",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "locale_name": "English (United States)",
+      "sample_rate_hz": 24000,
+      "status": "GA"
+    },
+    "name": "Blushzephyr",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "customer service",
+      "call center",
+      "conversation"
     ]
   },
   {
@@ -10840,6 +11427,123 @@
     },
     "name": "Brian",
     "updated_at": "2026-12-06"
+  },
+  {
+    "accent": "american",
+    "capabilities": [
+      "multilingual_native"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "DragonHDOmniV2Neural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "en-US-Brian:DragonHDOmniV2Neural",
+    "languages": [
+      "en-US",
+      "af-ZA",
+      "am-ET",
+      "ar-EG",
+      "ar-SA",
+      "az-AZ",
+      "bg-BG",
+      "bn-BD",
+      "bn-IN",
+      "bs-BA",
+      "ca-ES",
+      "cs-CZ",
+      "cy-GB",
+      "da-DK",
+      "de-AT",
+      "de-CH",
+      "de-DE",
+      "el-GR",
+      "en-AU",
+      "en-CA",
+      "en-GB",
+      "en-IE",
+      "en-IN",
+      "es-ES",
+      "es-MX",
+      "et-EE",
+      "eu-ES",
+      "fa-IR",
+      "fi-FI",
+      "fil-PH",
+      "fr-BE",
+      "fr-CA",
+      "fr-CH",
+      "fr-FR",
+      "ga-IE",
+      "gl-ES",
+      "he-IL",
+      "hi-IN",
+      "hr-HR",
+      "hu-HU",
+      "hy-AM",
+      "id-ID",
+      "is-IS",
+      "it-IT",
+      "ja-JP",
+      "jv-ID",
+      "ka-GE",
+      "kk-KZ",
+      "km-KH",
+      "kn-IN",
+      "ko-KR",
+      "lo-LA",
+      "lt-LT",
+      "lv-LV",
+      "mk-MK",
+      "ml-IN",
+      "mn-MN",
+      "ms-MY",
+      "mt-MT",
+      "my-MM",
+      "nb-NO",
+      "ne-NP",
+      "nl-BE",
+      "nl-NL",
+      "pl-PL",
+      "ps-AF",
+      "pt-BR",
+      "pt-PT",
+      "ro-RO",
+      "ru-RU",
+      "si-LK",
+      "sk-SK",
+      "sl-SI",
+      "so-SO",
+      "sq-AL",
+      "sr-RS",
+      "su-ID",
+      "sv-SE",
+      "sw-KE",
+      "ta-IN",
+      "te-IN",
+      "th-TH",
+      "tr-TR",
+      "uk-UA",
+      "ur-PK",
+      "uz-UZ",
+      "vi-VN",
+      "zh-CN",
+      "zh-HK",
+      "zh-TW",
+      "zu-ZA"
+    ],
+    "meta": {
+      "locale_name": "English (United States)",
+      "sample_rate_hz": 24000,
+      "status": "Preview",
+      "voice_capabilities": [
+        "context-aware",
+        "multi-lingual"
+      ]
+    },
+    "name": "Brian",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -12490,6 +13194,116 @@
   },
   {
     "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "DragonHDOmniLatestNeural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "en-US-Emma:DragonHDOmniLatestNeural",
+    "languages": [
+      "en-US",
+      "af-ZA",
+      "am-ET",
+      "ar-EG",
+      "ar-SA",
+      "az-AZ",
+      "bg-BG",
+      "bn-BD",
+      "bn-IN",
+      "bs-BA",
+      "ca-ES",
+      "cs-CZ",
+      "cy-GB",
+      "da-DK",
+      "de-AT",
+      "de-CH",
+      "de-DE",
+      "el-GR",
+      "en-AU",
+      "en-CA",
+      "en-GB",
+      "en-IE",
+      "en-IN",
+      "es-ES",
+      "es-MX",
+      "et-EE",
+      "eu-ES",
+      "fa-IR",
+      "fi-FI",
+      "fil-PH",
+      "fr-BE",
+      "fr-CA",
+      "fr-CH",
+      "fr-FR",
+      "ga-IE",
+      "gl-ES",
+      "he-IL",
+      "hi-IN",
+      "hr-HR",
+      "hu-HU",
+      "hy-AM",
+      "id-ID",
+      "is-IS",
+      "it-IT",
+      "ja-JP",
+      "jv-ID",
+      "ka-GE",
+      "kk-KZ",
+      "km-KH",
+      "kn-IN",
+      "ko-KR",
+      "lo-LA",
+      "lt-LT",
+      "lv-LV",
+      "mk-MK",
+      "ml-IN",
+      "mn-MN",
+      "ms-MY",
+      "mt-MT",
+      "my-MM",
+      "nb-NO",
+      "ne-NP",
+      "nl-BE",
+      "nl-NL",
+      "pl-PL",
+      "ps-AF",
+      "pt-BR",
+      "pt-PT",
+      "ro-RO",
+      "ru-RU",
+      "si-LK",
+      "sk-SK",
+      "sl-SI",
+      "so-SO",
+      "sq-AL",
+      "sr-RS",
+      "su-ID",
+      "sv-SE",
+      "sw-KE",
+      "ta-IN",
+      "te-IN",
+      "th-TH",
+      "tr-TR",
+      "uk-UA",
+      "ur-PK",
+      "uz-UZ",
+      "vi-VN",
+      "zh-CN",
+      "zh-HK",
+      "zh-TW",
+      "zu-ZA"
+    ],
+    "meta": {
+      "locale_name": "English (United States)",
+      "sample_rate_hz": 24000,
+      "status": "GA"
+    },
+    "name": "Emma",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "american",
     "capabilities": [
       "multilingual_native"
     ],
@@ -13260,6 +14074,26 @@
     "accent": "american",
     "category": "premade",
     "compatible_models": [
+      "DragonHDOmniLatestNeural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "en-US-Goldenspark:DragonHDOmniLatestNeural",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "locale_name": "English (United States)",
+      "sample_rate_hz": 24000,
+      "status": "GA"
+    },
+    "name": "Goldenspark",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
       "MAI-Voice-2"
     ],
     "first_seen": "2026-11-16",
@@ -14014,6 +14848,116 @@
     },
     "name": "Jasper",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "DragonHDOmniLatestNeural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "en-US-Jelly:DragonHDOmniLatestNeural",
+    "languages": [
+      "en-US",
+      "af-ZA",
+      "am-ET",
+      "ar-EG",
+      "ar-SA",
+      "az-AZ",
+      "bg-BG",
+      "bn-BD",
+      "bn-IN",
+      "bs-BA",
+      "ca-ES",
+      "cs-CZ",
+      "cy-GB",
+      "da-DK",
+      "de-AT",
+      "de-CH",
+      "de-DE",
+      "el-GR",
+      "en-AU",
+      "en-CA",
+      "en-GB",
+      "en-IE",
+      "en-IN",
+      "es-ES",
+      "es-MX",
+      "et-EE",
+      "eu-ES",
+      "fa-IR",
+      "fi-FI",
+      "fil-PH",
+      "fr-BE",
+      "fr-CA",
+      "fr-CH",
+      "fr-FR",
+      "ga-IE",
+      "gl-ES",
+      "he-IL",
+      "hi-IN",
+      "hr-HR",
+      "hu-HU",
+      "hy-AM",
+      "id-ID",
+      "is-IS",
+      "it-IT",
+      "ja-JP",
+      "jv-ID",
+      "ka-GE",
+      "kk-KZ",
+      "km-KH",
+      "kn-IN",
+      "ko-KR",
+      "lo-LA",
+      "lt-LT",
+      "lv-LV",
+      "mk-MK",
+      "ml-IN",
+      "mn-MN",
+      "ms-MY",
+      "mt-MT",
+      "my-MM",
+      "nb-NO",
+      "ne-NP",
+      "nl-BE",
+      "nl-NL",
+      "pl-PL",
+      "ps-AF",
+      "pt-BR",
+      "pt-PT",
+      "ro-RO",
+      "ru-RU",
+      "si-LK",
+      "sk-SK",
+      "sl-SI",
+      "so-SO",
+      "sq-AL",
+      "sr-RS",
+      "su-ID",
+      "sv-SE",
+      "sw-KE",
+      "ta-IN",
+      "te-IN",
+      "th-TH",
+      "tr-TR",
+      "uk-UA",
+      "ur-PK",
+      "uz-UZ",
+      "vi-VN",
+      "zh-CN",
+      "zh-HK",
+      "zh-TW",
+      "zu-ZA"
+    ],
+    "meta": {
+      "locale_name": "English (United States)",
+      "sample_rate_hz": 24000,
+      "status": "GA"
+    },
+    "name": "Jelly",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -16859,6 +17803,26 @@
   },
   {
     "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "DragonHDOmniV2Neural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "en-US-Serena:DragonHDOmniV2Neural",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "locale_name": "English (United States)",
+      "sample_rate_hz": 24000,
+      "status": "Preview"
+    },
+    "name": "Serena",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "american",
     "capabilities": [
       "multilingual_native"
     ],
@@ -18321,6 +19285,7 @@
     "compatible_models": [
       "DragonHDOmniLatestNeural"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "en-au-cyanspark:DragonHDOmniLatestNeural",
@@ -18333,7 +19298,7 @@
       "status": "GA"
     },
     "name": "Cyanspark",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "customer service",
       "call center",
@@ -18346,6 +19311,7 @@
     "compatible_models": [
       "DragonHDOmniLatestNeural"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "en-au-siennatopaz:DragonHDOmniLatestNeural",
@@ -18358,7 +19324,7 @@
       "status": "GA"
     },
     "name": "Siennatopaz",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -18369,6 +19335,7 @@
     "compatible_models": [
       "DragonHDOmniLatestNeural"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "en-us-ava:DragonHDOmniLatestNeural",
@@ -18475,7 +19442,7 @@
       ]
     },
     "name": "Ava",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -18483,6 +19450,7 @@
     "compatible_models": [
       "DragonHDOmniLatestNeural"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "en-us-blushzephyr:DragonHDOmniLatestNeural",
@@ -18495,7 +19463,7 @@
       "status": "GA"
     },
     "name": "Blushzephyr",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "customer service",
       "call center",
@@ -18508,6 +19476,7 @@
     "compatible_models": [
       "DragonHDOmniLatestNeural"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "en-us-emma:DragonHDOmniLatestNeural",
@@ -18610,7 +19579,7 @@
       "status": "GA"
     },
     "name": "Emma",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -18618,6 +19587,7 @@
     "compatible_models": [
       "DragonHDOmniLatestNeural"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "male",
     "id": "en-us-goldenspark:DragonHDOmniLatestNeural",
@@ -18630,7 +19600,7 @@
       "status": "GA"
     },
     "name": "Goldenspark",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -18638,6 +19608,7 @@
     "compatible_models": [
       "DragonHDOmniLatestNeural"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "en-us-jelly:DragonHDOmniLatestNeural",
@@ -18740,7 +19711,7 @@
       "status": "GA"
     },
     "name": "Jelly",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -48933,6 +49904,25 @@
   {
     "category": "premade",
     "compatible_models": [
+      "DragonHDOmniV2Neural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "zh-HK-HiuMaan:DragonHDOmniV2Neural",
+    "languages": [
+      "zh-HK"
+    ],
+    "meta": {
+      "locale_name": "Chinese (Cantonese, Traditional)",
+      "sample_rate_hz": 24000,
+      "status": "Preview"
+    },
+    "name": "HiuMaan",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
       "Neural"
     ],
     "first_seen": "2026-11-16",
@@ -49074,6 +50064,25 @@
     },
     "name": "PerlaCourante",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "DragonHDOmniV2Neural"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "zh-HK-WanLung:DragonHDOmniV2Neural",
+    "languages": [
+      "zh-HK"
+    ],
+    "meta": {
+      "locale_name": "Chinese (Cantonese, Traditional)",
+      "sample_rate_hz": 24000,
+      "status": "Preview"
+    },
+    "name": "WanLung",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
