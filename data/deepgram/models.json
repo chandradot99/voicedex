@@ -2023,8 +2023,10 @@
       "af-ZA",
       "ak",
       "am",
+      "am-ET",
       "ar",
       "ar-AE",
+      "ar-AR",
       "ar-DZ",
       "ar-EG",
       "ar-IQ",
@@ -2032,6 +2034,7 @@
       "ar-JO",
       "ar-KW",
       "ar-LB",
+      "ar-LY",
       "ar-MA",
       "ar-PS",
       "ar-QA",
@@ -2043,11 +2046,13 @@
       "as",
       "as-IN",
       "az",
+      "az-AZ",
       "be",
       "be-BY",
       "bg",
       "bg-BG",
       "bn",
+      "bn-BD",
       "bn-IN",
       "brx",
       "bs",
@@ -2089,11 +2094,13 @@
       "fr-CA",
       "fr-CH",
       "fr-FR",
+      "fy",
       "gl",
       "gu",
       "gu-IN",
       "ha",
       "he",
+      "he-IL",
       "hi",
       "hr",
       "hr-HR",
@@ -2148,6 +2155,8 @@
       "nl-NL",
       "no",
       "no-NO",
+      "nr",
+      "or",
       "pa",
       "pa-IN",
       "pl",
@@ -2162,14 +2171,17 @@
       "ru-Latn",
       "ru-RU",
       "rw",
+      "sat",
       "sd",
       "si",
+      "si-LK",
       "sk",
       "sk-SK",
       "sl",
       "sl-SI",
       "sl-SL",
       "sq",
+      "sq-AL",
       "sr",
       "sr-RS",
       "sv",
@@ -2182,6 +2194,7 @@
       "th",
       "th-TH",
       "tl",
+      "tl-PH",
       "tn",
       "tr",
       "tr-TR",
@@ -2202,7 +2215,8 @@
       "zh-Hans",
       "zh-Hant",
       "zh-TW",
-      "zu"
+      "zu",
+      "zu-ZA"
     ],
     "meta": {
       "architecture": "nova-3",
@@ -2238,7 +2252,7 @@
       ],
       "formatted_output": false,
       "multilingual": true,
-      "version": "2026-11-18.24185"
+      "version": "2026-12-18.8902"
     },
     "name": "Nova 3 General",
     "pricing": {
@@ -2286,7 +2300,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-19",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://api.deepgram.com/v1/models"
@@ -2299,7 +2313,7 @@
       "nova-2-general"
     ],
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "batch": true,
