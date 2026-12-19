@@ -64,6 +64,7 @@
       "prosody_control",
       "voice_cloning"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-18",
     "id": "OpenMOSS-Team/MOSS-TTS-Local-Transformer",
     "languages": [
@@ -88,6 +89,7 @@
       "tr",
       "zh"
     ],
+    "lifecycle": "deprecated",
     "meta": {
       "capability_notes": {
         "phoneme_input": "Pinyin / IPA",
@@ -115,7 +117,7 @@
     "released_on": "2026-02-08",
     "streaming": false,
     "type": "tts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "capabilities": [
