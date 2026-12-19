@@ -78,11 +78,13 @@
       "prosody_control",
       "voice_design"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-18",
     "id": "parler-tts/parler-tts-mini-v1",
     "languages": [
       "en"
     ],
+    "lifecycle": "deprecated",
     "meta": {
       "capability_notes": {
         "prosody_control": "speaking rate and pitch via text description",
@@ -110,7 +112,7 @@
     "released_on": "2024-06-26",
     "streaming": false,
     "type": "tts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "capabilities": [
