@@ -166,11 +166,91 @@
     "updated_at": "2026-11-24"
   },
   {
+    "first_seen": "2026-12-19",
+    "id": "KittenML/kitten-tts-2-mini",
+    "languages": [
+      "da",
+      "de",
+      "en",
+      "es",
+      "fi",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "pt",
+      "ru",
+      "sv",
+      "sw",
+      "tr"
+    ],
+    "meta": {
+      "huggingface_repo": "KittenML/kitten-tts-2-mini"
+    },
+    "name": "kitten-tts-2-mini",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/KittenML/kitten-tts-2-mini"
+    },
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=KittenML&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=KittenML&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-11-13",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "first_seen": "2026-12-19",
+    "id": "KittenML/kitten-tts-2-nano",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "pt",
+      "ru"
+    ],
+    "meta": {
+      "huggingface_repo": "KittenML/kitten-tts-2-nano"
+    },
+    "name": "kitten-tts-2-nano",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/KittenML/kitten-tts-2-nano"
+    },
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "api",
+      "urls": [
+        "https://huggingface.co/api/models?author=KittenML&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=KittenML&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-11-13",
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-19"
+  },
+  {
     "capabilities": [
       "prosody_control"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-18",
     "id": "KittenML/kitten-tts-nano-0.8-fp32",
+    "lifecycle": "deprecated",
     "meta": {
       "capability_notes": {
         "prosody_control": "speed"
@@ -197,7 +277,7 @@
     "released_on": "2026-02-19",
     "streaming": false,
     "type": "tts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
