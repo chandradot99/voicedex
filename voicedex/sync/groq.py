@@ -100,7 +100,7 @@ def parse_models(models_data: list[dict]) -> tuple[list[SyncModel], list[SyncMod
             languages=_languages(m),
             streaming=mtype == "tts",  # Groq transcription is file-based; TTS streams audio
             pricing=_pricing(m) if mtype == "tts" else {},
-            max_text_chars=m.get("context_window") if mtype == "tts" else None,
+            # context_window is the model's token window, not the per-request text limit (docs: 200 chars).
             interfaces=["http"],
             meta={k: v for k, v in {
                 "upstream": m.get("owned_by"),

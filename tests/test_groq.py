@@ -23,4 +23,4 @@ def test_fields():
     w, o = stt[0], tts[0]
     assert w.is_default and w.languages == ["*"] and w.meta["upstream"] == "OpenAI" and w.meta["batch"]
     assert o.languages == ["ar-SA"] and o.pricing["unit"] == "character" and o.pricing["price_usd"] == 0.00004
-    assert o.max_text_chars == 4000 and not o.is_default  # preferred default not served → no phantom default
+    assert o.max_text_chars is None   # context_window is a token window, not a text limit and not o.is_default  # preferred default not served → no phantom default

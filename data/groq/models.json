@@ -105,7 +105,7 @@
     "languages": [
       "ar-SA"
     ],
-    "max_text_chars": 4000,
+    "max_text_chars": 200,
     "meta": {
       "upstream": "Canopy Labs"
     },
@@ -124,7 +124,7 @@
       ]
     },
     "type": "tts",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "capabilities": [
@@ -139,7 +139,7 @@
     "languages": [
       "en"
     ],
-    "max_text_chars": 4000,
+    "max_text_chars": 200,
     "meta": {
       "capability_notes": {
         "emotion": "bracketed vocal directions, e.g. [cheerful]"
@@ -164,6 +164,6 @@
       ]
     },
     "type": "tts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   }
 ]
