@@ -32,7 +32,7 @@
       "url": "https://docs.livekit.io/agents/models/tts/murf/"
     }
   ],
-  "last_synced": "2026-11-24",
+  "last_synced": "2026-12-19",
   "links": {
     "docs": "https://murf.ai/api/docs",
     "pricing": "https://murf.ai/api/pricing"
@@ -46,7 +46,7 @@
   "source": "mixed",
   "type": "both",
   "voices_source": {
-    "as_of": "2026-11-24",
+    "as_of": "2026-12-19",
     "method": "api",
     "urls": [
       "https://api.murf.ai/v1/speech/voices"

@@ -2093,22 +2093,19 @@
     "gender": "female",
     "id": "en-UK-pearl",
     "languages": [
-      "en-GB",
-      "en-US"
+      "en-GB"
     ],
     "meta": {
       "accent_label": "UK",
       "locale_details": {
-        "en-GB": "English (UK)",
-        "en-US": "English (US & Canada)"
+        "en-GB": "English (UK)"
       },
       "styles": [
-        "Conversational",
-        "Narration"
+        "Conversational"
       ]
     },
     "name": "Pearl",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "british",
