@@ -51,7 +51,10 @@
     },
     "name": "AI Maid K1-3486",
     "preview_url": "https://assets.aivis-project.com/aivm-models/a79c0c50-15de-4e9b-9dec-9dcd6666b00b/speakers/ba6a06e5-a402-4e60-9e1e-c2aa24d4522c/styles/ce0da303-3232-45b5-a365-5f1e847bbae3/voice-samples/0.m4a",
-    "updated_at": "2026-11-18"
+    "tags": [
+      "メイド長ちゃん"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "age": "adult",
@@ -235,7 +238,10 @@
     },
     "name": "AI Maid K2-3481",
     "preview_url": "https://assets.aivis-project.com/aivm-models/5de511f3-062c-40cc-ac5c-facb8f020166/speakers/2c6ae22c-a8be-4758-9cb6-5246fe89ff7e/styles/dc49f621-4110-4afa-a3e7-19d783bc3534/voice-samples/0.m4a",
-    "updated_at": "2026-11-18"
+    "tags": [
+      "メイドちゃん"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "age": "young",
@@ -876,6 +882,61 @@
     "name": "ほのか(~現実20代女子AIボイチェン~リアボVC公式モデル)",
     "preview_url": "https://assets.aivis-project.com/aivm-models/30b0ab4c-893b-4c73-8c2a-29059656e3d8/speakers/b903b46a-4b54-4ff1-9ab9-eb009b179cac/styles/b66ac2c0-3834-4350-b7dd-2a79fee4677a/voice-samples/0.wav",
     "updated_at": "2026-11-18"
+  },
+  {
+    "age": "young",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "5dfb9a9c-9dd8-43f2-b798-d3a86ff52939",
+    "languages": [
+      "ja"
+    ],
+    "meta": {
+      "aivm_category": "OriginalCharacter",
+      "architecture": "Style-Bert-VITS2 (JP-Extra)",
+      "license": "Custom",
+      "official": false,
+      "styles": [
+        "ノーマル"
+      ]
+    },
+    "name": "きなこ Lite",
+    "preview_url": "https://assets.aivis-project.com/aivm-models/46102824-c70e-4b4d-b884-b0e816f5a92f/speakers/cf20fe3f-65e6-42c6-9217-3f93363c9adc/styles/5ff22711-f03c-41f5-88f9-d6f5a1328da0/voice-samples/0.wav",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "age": "young",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "623d06c8-18b9-48c1-9dab-e402d26ee68e",
+    "languages": [
+      "en-US",
+      "ja",
+      "zh-CN"
+    ],
+    "meta": {
+      "aivm_category": "OriginalCharacter",
+      "architecture": "Style-Bert-VITS2",
+      "license": "ACML 1.0",
+      "official": false,
+      "styles": [
+        "ノーマル"
+      ]
+    },
+    "name": "AI Maid K2-3481 Multilingual",
+    "preview_url": "https://assets.aivis-project.com/aivm-models/4a0ae905-5177-4482-92b8-bf867ab614e3/speakers/37c1d8f2-4be1-4041-8d69-092bd22e48f4/styles/746720de-aa2a-4c81-b799-d87e7c7c61a3/voice-samples/0.m4a",
+    "tags": [
+      "メイドちゃん"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "age": "young",

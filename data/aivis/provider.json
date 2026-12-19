@@ -10,7 +10,7 @@
   ],
   "headquarters": "JP",
   "id": "aivis",
-  "last_synced": "2026-11-18",
+  "last_synced": "2026-12-19",
   "links": {
     "api_reference": "https://api.aivis-project.com/v1/swagger-ui",
     "docs": "https://api.aivis-project.com/v1/docs",
@@ -23,7 +23,7 @@
   "source": "mixed",
   "type": "tts",
   "voices_source": {
-    "as_of": "2026-11-18",
+    "as_of": "2026-12-19",
     "method": "api",
     "urls": [
       "https://api.aivis-project.com/v1/aivm-models/search"
