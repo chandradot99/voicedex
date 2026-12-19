@@ -31,14 +31,14 @@
     },
     "name": "Paxa STT Lite Realtime",
     "pricing": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "notes": "750 credits per hour of audio at 1,000 credits = $1 (pay-as-you-go refill); same rate on every plan.",
       "price_usd": 0.75,
       "source_url": "https://paxalabs.com/pricing",
       "unit": "hour"
     },
     "provenance": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://api.paxalabs.com/v1/models",
@@ -52,7 +52,7 @@
       48000
     ],
     "type": "stt",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -90,14 +90,14 @@
     },
     "name": "Paxa STT Lite",
     "pricing": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "notes": "500 credits per hour of audio at 1,000 credits = $1 (pay-as-you-go refill); same rate on every plan.",
       "price_usd": 0.5,
       "source_url": "https://paxalabs.com/pricing",
       "unit": "hour"
     },
     "provenance": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://api.paxalabs.com/v1/models",
@@ -107,7 +107,91 @@
     "released_on": "2026-09-09",
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
+  },
+  {
+    "audio_formats": [
+      "aac",
+      "flac",
+      "m4a",
+      "mp3",
+      "ogg",
+      "wav",
+      "webm"
+    ],
+    "batch": true,
+    "first_seen": "2026-12-19",
+    "id": "paxa-transcribe-v1",
+    "is_default": true,
+    "max_audio_seconds": 3600,
+    "meta": {
+      "credits_per_hour": 90,
+      "diarization_limit_seconds": 0,
+      "max_bytes": 99614720,
+      "min_request_credits": 0.1
+    },
+    "name": "Paxa Transcribe",
+    "pricing": {
+      "as_of": "2026-12-19",
+      "notes": "90 credits per hour of audio at 1,000 credits = $1 (pay-as-you-go refill); same rate on every plan.",
+      "price_usd": 0.09,
+      "source_url": "https://paxalabs.com/pricing",
+      "unit": "hour"
+    },
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "api",
+      "urls": [
+        "https://api.paxalabs.com/v1/models",
+        "https://api.paxalabs.com/v1/voices"
+      ]
+    },
+    "released_on": "2026-12-10",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "audio_formats": [
+      "mulaw",
+      "pcm"
+    ],
+    "batch": false,
+    "first_seen": "2026-12-19",
+    "id": "paxa-transcribe-v1-streaming",
+    "meta": {
+      "credits_per_hour": 250,
+      "encodings": [
+        "pcm_s16le",
+        "mulaw"
+      ],
+      "max_session_seconds": 14400,
+      "min_request_credits": 0.1
+    },
+    "name": "Paxa Transcribe Streaming",
+    "pricing": {
+      "as_of": "2026-12-19",
+      "notes": "250 credits per hour of audio at 1,000 credits = $1 (pay-as-you-go refill); same rate on every plan.",
+      "price_usd": 0.25,
+      "source_url": "https://paxalabs.com/pricing",
+      "unit": "hour"
+    },
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "api",
+      "urls": [
+        "https://api.paxalabs.com/v1/models",
+        "https://api.paxalabs.com/v1/voices"
+      ]
+    },
+    "released_on": "2026-12-10",
+    "sample_rates_hz": [
+      8000,
+      16000,
+      48000
+    ],
+    "type": "stt",
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -140,14 +224,14 @@
     },
     "name": "Paxa TTS Flash",
     "pricing": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "notes": "10 credits per 1,000 characters at 1,000 credits = $1 (pay-as-you-go refill); same rate on every plan. Timestamps bill at 1.25x, designed voices at 1.25x.",
       "price_usd": 1e-05,
       "source_url": "https://paxalabs.com/pricing",
       "unit": "character"
     },
     "provenance": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://api.paxalabs.com/v1/models",
@@ -159,7 +243,7 @@
       24000
     ],
     "type": "tts",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -198,14 +282,14 @@
     },
     "name": "Paxa TTS Flash v2",
     "pricing": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "notes": "10 credits per 1,000 characters at 1,000 credits = $1 (pay-as-you-go refill); same rate on every plan. Timestamps bill at 1.25x, designed voices at 1.25x.",
       "price_usd": 1e-05,
       "source_url": "https://paxalabs.com/pricing",
       "unit": "character"
     },
     "provenance": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://api.paxalabs.com/v1/models",
@@ -225,6 +309,6 @@
       48000
     ],
     "type": "tts",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   }
 ]
