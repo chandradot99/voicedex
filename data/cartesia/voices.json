@@ -96,7 +96,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -119,7 +119,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -128,7 +128,7 @@
       "tagline": "Podcaster"
     },
     "name": "Asher",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -180,6 +180,31 @@
     },
     "name": "Elena",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Bright, upbeat delivery with crisp pacing, well suited for interactive customer service, front-desk interactions, and automated phone menus.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "01632ed3-e70e-402f-b50b-97e8a04168a2",
+    "languages": [
+      "no-NO"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "no-NO": "oslo"
+      },
+      "native_locales": [
+        "no-NO"
+      ],
+      "tagline": "Attentive Associate"
+    },
+    "name": "Silje",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -903,7 +928,7 @@
       "ta-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -932,7 +957,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -942,7 +967,7 @@
       "tagline": "Conversational Partner"
     },
     "name": "Sindhu",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -1126,6 +1151,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Steady, reassuring delivery for autopay setup, failed charges, and receipt requests.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "0aefa456-b537-4bcf-8621-354703544c7f",
+    "languages": [
+      "es-PR"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "es-PR": "puerto-rican"
+      },
+      "native_locales": [
+        "es-PR"
+      ],
+      "tagline": "Payments Desk"
+    },
+    "name": "Coral",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -1252,6 +1302,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Calm and well-paced with grounded resonance, ideal for enterprise workflows, automated support, and transactional verification.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "0d139f20-16ac-4d48-bab3-6e604af4d3fa",
+    "languages": [
+      "ml-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "ml-IN": "north-kerala"
+      },
+      "native_locales": [
+        "ml-IN"
+      ],
+      "tagline": "Dependable Handler"
+    },
+    "name": "Amal",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -1302,6 +1378,32 @@
     },
     "name": "Howard",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "An inviting and efficient tone that provides natural, pleasant clarity across digital reception desks and automated caller inquiries.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "0dbf0e38-5ffc-4074-a498-f9bc6a002ac0",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Engaging Representative"
+    },
+    "name": "Alvin",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -1646,6 +1748,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "An upbeat and conversational tone with resonant warmth, well-suited for interactive service menus, helpline workflows, and commercial prompts.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "11ef8c62-749a-4a9d-ba24-50daa430bb8f",
+    "languages": [
+      "da-DK"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "da-DK": "danish"
+      },
+      "native_locales": [
+        "da-DK"
+      ],
+      "tagline": "Affable Service Agent"
+    },
+    "name": "Rasmus",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "indian",
     "category": "premade",
     "compatible_models": [
@@ -1670,6 +1797,31 @@
     },
     "name": "Swati",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Deep and composed, offering a respectful and steady presence well-matched for logistics, service inquiries, and system notifications.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "12db7c1b-d328-4d4d-b13f-26199d6a7df4",
+    "languages": [
+      "uk-UA"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "uk-UA": "kyiv"
+      },
+      "native_locales": [
+        "uk-UA"
+      ],
+      "tagline": "Courteous Dispatcher"
+    },
+    "name": "Bohdan",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "australian",
@@ -1698,6 +1850,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Precise, friendly, and naturally helpful, making routine call handling and workflow confirmations feel effortless and pleasant.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "12fd52ad-86a7-48a5-b886-17b88b207c18",
+    "languages": [
+      "uk-UA"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "uk-UA": "kyiv"
+      },
+      "native_locales": [
+        "uk-UA"
+      ],
+      "tagline": "Efficient Agent"
+    },
+    "name": "Yaroslava",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -1722,6 +1899,57 @@
     },
     "name": "Madison",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Firm, respectful manner for payment reminders, overdue notices and repayment options.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "13a8a903-fe98-4253-9da8-ffe6d20ff2a4",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Collections Desk (Realistic)"
+    },
+    "name": "Damini",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A polite and measured voice suited for automated customer lines, order tracking, and helpline guidance.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "13aa5e1a-ae7d-465b-8279-c58255d0e9f2",
+    "languages": [
+      "yue-HK"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "yue-HK": "hong-kong-cantonese"
+      },
+      "native_locales": [
+        "yue-HK"
+      ],
+      "tagline": "Measured Host"
+    },
+    "name": "Chun",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -2492,6 +2720,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Clear, confident, and balanced, providing smooth pacing and polished clarity for tutorials, informational explainers, and guided service walkthroughs.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "1dfdbd43-1273-4b59-a6ee-73695681486a",
+    "languages": [
+      "ml-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "ml-IN": "north-kerala"
+      },
+      "native_locales": [
+        "ml-IN"
+      ],
+      "tagline": "Poised Presenter"
+    },
+    "name": "Gopika",
+    "updated_at": "2026-12-19"
+  },
+  {
     "category": "premade",
     "compatible_models": [
       "*"
@@ -2515,6 +2769,32 @@
     },
     "name": "Sergei",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Patient, step-by-step read for problem walkthroughs, practice drills and concept explainers.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "1e4c7c49-2f43-4422-8d33-4bfa2d38ce02",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Math Tutor (Realistic)"
+    },
+    "name": "Ravi",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "british",
@@ -2567,6 +2847,31 @@
     },
     "name": "Conor",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Energetic and articulate speech that guides users effortlessly through onboarding flows and structured operational tasks.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "1f30205f-36d6-4f07-992d-fe4791980e87",
+    "languages": [
+      "ro-RO"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "ro-RO": "romanian"
+      },
+      "native_locales": [
+        "ro-RO"
+      ],
+      "tagline": "Cheerful Navigator"
+    },
+    "name": "Ilinca",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -2746,6 +3051,32 @@
     },
     "name": "Rashid",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Concise, friendly delivery for order tracking, shipping delays and delivery confirmations.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "21696f6f-8ae0-4ed4-81ec-f592c443c960",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Order Tracker (Realistic)"
+    },
+    "name": "Rishabh",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -2982,7 +3313,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -3010,7 +3341,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -3020,7 +3351,33 @@
       "tagline": "Engaging Narrator"
     },
     "name": "Darius",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A cheerful, bright delivery with crisp pacing, well suited for interactive phone systems, announcements, and friendly service prompts.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "235f769c-36d7-4e00-81dd-1ba215b7346f",
+    "languages": [
+      "mr-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "mr-IN": "konkani"
+      },
+      "native_locales": [
+        "mr-IN"
+      ],
+      "tagline": "Upbeat Attendant"
+    },
+    "name": "Manasi",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -3415,6 +3772,31 @@
     },
     "name": "Julia",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A conversational, nimble voice with an attentive rhythm, ideal for order tracking, practical problem resolution, and front-line service desks.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "27aa67d2-335d-4140-a1d0-154f3750372b",
+    "languages": [
+      "gl-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "gl-ES": "standard-galician"
+      },
+      "native_locales": [
+        "gl-ES"
+      ],
+      "tagline": "Clarifying Service Partner"
+    },
+    "name": "Xoán",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -3951,6 +4333,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Direct and approachable, this functional voice keeps transactional conversations focused, capable, and easy to follow.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "2d335c75-40b5-4b2f-bf53-e76f47813698",
+    "languages": [
+      "gl-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "gl-ES": "standard-galician"
+      },
+      "native_locales": [
+        "gl-ES"
+      ],
+      "tagline": "Pathfinder Voice"
+    },
+    "name": "Xiana",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -4346,6 +4753,7 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
     "category": "premade",
     "compatible_models": [
       "*"
@@ -4355,20 +4763,20 @@
     "gender": "male",
     "id": "314be1d2-3d14-468d-be40-08a1af7df49d",
     "languages": [
-      "bn-BD"
+      "bn-IN"
     ],
     "meta": {
       "is_pro": false,
       "locale_accents": {
-        "bn-BD": "jessore"
+        "bn-IN": "indian-bengali"
       },
       "native_locales": [
-        "bn-BD"
+        "bn-IN"
       ],
       "tagline": "Thoughtful Narrator"
     },
     "name": "Kian",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -4813,7 +5221,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -4841,7 +5249,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -4850,7 +5258,7 @@
       "tagline": "Smooth Communicator"
     },
     "name": "Kendra",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -4901,6 +5309,31 @@
     },
     "name": "Darío",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Composed, conversational read for inbound support calls and multi-step troubleshooting.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "36a95f53-dd41-42fd-9223-15d44aa283bb",
+    "languages": [
+      "es-CL"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "es-CL": "chilean"
+      },
+      "native_locales": [
+        "es-CL"
+      ],
+      "tagline": "Service Line"
+    },
+    "name": "Ignacio",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -5028,6 +5461,31 @@
     },
     "name": "Jessa",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Bright and attentive with an inviting cadence, perfectly matched for customer care, transactional walkthroughs, and virtual assistance.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "37c66789-6b0c-4530-a631-7fdb685a280c",
+    "languages": [
+      "sk-SK"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "sk-SK": "slovak"
+      },
+      "native_locales": [
+        "sk-SK"
+      ],
+      "tagline": "Patient Problem-Solver"
+    },
+    "name": "Barbora",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "canadian",
@@ -5163,6 +5621,31 @@
     "compatible_models": [
       "*"
     ],
+    "description": "Patient, exact manner for invoice questions, payment plans, and correcting duplicate charges.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "3924a693-332f-4f88-9566-2360407c2407",
+    "languages": [
+      "de-DE"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "de-DE": "standard-german"
+      },
+      "native_locales": [
+        "de-DE"
+      ],
+      "tagline": "Billing Line"
+    },
+    "name": "Eamon",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Esteban holds consistency across alphanumerics and sales pitches, with the focused feel of a crisp operator.",
     "first_seen": "2026-11-16",
     "gender": "male",
@@ -5210,7 +5693,7 @@
       "ta-IN",
       "te-IN",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -5233,7 +5716,7 @@
         "ta-IN": "central-tamil",
         "te-IN": "telangana",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -5243,7 +5726,7 @@
       "tagline": "Calm Office Guy"
     },
     "name": "Rahul",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "canadian",
@@ -6146,6 +6629,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Smooth, articulate pacing and gentle clarity make this voice an ideal choice for service inquiries and polite caller guidance.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "41458115-700f-4683-a64c-8029d1370f5e",
+    "languages": [
+      "yue-HK"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "yue-HK": "hong-kong-cantonese"
+      },
+      "native_locales": [
+        "yue-HK"
+      ],
+      "tagline": "Gentle Anchor"
+    },
+    "name": "Wing",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -6375,7 +6883,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -6395,7 +6903,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -6404,7 +6912,7 @@
       "tagline": "Modern Communicator"
     },
     "name": "Sanya",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -6692,7 +7200,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -6719,7 +7227,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -6729,7 +7237,7 @@
       "tagline": "Modern Assistant"
     },
     "name": "Daniel",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -6843,7 +7351,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -6874,7 +7382,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -6884,7 +7392,7 @@
       "tagline": "Steady Communicator"
     },
     "name": "Rohan",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -6988,6 +7496,31 @@
     },
     "name": "Aiko",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A steady, responsive delivery tailored for troubleshooting, account updates, and patient step-by-step assistance.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "49980338-206d-41cf-a240-4b552a37b646",
+    "languages": [
+      "eu-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "eu-ES": "standard-basque"
+      },
+      "native_locales": [
+        "eu-ES"
+      ],
+      "tagline": "Attentive Resolver"
+    },
+    "name": "Kepa",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -7365,6 +7898,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Approachable, upbeat read for product availability, pickup holds, and simple order edits.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "4dd77109-1ed0-461f-ac85-a1cc1278684c",
+    "languages": [
+      "yue-HK"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "yue-HK": "hong-kong-cantonese"
+      },
+      "native_locales": [
+        "yue-HK"
+      ],
+      "tagline": "Retail Line"
+    },
+    "name": "Yan",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -7399,7 +7957,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -7430,7 +7988,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -7440,7 +7998,7 @@
       "tagline": "Friendly Support"
     },
     "name": "Carson",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -7930,7 +8488,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -7955,7 +8513,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -7964,7 +8522,7 @@
       "tagline": "Graceful Host"
     },
     "name": "Blanca",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "south_african",
@@ -8069,6 +8627,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Polite, concise delivery for payment reminders, appointment alerts and renewal nudges.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "55b95328-94f7-42d8-abfa-cb0660d005e5",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Reminder Line (Realistic)"
+    },
+    "name": "Sunita",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -8129,7 +8713,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -8160,7 +8744,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -8170,7 +8754,33 @@
       "tagline": "Clear Speaker"
     },
     "name": "Sanjay",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A grounded, professional delivery that keeps callers oriented through booking adjustments, status updates, and administrative workflows.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "55f006ff-520f-4413-8c01-b37d4555b194",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Booking Desk (Realistic)"
+    },
+    "name": "Dalton",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "south_african",
@@ -8254,7 +8864,7 @@
       "ta-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -8280,7 +8890,7 @@
         "ta-IN": "central-tamil",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -8290,7 +8900,7 @@
       "tagline": "Customer Care Agent"
     },
     "name": "Kavita",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -8449,6 +9059,31 @@
     "compatible_models": [
       "*"
     ],
+    "description": "Calm, courteous read for statements, payment dates, and clarifying duplicate charges.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "58405400-47bd-4003-8b56-77006537ce63",
+    "languages": [
+      "da-DK"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "da-DK": "danish"
+      },
+      "native_locales": [
+        "da-DK"
+      ],
+      "tagline": "Billing Care"
+    },
+    "name": "Ida",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Warm, authentic Spanish male perfect for natural communication.",
     "first_seen": "2026-11-16",
     "gender": "male",
@@ -8494,6 +9129,31 @@
     },
     "name": "Janet",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A steady, pleasant baritone ideal for customer care hotlines, procedural walk-throughs, and interactive phone support systems.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "59694c02-a1df-46ec-8f52-6ebdc6b4a2c9",
+    "languages": [
+      "hr-HR"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hr-HR": "zagreb"
+      },
+      "native_locales": [
+        "hr-HR"
+      ],
+      "tagline": "Helpdesk Navigator"
+    },
+    "name": "Domagoj",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -8548,6 +9208,7 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
     "category": "premade",
     "compatible_models": [
       "*"
@@ -8557,20 +9218,20 @@
     "gender": "female",
     "id": "59ba7dee-8f9a-432f-a6c0-ffb33666b654",
     "languages": [
-      "bn-BD"
+      "bn-IN"
     ],
     "meta": {
       "is_pro": false,
       "locale_accents": {
-        "bn-BD": "jessore"
+        "bn-IN": "indian-bengali"
       },
       "native_locales": [
-        "bn-BD"
+        "bn-IN"
       ],
       "tagline": "Everyday Assistant"
     },
     "name": "Pooja",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -8597,6 +9258,31 @@
     },
     "name": "Chase",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Smooth and attentive articulation ensures effortless communication during appointment confirmations, dispatch updates, and help-desk inquiries.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "59fd9f71-6faa-4eac-862f-3acef2d4d3a7",
+    "languages": [
+      "ca-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "ca-ES": "valencian"
+      },
+      "native_locales": [
+        "ca-ES"
+      ],
+      "tagline": "Booking Desk"
+    },
+    "name": "Alba",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "new_zealander",
@@ -8675,6 +9361,31 @@
     },
     "name": "Jo",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Measured, empathetic read for damage claims, photo requests, and replacement shipments.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "5b997e67-666b-462b-b691-4871c5a9a2f3",
+    "languages": [
+      "es-CO"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "es-CO": "colombian"
+      },
+      "native_locales": [
+        "es-CO"
+      ],
+      "tagline": "Claims Line"
+    },
+    "name": "Teodoro",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -8785,7 +9496,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -8813,7 +9524,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -8823,7 +9534,7 @@
       "tagline": "Confident Guy"
     },
     "name": "Brandon",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "australian",
@@ -8901,6 +9612,32 @@
     },
     "name": "Derrick",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Measured delivery for room bookings, upgrades and check-in details.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "5d69d2d1-2bed-472d-aeb6-bbd2ed97b07d",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Hotel Reservations (Realistic)"
+    },
+    "name": "Falguni",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -9146,6 +9883,32 @@
     },
     "name": "Niyati",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Balances polite attentiveness with energetic promptness, perfect for logistics coordination and virtual administrative tasks.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "5f21130c-c643-4e44-8d24-e0a63f32e4e2",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Courteous Attendant"
+    },
+    "name": "Linnea",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "new_zealander",
@@ -9428,6 +10191,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Delivers a courteous and well-paced demeanor tailored for front-desk inquiries, interactive menus, and everyday customer queries.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "61d8a571-3254-4280-8e63-71d3d5f58003",
+    "languages": [
+      "yue-HK"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "yue-HK": "hong-kong-cantonese"
+      },
+      "native_locales": [
+        "yue-HK"
+      ],
+      "tagline": "Anchor Desk"
+    },
+    "name": "Ka-man",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -9438,12 +10226,38 @@
     "gender": "female",
     "id": "62305e79-9d39-4643-b003-5e0b096fe4f4",
     "languages": [
-      "en-US"
+      "en-US",
+      "hi-IN",
+      "es-MX",
+      "ar-SA",
+      "de-DE",
+      "fr-CA",
+      "he-IL",
+      "it-IT",
+      "ja-JP",
+      "pt-BR",
+      "ta-IN",
+      "te-IN",
+      "th-TH",
+      "zh-CN"
     ],
     "meta": {
       "is_pro": false,
       "locale_accents": {
-        "en-US": "general-american"
+        "ar-SA": "modern-standard-arabic",
+        "de-DE": "standard-german",
+        "en-US": "general-american",
+        "es-MX": "mexican",
+        "fr-CA": "canadian-french",
+        "he-IL": "israeli",
+        "hi-IN": "standard-hindi",
+        "it-IT": "standard-italian",
+        "ja-JP": "standard-japanese",
+        "pt-BR": "brazilian-portuguese",
+        "ta-IN": "central-tamil",
+        "te-IN": "telangana",
+        "th-TH": "central-thai",
+        "zh-CN": "mandarin"
       },
       "native_locales": [
         "en-US"
@@ -9451,7 +10265,7 @@
       "tagline": "Happy Best Friend"
     },
     "name": "Madison",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "british",
@@ -9524,7 +10338,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -9555,7 +10369,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -9565,7 +10379,7 @@
       "tagline": "Helpful Friend"
     },
     "name": "Sagar",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -9643,6 +10457,32 @@
     },
     "name": "Olle",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Smooth and accommodating tones that make service triage, automated routing, and account updates feel effortless and personal.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "6385d6e7-e385-4693-b2b6-c76260452d71",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Support Liaison"
+    },
+    "name": "Colleen",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -9797,6 +10637,31 @@
     },
     "name": "Elise",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Practical, confident read for shipment status, ETAs, and proactive customer updates.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "64c363d1-e9ed-4baf-ae66-5f793e14869c",
+    "languages": [
+      "pt-BR"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "pt-BR": "brazilian-portuguese"
+      },
+      "native_locales": [
+        "pt-BR"
+      ],
+      "tagline": "Dispatch Line"
+    },
+    "name": "Juliana",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -9995,6 +10860,32 @@
     "compatible_models": [
       "*"
     ],
+    "description": "Crisp, friendly pacing with an attentive quality, designed to guide callers seamlessly through self-service options and status updates.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "6665c84e-f686-4169-bc82-9f24ddeffed3",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Crisp Guide (Realistic)"
+    },
+    "name": "Brynn",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Casual female voice with a relaxed and natural tone, perfect for everyday conversations and relatable content",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -10020,7 +10911,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -10047,7 +10938,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -10057,7 +10948,7 @@
       "tagline": " Easy Charm"
     },
     "name": "Dorothy",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -10111,6 +11002,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A calm and reassuring voice offering steady pacing for service logistics, verification lines, and step-by-step caller assistance.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "66f52369-ed35-4ee0-9cc8-1eceb2b0ed7d",
+    "languages": [
+      "sk-SK"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "sk-SK": "slovak"
+      },
+      "native_locales": [
+        "sk-SK"
+      ],
+      "tagline": "Patient Dispatcher"
+    },
+    "name": "Matúš",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -10137,6 +11053,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Crisp pacing and an engaging delivery make this voice well-suited for automated check-ins, order confirmations, and service updates.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "6726f351-819a-4a2d-9749-097a261d314a",
+    "languages": [
+      "or-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "or-IN": "odia"
+      },
+      "native_locales": [
+        "or-IN"
+      ],
+      "tagline": "Prompt Liaison"
+    },
+    "name": "Barsha",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -10161,6 +11103,32 @@
     },
     "name": "Jace",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Bright, attentive, and easy to follow, making navigation and routine digital support dialogues straightforward and pleasant.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "6885d235-07d5-4003-babe-b55e03eb88a3",
+    "languages": [
+      "mr-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "mr-IN": "konkani"
+      },
+      "native_locales": [
+        "mr-IN"
+      ],
+      "tagline": "Responsive Assistant"
+    },
+    "name": "Tanvi",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -10335,6 +11303,31 @@
     },
     "name": "Sarah",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Patient, polite manner for service counters that need careful listening and clear next steps.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "69605fb5-fa92-4e1b-9100-bb4e7f183707",
+    "languages": [
+      "yue-HK"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "yue-HK": "hong-kong-cantonese"
+      },
+      "native_locales": [
+        "yue-HK"
+      ],
+      "tagline": "Care Counter"
+    },
+    "name": "Ying",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -10692,6 +11685,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Polite, articulate phrasing and a welcoming cadence ensure smooth account verification and pleasant service interactions.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "6c6e47ac-862e-45ed-9c18-4b5882baa605",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Receptionist (Realistic)"
+    },
+    "name": "Jocelyn",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "canadian",
     "category": "premade",
     "compatible_models": [
@@ -10716,6 +11735,31 @@
     },
     "name": "Harlow",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Delivers prompt and capable updates with a cooperative tone, well suited for dispatch systems, tracking status, and interactive helplines.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "6c8ffa5c-59e6-462c-aa48-6fd28943d4b6",
+    "languages": [
+      "ca-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "ca-ES": "central-catalan"
+      },
+      "native_locales": [
+        "ca-ES"
+      ],
+      "tagline": "Order Expediter"
+    },
+    "name": "Neus",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -10872,6 +11916,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Low-pitched and resonant with measured pacing, ideal for guiding callers through service menus, directory inquiries, and official updates.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "6f2b02ed-e5ec-41d9-bfa8-be7d2a1131b9",
+    "languages": [
+      "mr-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "mr-IN": "konkani"
+      },
+      "native_locales": [
+        "mr-IN"
+      ],
+      "tagline": "Resonant Attendant"
+    },
+    "name": "Omkar",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -10948,6 +12018,32 @@
     },
     "name": "Steve",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Grounded and reassuring, this articulate voice brings patience and composure to interactive voice systems and informative tutorials.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "6fe4a129-4017-46ed-91e3-ced8088338d9",
+    "languages": [
+      "mr-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "mr-IN": "konkani"
+      },
+      "native_locales": [
+        "mr-IN"
+      ],
+      "tagline": "Grounded Facilitator"
+    },
+    "name": "Tanmay",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -11084,7 +12180,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -11113,7 +12209,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -11123,7 +12219,7 @@
       "tagline": "Friendly Neighbor"
     },
     "name": "Carmen",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -11613,7 +12709,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -11640,7 +12736,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -11649,7 +12745,7 @@
       "tagline": "Magnolia Belle"
     },
     "name": "Savannah",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -11729,6 +12825,57 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Steady, helpful delivery for insurance approvals, network hospitals and claim paperwork.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "797747ae-3c10-45b7-8214-005aa6f6691b",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Insurance Claims (Realistic)"
+    },
+    "name": "Vinay",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Warm, clear, and reassuringly professional, ideal for welcoming callers across phone trees, front-desk services, and corporate hotlines.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "7999ccb7-2858-40d8-96c9-ae2359885d97",
+    "languages": [
+      "hr-HR"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hr-HR": "zagreb"
+      },
+      "native_locales": [
+        "hr-HR"
+      ],
+      "tagline": "Courteous Liaison"
+    },
+    "name": "Mirna",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -11779,6 +12926,31 @@
     },
     "name": "Fraser",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Bright, articulate enunciation combined with a calm, attentive demeanor, ideal for customer onboarding, virtual reception, and account notifications.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "79ea2fe3-060e-48fc-bd9d-469cee4f34d8",
+    "languages": [
+      "yue-HK"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "yue-HK": "hong-kong-cantonese"
+      },
+      "native_locales": [
+        "yue-HK"
+      ],
+      "tagline": "Support Representative"
+    },
+    "name": "Lok-yiu",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -11933,6 +13105,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A calm and collected voice delivering steady pacing and professional clarity for customer service and inbound call routing.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "7c1e6402-4940-4bb7-a8e6-d20966d615b8",
+    "languages": [
+      "ml-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "ml-IN": "north-kerala"
+      },
+      "native_locales": [
+        "ml-IN"
+      ],
+      "tagline": "Courteous Operator"
+    },
+    "name": "Akhil",
+    "updated_at": "2026-12-19"
+  },
+  {
     "category": "premade",
     "compatible_models": [
       "*"
@@ -12015,7 +13213,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -12044,7 +13242,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -12054,7 +13252,7 @@
       "tagline": "Joyful Narrator"
     },
     "name": "Divya",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -12131,6 +13329,32 @@
     },
     "name": "Yuto",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Patient, respectful read for disbursements, certificates and coverage queries.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "7d24d2ba-8663-4bc0-ad9b-ab94b5369cf1",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Insurance Helpline (Realistic)"
+    },
+    "name": "Rachna",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -12569,6 +13793,31 @@
     "compatible_models": [
       "*"
     ],
+    "description": "Balanced, gentle cadence and sincere empathy make this voice ideal for customer inquiries and supportive account guidance.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "81210966-5f83-4927-b436-8000d30f234b",
+    "languages": [
+      "el-GR"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "el-GR": "thessaloniki"
+      },
+      "native_locales": [
+        "el-GR"
+      ],
+      "tagline": "Reassuring Facilitator"
+    },
+    "name": "Giorgos",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Provides precise and efficient support, ideal for navigating services and tech solutions as a clear desk.",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -12793,6 +14042,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Friendly, persuasive tone for plan upgrades, bundle offers and add-on packs.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "8438df7a-1760-441d-8262-578401260ed2",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Plan Advisor (Realistic)"
+    },
+    "name": "Bhumika",
+    "updated_at": "2026-12-19"
+  },
+  {
     "category": "premade",
     "compatible_models": [
       "*"
@@ -12837,6 +14112,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "british",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Calm, professional delivery with balanced pacing, clarity, and an inherently reassuring demeanor.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "8536c37b-599b-4716-bd46-accef0a5cb1f",
+    "languages": [
+      "cy-GB"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "cy-GB": "welsh"
+      },
+      "native_locales": [
+        "cy-GB"
+      ],
+      "tagline": "Resourceful Informant"
+    },
+    "name": "Carys",
+    "updated_at": "2026-12-19"
+  },
+  {
     "category": "premade",
     "compatible_models": [
       "*"
@@ -12860,6 +14161,32 @@
     },
     "name": "Avi",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Calm, informative manner for reward points, and member offers.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "85af14d6-1015-4897-a47f-23c723057239",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Loyalty Host (Realistic)"
+    },
+    "name": "Radhika",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -13023,7 +14350,7 @@
       "ta-IN",
       "te-IN",
       "th-TH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -13053,7 +14380,7 @@
         "ta-IN": "central-tamil",
         "te-IN": "telangana",
         "th-TH": "central-thai",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -13063,7 +14390,33 @@
       "tagline": "Curious Conversationalist"
     },
     "name": "Carson",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Calm, articulate, and welcoming delivery tailored for high-volume customer intake, call menus, and routine account inquiries.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "86faee7e-bf54-4293-bd90-076138544609",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Frontline Navigator (Realistic)"
+    },
+    "name": "Paige",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -13149,7 +14502,7 @@
       "ta-IN",
       "te-IN",
       "th-TH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -13178,7 +14531,7 @@
         "ta-IN": "central-tamil",
         "te-IN": "telangana",
         "th-TH": "central-thai",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -13188,7 +14541,7 @@
       "tagline": "Plainspoken Guy"
     },
     "name": "Henry",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -13419,6 +14772,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Resonant, courteous delivery with crisp pacing, well suited for interactive phone systems, business inquiries, and guided troubleshooting.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "89fc495e-2a13-45b1-a4f1-3fe66a72d9ec",
+    "languages": [
+      "uk-UA"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "uk-UA": "kyiv"
+      },
+      "native_locales": [
+        "uk-UA"
+      ],
+      "tagline": "Helpdesk Agent"
+    },
+    "name": "Taras",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -13468,6 +14846,31 @@
     },
     "name": "Helena",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Crisp, friendly, and welcoming, ideal for customer care hotlines, interactive voice response, and step-by-step service inquiries.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "8b7a71cd-1f9b-4a63-8661-b623ddd1ee55",
+    "languages": [
+      "uk-UA"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "uk-UA": "kyiv"
+      },
+      "native_locales": [
+        "uk-UA"
+      ],
+      "tagline": "Attentive Support"
+    },
+    "name": "Oksana",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -13653,6 +15056,32 @@
     "compatible_models": [
       "*"
     ],
+    "description": "Crisp, lighthearted clarity that effortlessly directs caller inquiries, appointment updates, and everyday service troubleshooting workflows.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "8d221fd0-24b1-4b60-abb2-6f383f299272",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Attentive Liaison (Realistic)"
+    },
+    "name": "Danica",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Bright, approachable Southern female that feels like a trusted neighbor.",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -13782,7 +15211,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -13809,7 +15238,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -13818,7 +15247,7 @@
       "tagline": "Candid Conversationalist"
     },
     "name": "Connie",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -13845,6 +15274,32 @@
     },
     "name": "Luke",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Delivers a courteous, articulate presence with smooth inflection, tailored for front-desk helplines, onboarding workflows, and guided transactions.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "8e7ab672-9953-4fb0-9d21-b974b5c3735f",
+    "languages": [
+      "gu-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "gu-IN": "parsi"
+      },
+      "native_locales": [
+        "gu-IN"
+      ],
+      "tagline": "Courteous Agent"
+    },
+    "name": "Bhavesh",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -13920,6 +15375,31 @@
     },
     "name": "Anisa",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Upbeat, structured delivery for welcome calls, account setup, and first-week check-ins.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "901d2112-5fb1-4e9e-bff7-9785cb09dbba",
+    "languages": [
+      "es-PE"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "es-PE": "peruvian"
+      },
+      "native_locales": [
+        "es-PE"
+      ],
+      "tagline": "Onboarding Host"
+    },
+    "name": "Teo",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -14106,7 +15586,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -14135,7 +15615,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -14145,7 +15625,7 @@
       "tagline": "Friendly Rep"
     },
     "name": "Kenneth",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -14172,6 +15652,32 @@
     },
     "name": "Mehak",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Professional, approachable delivery for leave policies, payroll questions and employee benefits.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "91801452-004c-418e-b302-85a99ddb761d",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "HR Helpdesk (Realistic)"
+    },
+    "name": "Trisha",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -14664,7 +16170,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -14694,7 +16200,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -14704,7 +16210,7 @@
       "tagline": "Reassuring Agent"
     },
     "name": "Jacqueline",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -15014,6 +16520,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Smooth and welcoming phrasing balances professional efficiency with genuine warmth, making transactional inquiries and service requests feel effortlessly handled.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "999298b0-b095-42db-91b7-5c4fab7d99d4",
+    "languages": [
+      "ca-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "ca-ES": "valencian"
+      },
+      "native_locales": [
+        "ca-ES"
+      ],
+      "tagline": "Onboarding Host"
+    },
+    "name": "Mariona",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -15186,6 +16717,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Smooth and reassuring cadence that guides callers through account updates, scheduling changes, and routine troubleshooting with effortless ease.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "9be11c8d-1677-44f4-9317-f1d14b347169",
+    "languages": [
+      "ca-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "ca-ES": "valencian"
+      },
+      "native_locales": [
+        "ca-ES"
+      ],
+      "tagline": "Helpdesk Specialist"
+    },
+    "name": "Clàudia",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "indian",
     "category": "premade",
     "compatible_models": [
@@ -15212,6 +16768,7 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
     "category": "premade",
     "compatible_models": [
       "*"
@@ -15221,20 +16778,20 @@
     "gender": "female",
     "id": "9c35520a-73f9-4c9e-b6c6-69027a3819bd",
     "languages": [
-      "bn-BD"
+      "bn-IN"
     ],
     "meta": {
       "is_pro": false,
       "locale_accents": {
-        "bn-BD": "jessore"
+        "bn-IN": "indian-bengali"
       },
       "native_locales": [
-        "bn-BD"
+        "bn-IN"
       ],
       "tagline": "Courteous Dispatcher"
     },
     "name": "Poulomi",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -15416,6 +16973,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "british",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Warm, grounded delivery with an easygoing rhythm for announcements, reports, and daily assistance.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "9f001a32-051e-4776-933e-743cc3954665",
+    "languages": [
+      "cy-GB"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "cy-GB": "welsh"
+      },
+      "native_locales": [
+        "cy-GB"
+      ],
+      "tagline": "Everyday Concierge"
+    },
+    "name": "Osian",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -15440,6 +17023,83 @@
     },
     "name": "Sofía",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Calm and articulate with a reassuring tone, well suited for interactive phone systems, onboarding walkthroughs, and practical information delivery.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "9f5d2c84-9f1a-4e95-8345-df2e245ff44c",
+    "languages": [
+      "kn-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "kn-IN": "southern-karnataka"
+      },
+      "native_locales": [
+        "kn-IN"
+      ],
+      "tagline": "Helpful Attendant"
+    },
+    "name": "Naveen",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Polite, organized read for branch hours, document checklists and account opening steps.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "9f5e2b9d-df5e-483a-b527-9b54e4cf3b07",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Branch Assistant (Realistic)"
+    },
+    "name": "Dhruv",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A polite, easygoing delivery that effortlessly untangles complex requests in customer care inquiries and order status updates.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "9f95203e-9333-404d-993f-a9cf8808cbf9",
+    "languages": [
+      "gl-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "gl-ES": "standard-galician"
+      },
+      "native_locales": [
+        "gl-ES"
+      ],
+      "tagline": "Helpful Concierge"
+    },
+    "name": "Brais",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -15517,6 +17177,31 @@
     },
     "name": "Veronica",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A polite, level-headed tone with gentle pacing, perfectly suited for sensitive client care and informative notification systems.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "a06f22a2-12df-4708-a1f7-c24c84690cc1",
+    "languages": [
+      "eu-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "eu-ES": "standard-basque"
+      },
+      "native_locales": [
+        "eu-ES"
+      ],
+      "tagline": "Client Concierge"
+    },
+    "name": "Leire",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "canadian",
@@ -15785,6 +17470,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A friendly, light-hearted tone offering clarity and precision for front-desk inquiries, service desks, and everyday navigation tasks.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "a50d80d4-5a98-4d45-8316-92f6708bb5bf",
+    "languages": [
+      "no-NO"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "no-NO": "oslo"
+      },
+      "native_locales": [
+        "no-NO"
+      ],
+      "tagline": "Helpful Concierge"
+    },
+    "name": "Vilde",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -15815,7 +17525,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -15841,7 +17551,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -15850,7 +17560,7 @@
       "tagline": "Easygoing Support"
     },
     "name": "Jameson",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -16056,6 +17766,32 @@
     },
     "name": "Meera",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Relaxed yet capable, this pleasant tone offers effortless clarity across automated support queues, appointment reminders, and concierge prompts.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "a825d201-a75b-4b03-8edb-3bf4471008cf",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Account Guide (Realistic)"
+    },
+    "name": "Rashad",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -16543,6 +18279,31 @@
     "compatible_models": [
       "*"
     ],
+    "description": "Smooth and reassuring cadence that delivers logistical updates, service confirmations, and troubleshooting assistance with effortless clarity.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "ae2bd61d-e68e-4d9c-bb72-265950a0c4fd",
+    "languages": [
+      "eu-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "eu-ES": "standard-basque"
+      },
+      "native_locales": [
+        "eu-ES"
+      ],
+      "tagline": "Helpful Dispatcher"
+    },
+    "name": "Nagore",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Motherly voice with a calm, nurturing tone",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -16572,7 +18333,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -16602,7 +18363,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -16611,7 +18372,7 @@
       "tagline": "Nurturing Guide"
     },
     "name": "Mariana",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -16638,6 +18399,32 @@
     },
     "name": "Warren",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Composed resonance well suited for automated phone trees, order tracking, and schedule updates.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "aedba0db-d65d-408e-b146-72f62c2ce30c",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Monotone Operator (Realistic)"
+    },
+    "name": "Simone",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -16969,6 +18756,32 @@
     },
     "name": "Matias",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Quick, helpful read for orders, substitutions and delivery slots.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "b1e4133b-57a0-4e4e-b2e5-cddcbcf53871",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Helpdesk (Realistic)"
+    },
+    "name": "Chhaya",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -17551,6 +19364,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Smooth and attentive delivery structured for high-clarity phone menus, automated reservations, and helpful customer support flows.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "b6818e33-e03d-4cc1-84fa-5774709ee8ab",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Courteous Operator (Realistic)"
+    },
+    "name": "Giselle",
+    "updated_at": "2026-12-19"
+  },
+  {
     "category": "premade",
     "compatible_models": [
       "*"
@@ -17583,7 +19422,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -17613,7 +19452,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -17623,7 +19462,7 @@
       "tagline": "Orator"
     },
     "name": "Sebastian",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -17649,6 +19488,31 @@
     },
     "name": "Maite",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Polished, friendly read for loyalty tiers, points balances, and renewal reminders.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "b831999b-7b2a-4af7-872d-314b50ae376f",
+    "languages": [
+      "es-CO"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "es-CO": "colombian"
+      },
+      "native_locales": [
+        "es-CO"
+      ],
+      "tagline": "Membership Line"
+    },
+    "name": "Graciela",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -17681,6 +19545,31 @@
     "compatible_models": [
       "*"
     ],
+    "description": "Friendly, organized tone for reservations, schedule changes, and appointment confirmations.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "b8c03083-7f9e-4c22-a8e5-a6191f090ec0",
+    "languages": [
+      "es-CL"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "es-CL": "chilean"
+      },
+      "native_locales": [
+        "es-CL"
+      ],
+      "tagline": "Booking Desk"
+    },
+    "name": "Eloísa",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Soft-spoken adult female voice for calm conversations and customer support",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -17703,7 +19592,7 @@
       "ta-IN",
       "te-IN",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -17726,7 +19615,7 @@
         "ta-IN": "central-tamil",
         "te-IN": "telangana",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "vi-VN": "southern-vietnamese",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
@@ -17737,7 +19626,7 @@
       "tagline": "Calm Companion"
     },
     "name": "Xia",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -17866,6 +19755,32 @@
     },
     "name": "Lori",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A lively, bright delivery with crisp articulation, perfectly suited for interactive phone menus, customer service, and digital concierge platforms.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "bac0a799-d4e1-4655-8430-2a116dc09d8a",
+    "languages": [
+      "bn-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "bn-IN": "indian-bengali"
+      },
+      "native_locales": [
+        "bn-IN"
+      ],
+      "tagline": "Courteous Receptionist"
+    },
+    "name": "Oindrila",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "south_african",
@@ -18064,6 +19979,32 @@
     },
     "name": "Evan",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A grounded baritone timbre provides clarity and patience, ideal for automated directory menus, call centers, and formal announcements.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "beea1665-8c62-41e6-a02b-896a1a55d32d",
+    "languages": [
+      "kn-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "kn-IN": "southern-karnataka"
+      },
+      "native_locales": [
+        "kn-IN"
+      ],
+      "tagline": "Resonant Operator"
+    },
+    "name": "Chethan",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -18300,7 +20241,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -18329,7 +20270,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -18339,7 +20280,7 @@
       "tagline": "Teacher"
     },
     "name": "Isabel",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -18501,7 +20442,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -18530,7 +20471,7 @@
         "th-TH": "central-thai",
         "tl-PH": "manila",
         "tr-TR": "istanbul",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -18540,7 +20481,7 @@
       "tagline": "Expressive Voice"
     },
     "name": "Taylan",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -18713,6 +20654,31 @@
     },
     "name": "Cora",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Delivers upbeat clarity and natural warmth, making complex inquiries and interactive voice responses feel effortlessly smooth.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "c4712c04-19a9-49ee-a2f7-c642bbbcacb4",
+    "languages": [
+      "ca-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "ca-ES": "central-catalan"
+      },
+      "native_locales": [
+        "ca-ES"
+      ],
+      "tagline": "Resolution Partner"
+    },
+    "name": "Meritxell",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -18943,6 +20909,32 @@
     },
     "name": "Alice",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Composed, factual tone for news bulletins, headlines and current affairs updates.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "c62057bd-4123-458e-8c7d-da8e33ec59e6",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Bulletin Reader (Realistic)"
+    },
+    "name": "Manisha",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -19232,7 +21224,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -19259,7 +21251,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -19268,7 +21260,7 @@
       "tagline": "Friendly Specialist"
     },
     "name": "Iris",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -19441,6 +21433,31 @@
     },
     "name": "Léa",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A calm and courteous tone suited for automated support lines, interactive voice response, and step-by-step customer service walkthroughs.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "c98c0a56-3371-4263-9aa5-abd5d5090c26",
+    "languages": [
+      "tr-TR"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "tr-TR": "istanbul"
+      },
+      "native_locales": [
+        "tr-TR"
+      ],
+      "tagline": "Patient Representative"
+    },
+    "name": "Kerem",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "british",
@@ -19983,6 +22000,31 @@
     "compatible_models": [
       "*"
     ],
+    "description": "Delivers helpful information with clarity and a gentle, upbeat demeanor suited for telephony menus, front-desk interactions, and assistance portals.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "cc8a25f2-c7af-4935-9251-c234632dd991",
+    "languages": [
+      "hu-HU"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hu-HU": "budapest"
+      },
+      "native_locales": [
+        "hu-HU"
+      ],
+      "tagline": "Welcoming Operator"
+    },
+    "name": "Réka",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Expressive adult female voice with lively pronunciation for storytelling, advertisements, and engaging dialogue",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -20130,6 +22172,7 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
     "category": "premade",
     "compatible_models": [
       "*"
@@ -20139,20 +22182,20 @@
     "gender": "male",
     "id": "cd983593-81f5-4b9d-abad-21791ee86363",
     "languages": [
-      "bn-BD"
+      "bn-IN"
     ],
     "meta": {
       "is_pro": false,
       "locale_accents": {
-        "bn-BD": "jessore"
+        "bn-IN": "indian-bengali"
       },
       "native_locales": [
-        "bn-BD"
+        "bn-IN"
       ],
       "tagline": "Reliable Handler"
     },
     "name": "Arindam",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -20255,6 +22298,31 @@
     },
     "name": "Seoyun",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A bright, responsive cadence pairs with practical clarity to deliver seamless updates, scheduling confirmations, and automated service interactions.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "cea1f99d-e6a6-40f9-a3e4-d8106f9b5f41",
+    "languages": [
+      "eu-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "eu-ES": "standard-basque"
+      },
+      "native_locales": [
+        "eu-ES"
+      ],
+      "tagline": "Prompt Facilitator"
+    },
+    "name": "Garazi",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -20584,6 +22652,32 @@
     },
     "name": "Nhung",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A bright and articulate voice with an upbeat tempo, perfectly suited for interactive voice systems and attentive customer care.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "d23ab7c3-2d90-4e26-aab9-a06766086ef7",
+    "languages": [
+      "bn-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "bn-IN": "indian-bengali"
+      },
+      "native_locales": [
+        "bn-IN"
+      ],
+      "tagline": "Cheerful Concierge"
+    },
+    "name": "Sohini",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -20969,7 +23063,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -20993,7 +23087,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -21002,7 +23096,7 @@
       "tagline": "Clear Presenter Woman"
     },
     "name": "Paloma",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -21034,6 +23128,31 @@
     "compatible_models": [
       "*"
     ],
+    "description": "Bright, friendly, and articulate delivery suited for welcoming customer assistance, interactive voice response systems, and clear consumer prompts.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "d58aa9a2-dab4-4df0-8df9-bf7f3f1d454d",
+    "languages": [
+      "el-GR"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "el-GR": "thessaloniki"
+      },
+      "native_locales": [
+        "el-GR"
+      ],
+      "tagline": "Cheerful Representative"
+    },
+    "name": "Nefeli",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Ainsley pairs welcoming tone with precise delivery, ideal for troubleshooting calls and commerce support as a training host.",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -21053,6 +23172,31 @@
     },
     "name": "Ainsley",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Neutral, inviting read for short feedback calls and post-service satisfaction checks.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "d6844b93-4db0-46e7-ac83-8934c6741ea3",
+    "languages": [
+      "es-CO"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "es-CO": "colombian"
+      },
+      "native_locales": [
+        "es-CO"
+      ],
+      "tagline": "Survey Line"
+    },
+    "name": "Marisol",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -21079,6 +23223,32 @@
     },
     "name": "Mindy",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Clear and energetic phrasing tailored for modern interactive phone menus, booking confirmations, and everyday digital assistance.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "d6a09f6b-89cd-4858-b1a3-c4137e37e799",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Nimble Navigator (Realistic)"
+    },
+    "name": "Carly",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -21781,6 +23951,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Lively, concise read for seasonal offers, limited codes, and campaign deadlines.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "dc0721ae-e9aa-4d1b-ba35-40fbd135b505",
+    "languages": [
+      "es-CO"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "es-CO": "colombian"
+      },
+      "native_locales": [
+        "es-CO"
+      ],
+      "tagline": "Promo Spot"
+    },
+    "name": "Leandro",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "british",
     "category": "premade",
     "compatible_models": [
@@ -21989,7 +24184,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -22014,7 +24209,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -22024,9 +24219,10 @@
       "tagline": "Casual Pal"
     },
     "name": "Lily",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
+    "accent": "indian",
     "category": "premade",
     "compatible_models": [
       "*"
@@ -22036,20 +24232,20 @@
     "gender": "male",
     "id": "ddf9ec71-3337-4a8a-a318-9a42f72433e2",
     "languages": [
-      "bn-BD"
+      "bn-IN"
     ],
     "meta": {
       "is_pro": false,
       "locale_accents": {
-        "bn-BD": "jessore"
+        "bn-IN": "indian-bengali"
       },
       "native_locales": [
-        "bn-BD"
+        "bn-IN"
       ],
       "tagline": "Detailed Analyst"
     },
     "name": "Rupam",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -22100,6 +24296,32 @@
     },
     "name": "Marta",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Informative read for tax filing steps, deadlines and refund status checks.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "de549829-2338-4efb-be8c-e0d423396925",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Tax Helper (Realistic)"
+    },
+    "name": "Nitin",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -22435,6 +24657,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Measured, courteous read for invoices, payment dates, and fixing duplicate charges.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "e3f6a3fd-b7ce-43b8-aa08-403e51ed858f",
+    "languages": [
+      "kn-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "kn-IN": "southern-karnataka"
+      },
+      "native_locales": [
+        "kn-IN"
+      ],
+      "tagline": "Billing Line"
+    },
+    "name": "Darshan",
+    "updated_at": "2026-12-19"
+  },
+  {
     "category": "premade",
     "compatible_models": [
       "*"
@@ -22458,6 +24706,31 @@
     },
     "name": "Iker",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Crisp and patient vocal style well-suited for transactional customer portals, shipment tracking updates, and everyday help desk calls.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "e44158a5-471c-4473-af2b-4957c90bd066",
+    "languages": [
+      "ca-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "ca-ES": "valencian"
+      },
+      "native_locales": [
+        "ca-ES"
+      ],
+      "tagline": "Soft Concierge"
+    },
+    "name": "Guillem",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -22537,6 +24810,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Perceptive, grounded delivery with steady responsiveness, suited for intake assessments, administrative check-ins, and step-by-step issue management.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "e5aa4050-7eef-4df2-9483-1667d5be734f",
+    "languages": [
+      "ca-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "ca-ES": "central-catalan"
+      },
+      "native_locales": [
+        "ca-ES"
+      ],
+      "tagline": "Efficient Inquirer"
+    },
+    "name": "Berta",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "british",
     "category": "premade",
     "compatible_models": [
@@ -22586,6 +24884,31 @@
     },
     "name": "Regina",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Patient, exact manner for invoice questions, payment plans, and correcting charges on a service account.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "e5f1516c-c819-4ebe-99ee-12d31b08d18c",
+    "languages": [
+      "es-CO"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "es-CO": "colombian"
+      },
+      "native_locales": [
+        "es-CO"
+      ],
+      "tagline": "Billing Line"
+    },
+    "name": "Ciro",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -22739,6 +25062,32 @@
     "updated_at": "2026-11-16"
   },
   {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Crisp, welcoming articulation with an upbeat cadence, ideal for automated telephone routing, reception systems, and interactive service menus.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "e7cc2b3d-b862-49a1-ac63-cb578c74daa1",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Helpdesk Concierge (Realistic)"
+    },
+    "name": "Wendy",
+    "updated_at": "2026-12-19"
+  },
+  {
     "category": "premade",
     "compatible_models": [
       "*"
@@ -22787,6 +25136,32 @@
     },
     "name": "Duy",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Efficient delivery for scan bookings, medical instructions and report pickups.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "e8aaa870-e1f8-4846-92df-8cdbc75d9ba6",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Diagnostics Desk (Realistic)"
+    },
+    "name": "Pallavi",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -22846,7 +25221,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -22874,7 +25249,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -22883,7 +25258,7 @@
       "tagline": "Coworker"
     },
     "name": "Cathy",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "australian",
@@ -22910,6 +25285,32 @@
     },
     "name": "Jasper",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Professional, organized delivery for notices, fee reminders and scheduled meetings.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "e9ab930a-e2e1-4f75-a7e1-5ce4fdb8d358",
+    "languages": [
+      "hi-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hi-IN": "standard-hindi"
+      },
+      "native_locales": [
+        "hi-IN"
+      ],
+      "tagline": "Admin Office (Realistic)"
+    },
+    "name": "Rekha",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -23200,7 +25601,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -23230,7 +25631,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -23239,7 +25640,83 @@
       "tagline": "Kind Friend"
     },
     "name": "Ariana",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A bright, friendly delivery with a warm cadence ideal for customer service hotlines and welcoming voice prompts.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "ec691afa-3623-4545-96a5-7be0589d5b6a",
+    "languages": [
+      "bg-BG"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "bg-BG": "bulgarian"
+      },
+      "native_locales": [
+        "bg-BG"
+      ],
+      "tagline": "Attentive Concierge"
+    },
+    "name": "Yoana",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "indian",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Patient, clear read for recharge plans, network complaints and connection troubleshooting.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "ecfcc471-6172-4fd5-be01-21a68a4670f0",
+    "languages": [
+      "ur-IN"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "ur-IN": "indian-urdu"
+      },
+      "native_locales": [
+        "ur-IN"
+      ],
+      "tagline": "Telecom Support"
+    },
+    "name": "Faisal",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A bright, attentive delivery with natural pacing, well-suited for frontline customer inquiries and conversational assistance.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "ed5de1c9-c000-4078-bd5d-84c966aefc98",
+    "languages": [
+      "gl-ES"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "gl-ES": "standard-galician"
+      },
+      "native_locales": [
+        "gl-ES"
+      ],
+      "tagline": "Attentive Concierge"
+    },
+    "name": "Sabela",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -23428,7 +25905,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -23457,7 +25934,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -23467,7 +25944,7 @@
       "tagline": "Approachable Mate"
     },
     "name": "Archie",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -23707,7 +26184,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN",
       "zh-TW"
     ],
@@ -23736,7 +26213,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin",
         "zh-TW": "taiwanese-mandarin"
       },
@@ -23746,7 +26223,7 @@
       "tagline": "Steady Presence"
     },
     "name": "Walid",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "indian",
@@ -23902,6 +26379,31 @@
     },
     "name": "Intan",
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Reassuring, clear manner for intake, callbacks and reminders.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "f3bed8b9-936b-423e-984d-dbd22b551aaf",
+    "languages": [
+      "es-CL"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "es-CL": "chilean"
+      },
+      "native_locales": [
+        "es-CL"
+      ],
+      "tagline": "Clinic Guide"
+    },
+    "name": "Javiera",
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "canadian",
@@ -24264,6 +26766,31 @@
     "updated_at": "2026-11-16"
   },
   {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Deep, composed male delivery providing customer assistance and service updates with steady reassurance and unhurried confidence.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "f75d734d-31af-43e9-ba7c-e82b0697708e",
+    "languages": [
+      "el-GR"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "el-GR": "thessaloniki"
+      },
+      "native_locales": [
+        "el-GR"
+      ],
+      "tagline": "Resonant Dispatcher"
+    },
+    "name": "Kostas",
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -24390,6 +26917,31 @@
     "compatible_models": [
       "*"
     ],
+    "description": "Delivering focused, composed guidance with a grounded tone ideal for technical support, process explanations, and helpdesk inquiries.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "f84d1b93-0b82-4e8c-ab95-25436549ac3e",
+    "languages": [
+      "hr-HR"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "hr-HR": "zagreb"
+      },
+      "native_locales": [
+        "hr-HR"
+      ],
+      "tagline": "Technical Dispatcher"
+    },
+    "name": "Lovro",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Professional adult female for highly structured customer communication.",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -24460,6 +27012,32 @@
     },
     "name": "Steve",
     "updated_at": "2026-11-16"
+  },
+  {
+    "accent": "american",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Direct and engaging vocal presence that keeps telephone menus, order verifications, and status check-ins moving smoothly.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "f9846bf1-f1df-4502-b07d-d1d6bfe7a107",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "is_pro": false,
+      "locale_accents": {
+        "en-US": "general-american"
+      },
+      "native_locales": [
+        "en-US"
+      ],
+      "tagline": "Prompt Dispatcher (Realistic)"
+    },
+    "name": "Bethany",
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -24560,7 +27138,7 @@
       "te-IN",
       "th-TH",
       "tl-PH",
-      "ur-PK",
+      "ur-IN",
       "zh-CN"
     ],
     "meta": {
@@ -24580,7 +27158,7 @@
         "te-IN": "telangana",
         "th-TH": "central-thai",
         "tl-PH": "manila",
-        "ur-PK": "urdu",
+        "ur-IN": "indian-urdu",
         "zh-CN": "mandarin"
       },
       "native_locales": [
@@ -24589,7 +27167,7 @@
       "tagline": "Decisive Agent"
     },
     "name": "Amélie",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "british",
