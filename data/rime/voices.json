@@ -2361,6 +2361,28 @@
   },
   {
     "accent": "american",
+    "age": "elder",
+    "category": "premade",
+    "compatible_models": [
+      "coda"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "dove",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "country": "US",
+      "demographic": "",
+      "dialect": "",
+      "flagship": false
+    },
+    "name": "Dove",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "accent": "american",
     "age": "adult",
     "category": "premade",
     "compatible_models": [
@@ -3643,6 +3665,7 @@
     "compatible_models": [
       "coda"
     ],
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-16",
     "gender": "female",
     "id": "harrison_mary",
@@ -3656,7 +3679,7 @@
       "flagship": false
     },
     "name": "Harrison Mary",
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "age": "adult",
