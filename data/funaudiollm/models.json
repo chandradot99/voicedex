@@ -13,16 +13,8 @@
     "first_seen": "2026-11-18",
     "id": "FunAudioLLM/Fun-ASR-Nano-2512",
     "languages": [
-      "ar",
       "en",
-      "hi",
-      "id",
       "ja",
-      "ko",
-      "ms",
-      "th",
-      "tl",
-      "vi",
       "yue",
       "zh"
     ],
@@ -42,7 +34,7 @@
       "url": "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
     },
     "provenance": {
-      "as_of": "2026-11-18",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://huggingface.co/api/models?author=FunAudioLLM&pipeline_tag=automatic-speech-recognition",
@@ -52,7 +44,7 @@
     "released_on": "2025-12-15",
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "capabilities": [
