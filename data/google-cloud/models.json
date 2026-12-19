@@ -687,7 +687,7 @@
       "video_input"
     ],
     "description": "Vertex AI GA Live API native-audio model (24 languages, 30 HD voices) with emotion-aware tone; retiring in favour of gemini-3.8-live.",
-    "eol_date": "2026-12-13",
+    "eol_date": "2027-03-31",
     "first_seen": "2026-11-18",
     "id": "gemini-live-2.5-flash-native-audio",
     "interfaces": [
@@ -702,7 +702,7 @@
         "video_input": "JPEG frames at 1 fps"
       },
       "context_window": 128000,
-      "deprecation_notice": "Vertex AI model versions: released 2025-12-12, retirement 2026-12-13",
+      "deprecation_notice": "Vertex AI model versions: released 2025-12-12, retirement 2027-03-31, replacement gemini-3.8-live (https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions)",
       "docs_sources": [
         "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
         "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
@@ -722,7 +722,7 @@
     },
     "name": "Gemini Live 2.5 Flash Native Audio (Vertex AI)",
     "provenance": {
-      "as_of": "2026-11-18",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -743,7 +743,7 @@
     "recommended": false,
     "released_on": "2025-12-12",
     "type": "sts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "batch": true,
@@ -1094,7 +1094,6 @@
       "language_agnostic": true,
       "language_detection": "not supported (per Chirp 2 docs)",
       "locations": [
-        "asia-northeast1",
         "asia-southeast1",
         "europe-west4",
         "us-central1"
@@ -1150,7 +1149,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -1161,7 +1160,11 @@
         "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
         "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
         "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
-        "https://cloud.google.com/speech-to-text/pricing"
+        "https://cloud.google.com/speech-to-text/pricing",
+        "https://ai.google.dev/gemini-api/docs/live",
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ]
     },
     "regions": [
@@ -1170,7 +1173,7 @@
       "us"
     ],
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "batch": true,
@@ -1334,13 +1337,7 @@
       ],
       "language_agnostic": "language_codes=['auto']",
       "locations": [
-        "asia-northeast1",
-        "asia-south1",
-        "asia-southeast1",
         "eu",
-        "europe-west2",
-        "europe-west3",
-        "northamerica-northeast1",
         "us"
       ],
       "max_audio_notes": "BatchRecognize 1 min to 1 hour (up to 20 min with word-level timestamps)",
@@ -1383,7 +1380,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -1394,19 +1391,22 @@
         "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
         "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
         "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
-        "https://cloud.google.com/speech-to-text/pricing"
+        "https://cloud.google.com/speech-to-text/pricing",
+        "https://ai.google.dev/gemini-api/docs/live",
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ]
     },
     "recommended": true,
     "recommended_for": "general multilingual transcription on Cloud STT V2",
     "regions": [
-      "asia",
       "eu",
       "us"
     ],
     "released_on": "2025-08-29",
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "batch": true,
@@ -2745,13 +2745,11 @@
       ],
       "locations": [
         "asia-northeast1",
-        "asia-south1",
         "asia-southeast1",
         "asia-southeast2",
         "australia-southeast1",
         "eu",
         "europe-west1",
-        "europe-west2",
         "europe-west3",
         "europe-west4",
         "europe-west6",
@@ -2795,7 +2793,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -2806,7 +2804,11 @@
         "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
         "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
         "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
-        "https://cloud.google.com/speech-to-text/pricing"
+        "https://cloud.google.com/speech-to-text/pricing",
+        "https://ai.google.dev/gemini-api/docs/live",
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ]
     },
     "regions": [
@@ -2817,7 +2819,7 @@
     ],
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "batch": true,
@@ -3197,7 +3199,6 @@
         "australia-southeast1",
         "eu",
         "europe-west1",
-        "europe-west2",
         "europe-west3",
         "europe-west6",
         "global",
@@ -3240,7 +3241,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -3251,7 +3252,11 @@
         "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
         "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
         "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
-        "https://cloud.google.com/speech-to-text/pricing"
+        "https://cloud.google.com/speech-to-text/pricing",
+        "https://ai.google.dev/gemini-api/docs/live",
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ]
     },
     "regions": [
@@ -3262,7 +3267,7 @@
     ],
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "batch": true,
@@ -3347,7 +3352,6 @@
         "australia-southeast1",
         "eu",
         "europe-west1",
-        "europe-west2",
         "europe-west3",
         "europe-west4",
         "europe-west6",
@@ -3393,7 +3397,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -3404,7 +3408,11 @@
         "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
         "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
         "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
-        "https://cloud.google.com/speech-to-text/pricing"
+        "https://cloud.google.com/speech-to-text/pricing",
+        "https://ai.google.dev/gemini-api/docs/live",
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ]
     },
     "recommended": true,
@@ -3421,7 +3429,7 @@
     ],
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "batch": true,
@@ -3499,7 +3507,6 @@
       ],
       "locations": [
         "asia-northeast1",
-        "asia-south1",
         "asia-southeast1",
         "asia-southeast2",
         "eu",
@@ -3547,7 +3554,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -3558,7 +3565,11 @@
         "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
         "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
         "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
-        "https://cloud.google.com/speech-to-text/pricing"
+        "https://cloud.google.com/speech-to-text/pricing",
+        "https://ai.google.dev/gemini-api/docs/live",
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ]
     },
     "regions": [
@@ -3573,7 +3584,7 @@
     ],
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "first_seen": "2026-11-16",
@@ -4500,6 +4511,7 @@
       "style_control"
     ],
     "description": "Low-latency, prompt-controllable single-speaker Gemini TTS in Preview.",
+    "eol_date": "2027-01-28",
     "family": "gemini-tts",
     "first_seen": "2026-11-16",
     "id": "gemini-2.5-flash-lite-preview-tts",
@@ -4617,6 +4629,7 @@
           "PCM"
         ]
       },
+      "deprecation_notice": "Cloud TTS Gemini-TTS page: 'This model will be retired on 2027-01-28. Migrate your workflows to one of the generally available Gemini models.' (https://docs.cloud.google.com/text-to-speech/docs/gemini-tts)",
       "docs_sources": [
         "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts",
         "https://docs.cloud.google.com/text-to-speech/docs/release-notes",
@@ -4723,7 +4736,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -4734,7 +4747,11 @@
         "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
         "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
         "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
-        "https://cloud.google.com/speech-to-text/pricing"
+        "https://cloud.google.com/speech-to-text/pricing",
+        "https://ai.google.dev/gemini-api/docs/live",
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ]
     },
     "recommended": false,
@@ -4744,7 +4761,7 @@
       "us"
     ],
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -4761,6 +4778,7 @@
       "style_control"
     ],
     "description": "Low-latency, prompt-controllable single- and multi-speaker Gemini TTS for cost-efficient everyday applications.",
+    "eol_date": "2027-06-15",
     "family": "gemini-tts",
     "first_seen": "2026-11-16",
     "id": "gemini-2.5-flash-tts",
@@ -4877,6 +4895,7 @@
           "PCM"
         ]
       },
+      "deprecation_notice": "Cloud TTS Gemini-TTS page: 'This model will be retired on 2027-06-15. Migrate your workflows to one of the generally available Gemini models.' (https://docs.cloud.google.com/text-to-speech/docs/gemini-tts)",
       "docs_sources": [
         "https://aistudio.google.com/docs/changelog",
         "https://aistudio.google.com/docs/deprecations",
@@ -4984,7 +5003,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-18",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -5010,7 +5029,7 @@
     ],
     "released_on": "2025-05-20",
     "type": "tts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -5027,6 +5046,7 @@
       "style_control"
     ],
     "description": "High-control Gemini TTS for structured workflows such as podcasts, audiobooks and customer support.",
+    "eol_date": "2027-06-15",
     "family": "gemini-tts",
     "first_seen": "2026-11-16",
     "id": "gemini-2.5-pro-tts",
@@ -5143,6 +5163,7 @@
           "PCM"
         ]
       },
+      "deprecation_notice": "Cloud TTS Gemini-TTS page: 'This model will be retired on 2027-06-15. Migrate your workflows to one of the generally available Gemini models.' (https://docs.cloud.google.com/text-to-speech/docs/gemini-tts)",
       "docs_sources": [
         "https://aistudio.google.com/docs/changelog",
         "https://aistudio.google.com/docs/deprecations",
@@ -5249,7 +5270,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -5260,7 +5281,11 @@
         "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
         "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
         "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
-        "https://cloud.google.com/speech-to-text/pricing"
+        "https://cloud.google.com/speech-to-text/pricing",
+        "https://ai.google.dev/gemini-api/docs/live",
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ]
     },
     "recommended": false,
@@ -5271,7 +5296,7 @@
     ],
     "released_on": "2025-05-20",
     "type": "tts",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -5295,7 +5320,7 @@
       "style_control"
     ],
     "description": "Preview Gemini 3.1 TTS model for low-latency, prompt-controllable single- and multi-speaker generation; supports inline audio tags such as [laughs].",
-    "eol_date": "2026-12-18",
+    "eol_date": "2027-02-28",
     "family": "gemini-tts",
     "first_seen": "2026-11-16",
     "id": "gemini-3.1-flash-tts-preview",
@@ -5324,7 +5349,7 @@
           "PCM"
         ]
       },
-      "deprecation_notice": "Shutdown December 18, 2026 per the Gemini API deprecations page (https://ai.google.dev/gemini-api/docs/deprecations). Google recommends gemini-3.8-flash-lite-tts as the replacement (migration guide: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/text-to-speech/migration-guide).",
+      "deprecation_notice": "Cloud TTS Gemini-TTS page: 'This model will be retired on February 28, 2027.' (https://docs.cloud.google.com/text-to-speech/docs/gemini-tts). On the Gemini API the shutdown is January 30, 2027 (https://ai.google.dev/gemini-api/docs/deprecations); replacement gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts.",
       "docs_sources": [
         "https://aistudio.google.com/docs/changelog",
         "https://aistudio.google.com/docs/models",
@@ -5366,7 +5391,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-18",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -5390,7 +5415,7 @@
     ],
     "released_on": "2026-04-15",
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [

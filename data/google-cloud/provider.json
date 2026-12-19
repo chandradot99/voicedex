@@ -62,7 +62,7 @@
       "url": "https://docs.vapi.ai/providers/transcriber/google"
     }
   ],
-  "last_synced": "2026-12-06",
+  "last_synced": "2026-12-19",
   "links": {
     "api_reference": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest",
     "docs": "https://docs.cloud.google.com/speech-to-text/docs",
@@ -78,7 +78,7 @@
   "source": "mixed",
   "type": "both",
   "voices_source": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-19",
     "method": "api",
     "urls": [
       "https://texttospeech.googleapis.com/v1/voices",
