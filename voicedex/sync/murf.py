@@ -33,12 +33,13 @@ _VOICES_URL = "https://api.murf.ai/v1/speech/voices"
 
 _DOCS_URLS = [
     "https://murf.ai/api/docs/llms.txt",
-    "https://murf.ai/api/docs/text-to-speech-models/falcon-2-1.md",
-    "https://murf.ai/api/docs/text-to-speech-models/gen-2.md",
+    "https://murf.ai/api/docs/models/falcon-2-1.md",
+    "https://murf.ai/api/docs/models/gen-3.md",
 ]
 
 _STT_DOCS_URLS = [
-    "https://murf.ai/api/docs/speech-to-text/overview.md",
+    "https://murf.ai/api/docs/speech-to-text.md",
+    "https://murf.ai/api/docs/models/finch.md",
     "https://murf.ai/api/docs/speech-to-text/languages.md",
     "https://murf.ai/api/docs/speech-to-text/audio-formats.md",
     "https://murf.ai/api/docs/speech-to-text/file-transcription.md",

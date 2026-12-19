@@ -13,6 +13,7 @@
     "capabilities": [
       "custom_vocabulary",
       "language_detection",
+      "speaker_diarization",
       "word_timestamps"
     ],
     "description": "Streaming and file speech-to-text for English (US, UK, Australia) and six European languages, hosted in US East.",
@@ -36,12 +37,14 @@
     "max_audio_seconds": 3600,
     "meta": {
       "background_voice_cancellation": true,
+      "diarization": "diarize=true: up to 8 speakers streaming, 32 on file transcription (changelog 2026-12-01)",
       "docs_sources": [
         "https://murf.ai/api/docs/speech-to-text/overview.md",
         "https://murf.ai/api/docs/speech-to-text/languages.md",
         "https://murf.ai/api/docs/speech-to-text/audio-formats.md",
         "https://murf.ai/api/docs/speech-to-text/file-transcription.md",
-        "https://murf.ai/api/docs/changelog/2026/11/23.md"
+        "https://murf.ai/api/docs/changelog/2026/11/23.md",
+        "https://murf.ai/api/docs/models/finch.md"
       ],
       "end_of_turn_detection": true,
       "file_formats": [
@@ -67,7 +70,7 @@
       "unit": "hour"
     },
     "provenance": {
-      "as_of": "2026-11-24",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://murf.ai/api/docs/llms.txt",
@@ -93,7 +96,7 @@
       48000
     ],
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -109,6 +112,7 @@
     "capabilities": [
       "custom_vocabulary",
       "language_detection",
+      "speaker_diarization",
       "word_timestamps"
     ],
     "description": "Streaming and file speech-to-text for English (India) and 11 Indian languages, hosted in India.",
@@ -135,12 +139,14 @@
     "max_audio_seconds": 3600,
     "meta": {
       "background_voice_cancellation": true,
+      "diarization": "diarize=true: up to 8 speakers streaming, 32 on file transcription (changelog 2026-12-01)",
       "docs_sources": [
         "https://murf.ai/api/docs/speech-to-text/overview.md",
         "https://murf.ai/api/docs/speech-to-text/languages.md",
         "https://murf.ai/api/docs/speech-to-text/audio-formats.md",
         "https://murf.ai/api/docs/speech-to-text/file-transcription.md",
-        "https://murf.ai/api/docs/changelog/2026/11/23.md"
+        "https://murf.ai/api/docs/changelog/2026/11/23.md",
+        "https://murf.ai/api/docs/models/finch.md"
       ],
       "end_of_turn_detection": true,
       "file_formats": [
@@ -166,7 +172,7 @@
       "unit": "hour"
     },
     "provenance": {
-      "as_of": "2026-11-24",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://murf.ai/api/docs/llms.txt",
@@ -192,7 +198,7 @@
       48000
     ],
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -216,6 +222,7 @@
       "prosody_control",
       "style_control"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "Murf's studio-quality voiceover model with expressive voice styles and duration control, available via the non-streaming Synthesize API.",
     "first_seen": "2026-11-16",
     "id": "GEN2",
@@ -262,6 +269,7 @@
       "vi-VN",
       "zh-CN"
     ],
+    "lifecycle": "deprecated",
     "meta": {
       "audio_duration_control": true,
       "deprecation_notice": "The Gen2 model has been decommissioned for streaming; remains available via Synthesize (Gen 2).",
@@ -300,7 +308,115 @@
     ],
     "streaming": false,
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
+  },
+  {
+    "audio_formats": [
+      "alaw",
+      "flac",
+      "mp3",
+      "mulaw",
+      "ogg",
+      "pcm",
+      "wav"
+    ],
+    "capabilities": [
+      "phoneme_input",
+      "prosody_control",
+      "style_control"
+    ],
+    "description": "Murf's studio text-to-speech model with 20+ speaking styles, pause tags, audio duration control and variations, available via the non-streaming Synthesize API.",
+    "first_seen": "2026-12-19",
+    "id": "GEN3",
+    "interfaces": [
+      "http"
+    ],
+    "languages": [
+      "bg-BG",
+      "bn-IN",
+      "cs-CZ",
+      "de-DE",
+      "el-GR",
+      "en-AU",
+      "en-GB",
+      "en-IN",
+      "en-US",
+      "es-ES",
+      "es-MX",
+      "fr-CA",
+      "fr-FR",
+      "gu-IN",
+      "hi-IN",
+      "hr-HR",
+      "id-ID",
+      "it-IT",
+      "ja-JP",
+      "kn-IN",
+      "ko-KR",
+      "ml-IN",
+      "mr-IN",
+      "ms-MY",
+      "nl-NL",
+      "pa-IN",
+      "pl-PL",
+      "pt-BR",
+      "ro-RO",
+      "sk-SK",
+      "sv-SE",
+      "ta-IN",
+      "te-IN",
+      "th-TH",
+      "tl-PH",
+      "tr-TR",
+      "vi-VN",
+      "zh-CN"
+    ],
+    "max_text_chars": 3000,
+    "meta": {
+      "api_valid_values": "modelVersion: valid values GEN3 (default GEN3)",
+      "audio_duration_control": true,
+      "docs_sources": [
+        "https://murf.ai/api/docs/models/gen-3.md",
+        "https://murf.ai/api/docs/text-to-speech/synthesize.md",
+        "https://murf.ai/api/docs/api-reference/text-to-speech/generate.md"
+      ],
+      "endpoint": "/v1/speech/generate",
+      "locale_codes_raw_note": "en-UK/en-SCOTT mapped to en-GB",
+      "request_field": "modelVersion",
+      "word_timestamps_default": "wordDurations returned by default since 2026-12-17 (changelog)"
+    },
+    "name": "Murf Gen3",
+    "pricing": {
+      "as_of": "2026-12-19",
+      "notes": "Gen 3: '$0.03/ 1000 characters' (pay as you go). Free Trial plan: '$10 FREE for API calls'. Volume discounts via Enterprise.",
+      "price_usd": 3e-05,
+      "source_url": "https://murf.ai/pricing?product=api",
+      "unit": "character"
+    },
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "docs",
+      "urls": [
+        "https://murf.ai/api/docs/llms.txt",
+        "https://murf.ai/api/docs/text-to-speech-models/falcon-2-1.md",
+        "https://murf.ai/api/docs/text-to-speech-models/gen-2.md",
+        "https://murf.ai/api/docs/speech-to-text/overview.md",
+        "https://murf.ai/api/docs/speech-to-text/languages.md",
+        "https://murf.ai/api/docs/speech-to-text/audio-formats.md",
+        "https://murf.ai/api/docs/speech-to-text/file-transcription.md"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "studio voiceover (ads, narration, e-learning), non-streaming",
+    "sample_rates_hz": [
+      8000,
+      24000,
+      44100,
+      48000
+    ],
+    "streaming": false,
+    "type": "tts",
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
