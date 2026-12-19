@@ -37,7 +37,7 @@
       "url": "https://docs.pipecat.ai/api-reference/server/services/stt/gradium"
     }
   ],
-  "last_synced": "2026-12-06",
+  "last_synced": "2026-12-19",
   "links": {
     "api_reference": "https://docs.gradium.ai/api-reference/introduction",
     "docs": "https://docs.gradium.ai",
@@ -52,7 +52,7 @@
   "source": "mixed",
   "type": "both",
   "voices_source": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-19",
     "method": "api",
     "urls": [
       "https://api.gradium.ai/api/voices/",
