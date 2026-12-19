@@ -460,7 +460,6 @@
       "http",
       "websocket"
     ],
-    "is_default": true,
     "languages": [
       "ar",
       "yue",
@@ -524,21 +523,14 @@
     },
     "name": "Inworld STT 1",
     "pricing": {
-      "as_of": "2026-11-16",
-      "notes": "On-Demand rate; 400 free minutes on On-Demand",
-      "price_usd": 0.15,
+      "as_of": "2026-12-19",
+      "notes": "'STT 1 $0.10/hr' on On-Demand and every paid plan (Creator to Growth); On-Demand includes up to 600 min of STT free per pricing page (billing docs say 400 min). Diarization and Voice Profile are separate per-second add-ons.",
+      "price_usd": 0.1,
       "source_url": "https://inworld.ai/pricing",
-      "unit": "hour",
-      "variants": [
-        {
-          "applies_to": "Creator/Builder/Developer/Growth plans",
-          "price_usd": 0.1,
-          "unit": "hour"
-        }
-      ]
+      "unit": "hour"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.inworld.ai/tts/tts-models.md",
@@ -546,11 +538,117 @@
         "https://docs.inworld.ai/llms.txt",
         "https://docs.inworld.ai/stt/overview.md",
         "https://docs.inworld.ai/stt/third-party.md",
-        "https://docs.inworld.ai/stt/languages.md"
+        "https://docs.inworld.ai/stt/languages.md",
+        "https://docs.ultravox.ai/",
+        "https://www.ultravox.ai/pricing"
       ]
     },
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
+  },
+  {
+    "audio_formats": [
+      "flac",
+      "m4a",
+      "mp3",
+      "mp4",
+      "ogg",
+      "opus",
+      "pcm",
+      "wav",
+      "webm"
+    ],
+    "batch": true,
+    "capabilities": [
+      "custom_vocabulary",
+      "language_detection",
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Latest Inworld first-party STT model (30 languages), on the same sync, WebSocket and async endpoints as STT-1.",
+    "first_seen": "2026-12-19",
+    "id": "inworld/inworld-stt-1.5",
+    "interfaces": [
+      "http",
+      "websocket"
+    ],
+    "is_default": true,
+    "languages": [
+      "ar",
+      "yue",
+      "zh",
+      "cs",
+      "da",
+      "nl",
+      "en",
+      "fil",
+      "fi",
+      "fr",
+      "de",
+      "el",
+      "hi",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "mk",
+      "ms",
+      "fa",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "es",
+      "sv",
+      "th",
+      "tr",
+      "vi"
+    ],
+    "meta": {
+      "async_max_upload_mb": 512,
+      "docs_sources": [
+        "https://docs.inworld.ai/release-notes/stt",
+        "https://docs.inworld.ai/stt/overview",
+        "https://docs.inworld.ai/stt/languages"
+      ],
+      "recommended_sample_rate_hz": 16000,
+      "speaker_diarization": "experimental",
+      "sync_encodings": [
+        "LINEAR16",
+        "MP3",
+        "OGG_OPUS",
+        "FLAC",
+        "AUTO_DETECT",
+        "MP4",
+        "WEBM",
+        "MXF"
+      ],
+      "sync_max_upload_mb": 16,
+      "turn_detection": true,
+      "voice_profile": true,
+      "websocket_encodings": [
+        "LINEAR16"
+      ]
+    },
+    "name": "Inworld STT 1.5",
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "docs",
+      "urls": [
+        "https://docs.inworld.ai/tts/tts-models.md",
+        "https://inworld.ai/pricing",
+        "https://docs.inworld.ai/llms.txt",
+        "https://docs.inworld.ai/stt/overview.md",
+        "https://docs.inworld.ai/stt/third-party.md",
+        "https://docs.inworld.ai/stt/languages.md",
+        "https://docs.ultravox.ai/",
+        "https://www.ultravox.ai/pricing"
+      ]
+    },
+    "released_on": "2026-12-17",
+    "type": "stt",
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -712,36 +810,36 @@
     },
     "name": "Realtime TTS-2",
     "pricing": {
-      "as_of": "2026-11-16",
-      "notes": "On-Demand rate; monthly plans discounted (see variants); Batch API is 20% cheaper per character",
-      "price_usd": 2.5e-05,
+      "as_of": "2026-12-19",
+      "notes": "On-Demand (pay as you go, $0/mo) $20/1M chars; plan rates shown as variants; On-Demand includes up to 70 min of TTS free; Batch API 20% cheaper per character (docs.inworld.ai/portal/billing)",
+      "price_usd": 2e-05,
       "source_url": "https://inworld.ai/pricing",
       "unit": "character",
       "variants": [
         {
-          "applies_to": "Creator plan",
-          "price_usd": 2e-05,
+          "applies_to": "Creator plan ($25/mo)",
+          "price_usd": 1.6e-05,
           "unit": "character"
         },
         {
-          "applies_to": "Builder plan",
-          "price_usd": 1.75e-05,
-          "unit": "character"
-        },
-        {
-          "applies_to": "Developer plan",
+          "applies_to": "Builder plan ($100/mo)",
           "price_usd": 1.5e-05,
           "unit": "character"
         },
         {
-          "applies_to": "Growth plan",
-          "price_usd": 1.25e-05,
+          "applies_to": "Developer plan ($300/mo)",
+          "price_usd": 1.4e-05,
+          "unit": "character"
+        },
+        {
+          "applies_to": "Growth plan ($1,500/mo)",
+          "price_usd": 1.2e-05,
           "unit": "character"
         }
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.inworld.ai/tts/tts-models.md",
@@ -749,14 +847,16 @@
         "https://docs.inworld.ai/llms.txt",
         "https://docs.inworld.ai/stt/overview.md",
         "https://docs.inworld.ai/stt/third-party.md",
-        "https://docs.inworld.ai/stt/languages.md"
+        "https://docs.inworld.ai/stt/languages.md",
+        "https://docs.ultravox.ai/",
+        "https://www.ultravox.ai/pricing"
       ]
     },
     "recommended": true,
     "recommended_for": "production default, quality and steering",
     "released_on": "2026-05-05",
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -808,8 +908,8 @@
     },
     "name": "Realtime TTS-2 Flash",
     "pricing": {
-      "as_of": "2026-11-16",
-      "notes": "On-Demand rate; monthly plans discounted (see variants); Batch API is 20% cheaper per character",
+      "as_of": "2026-12-19",
+      "notes": "On-Demand (pay as you go, $0/mo) $15/1M chars; plan rates shown as variants; On-Demand includes up to 70 min of TTS free; Batch API 20% cheaper per character (docs.inworld.ai/portal/billing)",
       "price_usd": 1.5e-05,
       "source_url": "https://inworld.ai/pricing",
       "unit": "character",
@@ -837,7 +937,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.inworld.ai/tts/tts-models.md",
@@ -845,13 +945,15 @@
         "https://docs.inworld.ai/llms.txt",
         "https://docs.inworld.ai/stt/overview.md",
         "https://docs.inworld.ai/stt/third-party.md",
-        "https://docs.inworld.ai/stt/languages.md"
+        "https://docs.inworld.ai/stt/languages.md",
+        "https://docs.ultravox.ai/",
+        "https://www.ultravox.ai/pricing"
       ]
     },
     "recommended": true,
     "recommended_for": "latency-critical, high-volume workloads",
     "released_on": "2026-08-09",
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   }
 ]
