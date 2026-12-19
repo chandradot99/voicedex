@@ -21,7 +21,7 @@
       "translation",
       "word_timestamps"
     ],
-    "eol_date": "2026-12-15",
+    "eol_date": "2027-02-01",
     "family": "stt-async",
     "first_seen": "2026-11-16",
     "id": "stt-async-v5",
@@ -55,6 +55,7 @@
       "he",
       "hi",
       "hu",
+      "is",
       "id",
       "it",
       "ja",
@@ -78,6 +79,7 @@
       "sk",
       "sl",
       "es",
+      "su",
       "sw",
       "sv",
       "tl",
@@ -87,6 +89,7 @@
       "tr",
       "uk",
       "ur",
+      "uz",
       "vi",
       "cy"
     ],
@@ -131,7 +134,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://api.soniox.com/v1/models",
@@ -143,7 +146,7 @@
     "released_on": "2026-06-11",
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "batch": true,
@@ -188,6 +191,7 @@
       "he",
       "hi",
       "hu",
+      "is",
       "id",
       "it",
       "ja",
@@ -211,6 +215,7 @@
       "sk",
       "sl",
       "es",
+      "su",
       "sw",
       "sv",
       "tl",
@@ -220,6 +225,7 @@
       "tr",
       "uk",
       "ur",
+      "uz",
       "vi",
       "cy"
     ],
@@ -257,7 +263,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://api.soniox.com/v1/models",
@@ -273,7 +279,7 @@
     ],
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "benchmarks": [
@@ -291,7 +297,7 @@
       "translation",
       "word_timestamps"
     ],
-    "eol_date": "2026-12-15",
+    "eol_date": "2027-02-01",
     "family": "stt-rt",
     "first_seen": "2026-11-16",
     "id": "stt-rt-v5",
@@ -325,6 +331,7 @@
       "he",
       "hi",
       "hu",
+      "is",
       "id",
       "it",
       "ja",
@@ -348,6 +355,7 @@
       "sk",
       "sl",
       "es",
+      "su",
       "sw",
       "sv",
       "tl",
@@ -357,6 +365,7 @@
       "tr",
       "uk",
       "ur",
+      "uz",
       "vi",
       "cy"
     ],
@@ -402,7 +411,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://api.soniox.com/v1/models",
@@ -413,7 +422,7 @@
     "recommended": false,
     "released_on": "2026-06-16",
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "benchmarks": [
@@ -465,6 +474,7 @@
       "he",
       "hi",
       "hu",
+      "is",
       "id",
       "it",
       "ja",
@@ -488,6 +498,7 @@
       "sk",
       "sl",
       "es",
+      "su",
       "sw",
       "sv",
       "tl",
@@ -497,6 +508,7 @@
       "tr",
       "uk",
       "ur",
+      "uz",
       "vi",
       "cy"
     ],
@@ -543,7 +555,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://api.soniox.com/v1/models",
@@ -558,7 +570,7 @@
       "stt-rt-v5"
     ],
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "benchmarks": [
