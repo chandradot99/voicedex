@@ -42,7 +42,8 @@ def parse_marketplace_voices(rows: list[dict]) -> list[SyncVoice]:
     voices = []
     for r in rows:
         vid = str(r.get("id") or "").strip()
-        if not vid or r.get("visibility") != "public" or not r.get("active") or not r.get("available"):
+        # `available` is per account (whether the caller's plan tier can use the voice), not a catalogue flag.
+        if not vid or r.get("visibility") != "public" or not r.get("active"):
             continue
         accents = [a.get("info") or {} for a in (r.get("accents") or [])]
         langs = sorted({_MARKETPLACE_ACCENTS[a["locale"]] for a in accents if a.get("locale") in _MARKETPLACE_ACCENTS})

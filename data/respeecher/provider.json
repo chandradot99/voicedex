@@ -34,7 +34,7 @@
       "url": "https://docs.livekit.io/agents/models/tts/respeecher/"
     }
   ],
-  "last_synced": "2026-11-18",
+  "last_synced": "2026-12-19",
   "links": {
     "api_reference": "https://space.respeecher.com/docs/space/api/tts/bytes",
     "docs": "https://space.respeecher.com/docs",
@@ -44,7 +44,7 @@
   "source": "mixed",
   "type": "both",
   "voices_source": {
-    "as_of": "2026-11-18",
+    "as_of": "2026-12-19",
     "method": "api",
     "urls": [
       "https://api.respeecher.com/v1/public/tts/ar-rt/voices",

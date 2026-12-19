@@ -138,6 +138,33 @@
       "marketplace-sts",
       "marketplace-tts"
     ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "20341f94-3ba8-4052-9a2b-9823f4b0d872",
+    "meta": {
+      "accents": [
+        "Balanced",
+        "Yours",
+        "Spanish"
+      ],
+      "pitch_group": "high",
+      "slug": "halyna-4cfe9",
+      "voice_talent": false
+    },
+    "name": "Valeria",
+    "tags": [
+      "mildly animated",
+      "podcast"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "age": "adult",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
     "first_seen": "2026-11-18",
     "gender": "male",
     "id": "22aadaea-d1c7-453c-8618-302ace6e549e",
@@ -326,6 +353,31 @@
     "age": "adult",
     "category": "premade",
     "compatible_models": [
+      "marketplace-sts"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "362269d8-d4d8-4246-85b0-447ccdac250f",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "accents": [
+        "Balanced",
+        "American",
+        "Yours"
+      ],
+      "pitch_group": "high",
+      "slug": "iryna-80384",
+      "voice_talent": false
+    },
+    "name": "Iryna",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "age": "adult",
+    "category": "premade",
+    "compatible_models": [
       "marketplace-sts",
       "marketplace-tts"
     ],
@@ -404,6 +456,31 @@
       "narrative"
     ],
     "updated_at": "2026-11-18"
+  },
+  {
+    "age": "senior",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "464fe2b5-4a42-485f-be84-c06bbc7cf978",
+    "languages": [
+      "en-GB"
+    ],
+    "meta": {
+      "accents": [
+        "Slavic",
+        "Yours",
+        "Balanced"
+      ],
+      "pitch_group": "low",
+      "slug": "uriah-6df3a",
+      "voice_talent": false
+    },
+    "name": "Uriah",
+    "updated_at": "2026-12-19"
   },
   {
     "age": "child",
@@ -492,6 +569,33 @@
       "podcast"
     ],
     "updated_at": "2026-11-18"
+  },
+  {
+    "age": "adult",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "4a6fb4f7-c25a-4751-af4f-eff2c2d4307f",
+    "meta": {
+      "accents": [
+        "Balanced",
+        "Spanish",
+        "Yours"
+      ],
+      "pitch_group": "mid",
+      "slug": "uhum-216b9",
+      "voice_talent": false
+    },
+    "name": "Alejandro",
+    "tags": [
+      "podcast",
+      "steady"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "age": "adult",
@@ -600,6 +704,76 @@
       "reserved"
     ],
     "updated_at": "2026-11-18"
+  },
+  {
+    "age": "adult",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "60de729f-999f-41d8-bd21-26176633d735",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "accents": [
+        "Yours",
+        "American",
+        "Balanced"
+      ],
+      "pitch_group": "high",
+      "slug": "uma-110b3",
+      "voice_talent": false
+    },
+    "name": "Abigail",
+    "tags": [
+      "direct",
+      "matter-of-fact",
+      "animated",
+      "upbeat",
+      "measured",
+      "neutral"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "age": "adult",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "6773d2d3-5c11-413d-a88d-54efdc7f7f7f",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "accents": [
+        "Yours",
+        "Balanced",
+        "American"
+      ],
+      "pitch_group": "mid",
+      "slug": "yolanda-c69b6",
+      "voice_talent": false
+    },
+    "name": "Isabella",
+    "tags": [
+      "throaty",
+      "blunt",
+      "neutral",
+      "relaxed",
+      "mocking",
+      "whining",
+      "determined",
+      "strained"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "age": "adult",
@@ -794,6 +968,67 @@
       "marketplace-sts",
       "marketplace-tts"
     ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "814ce0d7-4c21-4d5d-a9a7-a6e99a7b5bd0",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "accents": [
+        "American",
+        "Yours",
+        "Balanced"
+      ],
+      "pitch_group": "mid",
+      "slug": "theresa-1a6ef",
+      "voice_talent": false
+    },
+    "name": "Charlotte",
+    "tags": [
+      "relaxed",
+      "jolly",
+      "bright",
+      "animated",
+      "raspy",
+      "neutral"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "age": "adult",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "82ba1860-6b36-482d-9731-6574fce16d2b",
+    "meta": {
+      "accents": [
+        "Yours",
+        "Spanish",
+        "Balanced"
+      ],
+      "pitch_group": "high",
+      "slug": "olena-3f518",
+      "voice_talent": false
+    },
+    "name": "Paula",
+    "tags": [
+      "soft",
+      "reserved"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "age": "adult",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
     "first_seen": "2026-11-18",
     "gender": "male",
     "id": "838ea978-323f-4d08-aee8-1adedf2a5660",
@@ -825,6 +1060,38 @@
       "angry"
     ],
     "updated_at": "2026-11-18"
+  },
+  {
+    "age": "young",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "8664d197-635d-48bf-9a37-e528c1c18e5a",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "accents": [
+        "Yours",
+        "American",
+        "Balanced"
+      ],
+      "pitch_group": "mid",
+      "slug": "marta-d620e",
+      "voice_talent": false
+    },
+    "name": "Marta",
+    "tags": [
+      "raspy",
+      "conversational",
+      "musical",
+      "relaxed"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "age": "adult",
@@ -993,6 +1260,66 @@
       "eager"
     ],
     "updated_at": "2026-11-18"
+  },
+  {
+    "age": "adult",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "9e04d28b-202f-4608-9152-b8109b4bac5e",
+    "meta": {
+      "accents": [
+        "Balanced",
+        "Chinese",
+        "Yours"
+      ],
+      "pitch_group": "high",
+      "slug": "zlata-9d8e8",
+      "voice_talent": false
+    },
+    "name": "Liu",
+    "tags": [
+      "narrative",
+      "british accent",
+      "soft",
+      "measured",
+      "podcast"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "age": "senior",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "a0026e92-8ccd-4da7-bc60-946d928bfd0d",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "accents": [
+        "Balanced",
+        "American",
+        "Yours"
+      ],
+      "pitch_group": "mid",
+      "slug": "qwynn-301ac",
+      "voice_talent": false
+    },
+    "name": "Sandra",
+    "tags": [
+      "conversational",
+      "neutral"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "age": "adult",
@@ -1479,6 +1806,67 @@
       "marketplace-sts",
       "marketplace-tts"
     ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "bd801b1f-e443-462c-a745-e17920175ea8",
+    "languages": [
+      "en-US"
+    ],
+    "meta": {
+      "accents": [
+        "Yours",
+        "Balanced",
+        "American"
+      ],
+      "pitch_group": "high",
+      "slug": "zadie-9d90b",
+      "voice_talent": false
+    },
+    "name": "Linda",
+    "tags": [
+      "scratchy",
+      "neutral",
+      "slightly animated",
+      "gravelly"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "age": "adult",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "bdc57b97-5771-4066-898a-7ab75ec9b3e3",
+    "meta": {
+      "accents": [
+        "Spanish",
+        "Balanced",
+        "Yours"
+      ],
+      "pitch_group": "high",
+      "slug": "ada-d8fdd",
+      "voice_talent": false
+    },
+    "name": "Lucia",
+    "tags": [
+      "neutral",
+      "calm",
+      "animated",
+      "lively"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "age": "adult",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
     "first_seen": "2026-11-18",
     "gender": "female",
     "id": "be021aca-0a47-4095-a009-9763d3ba4cbf",
@@ -1534,6 +1922,38 @@
     "updated_at": "2026-11-18"
   },
   {
+    "age": "adult",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "bec02644-2732-4c21-9773-398ee2793fe8",
+    "languages": [
+      "en-IN"
+    ],
+    "meta": {
+      "accents": [
+        "Indian",
+        "Balanced",
+        "Yours"
+      ],
+      "pitch_group": "mid",
+      "slug": "panas-d5ae8",
+      "voice_talent": false
+    },
+    "name": "Arjun",
+    "tags": [
+      "upbeat",
+      "mildly animated",
+      "measured",
+      "neutral"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
     "accent": "american",
     "category": "premade",
     "compatible_models": [
@@ -1585,6 +2005,33 @@
       "fear"
     ],
     "updated_at": "2026-11-18"
+  },
+  {
+    "age": "adult",
+    "category": "premade",
+    "compatible_models": [
+      "marketplace-sts",
+      "marketplace-tts"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "c850d395-6cc1-45f8-af9e-6d48246d7d28",
+    "meta": {
+      "accents": [
+        "Spanish",
+        "Balanced",
+        "Yours"
+      ],
+      "pitch_group": "mid",
+      "slug": "yana-8cedd",
+      "voice_talent": false
+    },
+    "name": "Julia",
+    "tags": [
+      "relaxed",
+      "unhurried"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "age": "adult",
@@ -2411,8 +2858,11 @@
     "meta": {
       "recommended": true
     },
-    "name": "lucas",
-    "updated_at": "2026-11-18"
+    "name": "Lucas: Conversational",
+    "tags": [
+      "conversational"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "accent": "american",
@@ -2742,6 +3192,22 @@
     "compatible_models": [
       "sv-rt"
     ],
+    "first_seen": "2026-12-19",
+    "id": "sanna-conversational-fast",
+    "languages": [
+      "sv"
+    ],
+    "name": "Sanna: Conversational (Fast)",
+    "tags": [
+      "conversational (fast)"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "sv-rt"
+    ],
     "first_seen": "2026-11-18",
     "id": "sanna-narration",
     "languages": [
@@ -2752,6 +3218,22 @@
       "narration"
     ],
     "updated_at": "2026-11-18"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "sv-rt"
+    ],
+    "first_seen": "2026-12-19",
+    "id": "sanna-narration-fast",
+    "languages": [
+      "sv"
+    ],
+    "name": "Sanna: Narration (Fast)",
+    "tags": [
+      "narration (fast)"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
