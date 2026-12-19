@@ -1,5 +1,112 @@
 [
   {
+    "capabilities": [
+      "barge_in",
+      "custom_vocabulary",
+      "transcription",
+      "turn_detection"
+    ],
+    "first_seen": "2026-12-19",
+    "id": "live-3",
+    "interfaces": [
+      "websocket"
+    ],
+    "languages": [
+      "en",
+      "zh",
+      "ja",
+      "es",
+      "pt",
+      "fr",
+      "de",
+      "ko"
+    ],
+    "meta": {
+      "audio_only_turns": "turns.transcription: false for audio-native LLMs",
+      "bring_your_own_llm": true,
+      "docs_sources": [
+        "https://docs.fish.audio/features/duplex-api.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/duplex-api-converse.md"
+      ],
+      "endpoint": "wss://api.fish.audio/v1/duplex/converse"
+    },
+    "name": "Live 3 (Duplex API)",
+    "pricing": {
+      "notes": "Per session hour. Bring your own LLM and tools; Fish runs turn detection, speech and interruption handling.",
+      "price_usd": 1.0,
+      "source_url": "https://docs.fish.audio/features/duplex-api.md",
+      "unit": "hour"
+    },
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "docs",
+      "urls": [
+        "https://docs.fish.audio/llms.txt",
+        "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
+        "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
+        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+        "https://docs.fish.audio/features/speech-to-text",
+        "https://docs.fish.audio/features/duplex-api.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/duplex-api-converse.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
+      ]
+    },
+    "type": "sts",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "capabilities": [
+      "barge_in",
+      "function_calling",
+      "language_detection",
+      "transcription",
+      "turn_detection"
+    ],
+    "first_seen": "2026-12-19",
+    "id": "realtime-1-mini",
+    "interfaces": [
+      "websocket"
+    ],
+    "languages": [
+      "*"
+    ],
+    "meta": {
+      "docs_sources": [
+        "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
+      ],
+      "endpoint": "wss://api.fish.audio/v1/realtime?model=realtime-1-mini",
+      "language_note": "fish.language 'auto' detects per sentence; the docs say Realtime1-Mini has been evaluated on English calls only.",
+      "protocol": "OpenAI Realtime API (GA event names)",
+      "transcription_model": "transcribe-2-pro"
+    },
+    "name": "Realtime1-Mini",
+    "pricing": {
+      "notes": "$1.20 per session hour ($0.00033333 per second).",
+      "price_usd": 1.2,
+      "source_url": "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md",
+      "unit": "hour"
+    },
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "docs",
+      "urls": [
+        "https://docs.fish.audio/llms.txt",
+        "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
+        "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
+        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+        "https://docs.fish.audio/features/speech-to-text",
+        "https://docs.fish.audio/features/duplex-api.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/duplex-api-converse.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
+      ]
+    },
+    "sample_rates_hz": [
+      24000
+    ],
+    "type": "sts",
+    "updated_at": "2026-12-19"
+  },
+  {
     "audio_formats": [
       "aac",
       "flac",
@@ -22,14 +129,14 @@
       "http"
     ],
     "meta": {
-      "deprecation_notice": "transcribe-1 is deprecated and will be retired on December 31, 2026. After that date, the requests it serves are served by transcribe-1-pro.",
+      "deprecation_notice": "transcribe-1 is deprecated and will be retired on December 31, 2026. After that date, the requests it serves, including those with no model header and those through the compatible endpoints, are served by transcribe-2-pro.",
       "docs_sources": [
         "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
         "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
         "https://docs.fish.audio/developer-guide/getting-started/changelog"
       ],
       "max_upload_mib": 50,
-      "replacement": "transcribe-1-pro"
+      "replacement": "transcribe-2-pro"
     },
     "name": "Transcribe 1",
     "pricing": {
@@ -40,20 +147,23 @@
       "unit": "hour"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.fish.audio/llms.txt",
         "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
         "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
         "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-        "https://docs.fish.audio/features/speech-to-text"
+        "https://docs.fish.audio/features/speech-to-text",
+        "https://docs.fish.audio/features/duplex-api.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/duplex-api-converse.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
       ]
     },
     "recommended": false,
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -183,7 +293,7 @@
     },
     "name": "Transcribe 2 Pro",
     "pricing": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "notes": "Launch promo $0.06 per audio hour through 2026-12-31, then $0.16; billed per second rounded up.",
       "price_usd": 0.06,
       "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
@@ -197,14 +307,17 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.fish.audio/llms.txt",
         "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
         "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
         "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-        "https://docs.fish.audio/features/speech-to-text"
+        "https://docs.fish.audio/features/speech-to-text",
+        "https://docs.fish.audio/features/duplex-api.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/duplex-api-converse.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
       ]
     },
     "recommended": true,
@@ -216,7 +329,7 @@
     ],
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -263,7 +376,6 @@
       "tr",
       "vi"
     ],
-    "lifecycle": "beta",
     "max_audio_seconds": 3600,
     "meta": {
       "audio_encodings": [
@@ -274,8 +386,9 @@
         "https://docs.fish.audio/developer-guide/getting-started/changelog"
       ],
       "endpoint": "wss://api.fish.audio/v1/asr/realtime",
-      "label": "Preview",
+      "max_session_seconds": 10800,
       "max_turn_seconds": 60,
+      "status_label": "Legacy",
       "turn_detection": true
     },
     "name": "Transcribe Stream 1",
@@ -287,14 +400,17 @@
       "unit": "hour"
     },
     "provenance": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.fish.audio/llms.txt",
         "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
         "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
         "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-        "https://docs.fish.audio/features/speech-to-text"
+        "https://docs.fish.audio/features/speech-to-text",
+        "https://docs.fish.audio/features/duplex-api.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/duplex-api-converse.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
       ]
     },
     "recommended": false,
@@ -311,7 +427,7 @@
       48000
     ],
     "type": "stt",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -364,6 +480,7 @@
       "audio_encodings": [
         "pcm_s16le"
       ],
+      "diarization_mode": "standard (included) or pro (+$0.06/session hour), changelog 2026-12-18",
       "docs_sources": [
         "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
         "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
@@ -372,14 +489,16 @@
       ],
       "eager_end_of_turn": true,
       "endpoint": "wss://api.fish.audio/v1/asr/realtime (header model: transcribe-stream-2)",
+      "max_session_seconds": 10800,
       "max_turn_seconds": 60,
       "primary_speaker_mode": true,
-      "turn_detection": true
+      "turn_detection": true,
+      "verbatim_option": true
     },
     "name": "Transcribe Stream 2",
     "pricing": {
-      "as_of": "2026-12-06",
-      "notes": "Per session hour, billed per second. Launch promo $0.12 through 2026-12-31, then $0.26.",
+      "as_of": "2026-12-19",
+      "notes": "Per session hour, billed per second. Launch promo $0.12 through 2026-12-31, then $0.26 from 2027-01-01. Pro speaker diarization (results.diarization_mode: \"pro\") adds $0.06 / session hour.",
       "price_usd": 0.12,
       "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
       "unit": "hour",
@@ -392,14 +511,17 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.fish.audio/llms.txt",
         "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
         "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
         "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-        "https://docs.fish.audio/features/speech-to-text"
+        "https://docs.fish.audio/features/speech-to-text",
+        "https://docs.fish.audio/features/duplex-api.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/duplex-api-converse.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
       ]
     },
     "recommended": true,
@@ -419,7 +541,7 @@
       48000
     ],
     "type": "stt",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -450,12 +572,14 @@
     ],
     "meta": {
       "docs_sources": [
-        "https://docs.fish.audio/developer-guide/getting-started/changelog"
+        "https://docs.fish.audio/developer-guide/getting-started/changelog",
+        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+        "https://docs.fish.audio/features/text-to-speech/drama-3"
       ],
       "language_tags_experimental": true,
       "pricing_raw": {
-        "as_of": "2026-12-06",
-        "notes": "Promo $10.00 / M UTF-8 bytes through December 14, 2026 (until Dec 15 00:00 PT); list $50.00",
+        "as_of": "2026-12-19",
+        "notes": "Launch promo $10.00 / M bytes ended Dec 14, 2026; billed at list since",
         "price_usd_per_million_utf8_bytes": 50.0,
         "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
         "unit": "utf8_byte_million"
@@ -464,28 +588,24 @@
     },
     "name": "Drama 3",
     "pricing": {
-      "as_of": "2026-12-06",
-      "notes": "Launch promo $10.00 per 1M UTF-8 bytes through 2026-12-14 (80% off), then $50.00 per 1M bytes; bytes = characters only for ASCII text.",
-      "price_usd": 1e-05,
+      "as_of": "2026-12-19",
+      "notes": "$50.00 per 1M UTF-8 bytes (list). The $10.00 launch promotion ended December 14, 2026 (Dec 15 00:00 PT). Bytes = characters only for ASCII text.",
+      "price_usd": 5e-05,
       "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-      "unit": "byte",
-      "variants": [
-        {
-          "applies_to": "list price from 2026-12-15",
-          "price_usd": 5e-05,
-          "unit": "byte"
-        }
-      ]
+      "unit": "byte"
     },
     "provenance": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.fish.audio/llms.txt",
         "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
         "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
         "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-        "https://docs.fish.audio/features/speech-to-text"
+        "https://docs.fish.audio/features/speech-to-text",
+        "https://docs.fish.audio/features/duplex-api.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/duplex-api-converse.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
       ]
     },
     "released_on": "2026-10-13",
@@ -499,7 +619,7 @@
     ],
     "streaming": false,
     "type": "tts",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "first_seen": "2026-12-06",
@@ -920,7 +1040,7 @@
       "pt"
     ],
     "meta": {
-      "deprecation_notice": "S1 is deprecated and will be retired on December 31, 2026. After that date, requests that specify s1 are served by s2.1-pro.",
+      "deprecation_notice": "S1 is deprecated and will be retired on December 31, 2026. After that date, requests that specify s1 are served by s3-pro.",
       "docs_sources": [
         "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
         "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
@@ -932,7 +1052,7 @@
         "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
         "unit": "utf8_byte_million"
       },
-      "replacement": "s2.1-pro"
+      "replacement": "s3-pro"
     },
     "name": "Fish Audio S1",
     "pricing": {
@@ -943,14 +1063,17 @@
       "unit": "byte"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.fish.audio/llms.txt",
         "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
         "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
         "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-        "https://docs.fish.audio/features/speech-to-text"
+        "https://docs.fish.audio/features/speech-to-text",
+        "https://docs.fish.audio/features/duplex-api.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/duplex-api-converse.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
       ]
     },
     "recommended": false,
@@ -964,7 +1087,7 @@
       48000
     ],
     "type": "tts",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -1091,6 +1214,7 @@
         "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
         "unit": "utf8_byte_million"
       },
+      "status_label": "Legacy",
       "ttfa_dpa_guarantees": true
     },
     "name": "Fish Audio S2.1-Pro",
@@ -1102,14 +1226,17 @@
       "unit": "byte"
     },
     "provenance": {
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.fish.audio/llms.txt",
         "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
         "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
         "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-        "https://docs.fish.audio/features/speech-to-text"
+        "https://docs.fish.audio/features/speech-to-text",
+        "https://docs.fish.audio/features/duplex-api.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/duplex-api-converse.md",
+        "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
       ]
     },
     "recommended": false,
@@ -1128,7 +1255,7 @@
       48000
     ],
     "type": "tts",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [

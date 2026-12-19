@@ -629,6 +629,36 @@
     "compatible_models": [
       "*"
     ],
+    "description": "An American-accented English man's voice, in his forties. Energetic, warm, confident. A gregarious radio host with a warm baritone, punchy on a headline and relaxed in conversation. Best suited to podcasts, radio and hosted shows.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "08693107bb894885b0db51c242c73664",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/08693107bb894885b0db51c242c73664/6223b837a1",
+      "train_mode": "fast"
+    },
+    "name": "Mike",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/2dc91d479cd84335965e5aa44e6e3fe4.mp3",
+    "tags": [
+      "middle-aged",
+      "entertainment",
+      "host",
+      "english",
+      "energetic",
+      "warm",
+      "confident",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "A Russian man's voice, in his early fifties. Deep, calm, relaxed. A carpenter from Nizhny Novgorod who loves classic literature. Best suited to companion apps and casual everyday conversation.",
     "first_seen": "2026-11-16",
     "gender": "male",
@@ -2337,6 +2367,36 @@
     "compatible_models": [
       "*"
     ],
+    "description": "An American-accented English man's voice, in his late thirties. Energetic, bright, friendly. An upbeat health coach, brisk and encouraging. Best suited to fitness, wellness and coaching apps.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "1f353a98359a4c26b3c2aea2a8122176",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/1f353a98359a4c26b3c2aea2a8122176/0cbe54fc9e",
+      "train_mode": "fast"
+    },
+    "name": "Kevin",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/9f9f9ddcf8a74e0ab2a78dc4e69def61.mp3",
+    "tags": [
+      "young",
+      "educational",
+      "coach",
+      "english",
+      "energetic",
+      "bright",
+      "friendly",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "A friendly English man's voice for companion apps and everyday conversation.",
     "first_seen": "2026-11-16",
     "gender": "male",
@@ -3528,6 +3588,36 @@
     "compatible_models": [
       "*"
     ],
+    "description": "A Turkish woman's voice, in her late twenties. Calm, measured, slow. This is a documentary narrator from Istanbul who loves old maps and quiet archives. Best suited to audiobooks, documentaries and long-form narration.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "302f401cb3f74e37947929b2e5e0e0b8",
+    "languages": [
+      "tr"
+    ],
+    "meta": {
+      "cover_image": "coverimage/302f401cb3f74e37947929b2e5e0e0b8",
+      "train_mode": "fast"
+    },
+    "name": "Deniz",
+    "preview_url": "https://platform.r2.fish.audio/voice-samples/302f401cb3f74e37947929b2e5e0e0b8/bd670fc15dae4775bc989a63672fd553.mp3",
+    "tags": [
+      "young",
+      "narration",
+      "narrative",
+      "turkish",
+      "calm",
+      "measured",
+      "slow",
+      "authoritative"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Male young professional (CS)",
     "first_seen": "2026-11-16",
     "gender": "male",
@@ -4452,6 +4542,36 @@
     "compatible_models": [
       "*"
     ],
+    "description": "A Turkish man's voice, in his forties. Calm, authoritative, measured. This is a documentary narrator from Ankara who enjoys explaining complex events with quiet precision. Best suited to audiobooks, documentaries and long-form narration.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "3d88930a47b94c368f541b2e88da0786",
+    "languages": [
+      "tr"
+    ],
+    "meta": {
+      "cover_image": "coverimage/3d88930a47b94c368f541b2e88da0786",
+      "train_mode": "fast"
+    },
+    "name": "Tolga",
+    "preview_url": "https://platform.r2.fish.audio/voice-samples/3d88930a47b94c368f541b2e88da0786/e07fc2fb7d07403abca099d2aff75bfe.mp3",
+    "tags": [
+      "middle-aged",
+      "narration",
+      "narrative",
+      "turkish",
+      "calm",
+      "authoritative",
+      "measured",
+      "clear"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "A Scottish-accented English woman's voice, in her early thirties. Soft, calm, friendly. A coastal shop assistant from Aberdeen with a love for knitting. Best suited to companion apps and casual everyday conversation.",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -5127,6 +5247,66 @@
     "compatible_models": [
       "*"
     ],
+    "description": "An Australian-accented English man's voice, in his early thirties. Warm, friendly, relaxed. A friendly support agent, attentive and clear at a moderate pace. Best suited to customer support and voice assistants.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "460823aa8860463abbcfce6411f9e59b",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/460823aa8860463abbcfce6411f9e59b/fc9ec9e0f5",
+      "train_mode": "fast"
+    },
+    "name": "Josh",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/e734c2c4ac23458b8f10fbcb39fa9aa7.mp3",
+    "tags": [
+      "young",
+      "conversational",
+      "english",
+      "warm",
+      "friendly",
+      "relaxed",
+      "clear",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "An American-accented English man's voice, in his late sixties. Deep, measured, warm. A wise, gravelly narrator who takes his time. Best suited to audiobooks, documentaries and long-form narration.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "467b78684f5a4a22911d4d21483e71c5",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/467b78684f5a4a22911d4d21483e71c5/208ecd8445",
+      "train_mode": "fast"
+    },
+    "name": "Walter",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/acee0f790327402990e7aafc24a0a40f.mp3",
+    "tags": [
+      "old",
+      "narration",
+      "narrative",
+      "english",
+      "deep",
+      "measured",
+      "warm",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "An Urdu man's voice, in his early seventies. Friendly, professional, authoritative. A retired bank manager from Karachi who now works in customer relations. Best suited to customer support and voice assistants.",
     "first_seen": "2026-11-16",
     "gender": "male",
@@ -5237,6 +5417,36 @@
       "clear"
     ],
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A Texan-accented English woman's voice, in her mid-fifties. Raspy, expressive, enthusiastic. A giddy Gulf Coast sports fan calling in, hoarse and breathless the morning after a big win. Best suited to games, animation and story characters.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "482c974be2184890ae0cba2213d57c92",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/482c974be2184890ae0cba2213d57c92/9cc2b0baf5",
+      "train_mode": "fast"
+    },
+    "name": "Tammy",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/20be5a0bd0eb4e53aca51458036395ed.mp3",
+    "tags": [
+      "middle-aged",
+      "character-voice",
+      "character",
+      "english",
+      "raspy",
+      "expressive",
+      "enthusiastic",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -5531,6 +5741,66 @@
     "compatible_models": [
       "*"
     ],
+    "description": "An American-accented English man's voice, in his early fifties. Warm, friendly, deep. A friendly physician with a warm baritone and an audible smile. Best suited to customer support and voice assistants.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "4d22f47bd5fc4a1a98ae2a2d5092753a",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/4d22f47bd5fc4a1a98ae2a2d5092753a/7f1e9d72dd",
+      "train_mode": "fast"
+    },
+    "name": "Daniel",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/12cdddb54ef640c98c1920567e0767a8.mp3",
+    "tags": [
+      "middle-aged",
+      "conversational",
+      "english",
+      "warm",
+      "friendly",
+      "deep",
+      "relaxed",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "An Emirati-accented Arabic man's voice, in his late forties. Warm, smooth, relaxed. This is a Dubai office supervisor from Deira who likes long evening chats and keeping things easy. Best suited to companion apps and casual everyday conversation.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "4d4e7fe1c3034ce6a36cf0eaec905ac3",
+    "languages": [
+      "ar"
+    ],
+    "meta": {
+      "cover_image": "coverimage/4d4e7fe1c3034ce6a36cf0eaec905ac3",
+      "train_mode": "fast"
+    },
+    "name": "خالد Khalid",
+    "preview_url": "https://platform.r2.fish.audio/voice-samples/4d4e7fe1c3034ce6a36cf0eaec905ac3/a61da009ea7b409da76df0a1a2d6475b.mp3",
+    "tags": [
+      "middle-aged",
+      "conversational",
+      "arabic",
+      "warm",
+      "smooth",
+      "relaxed",
+      "friendly",
+      "emirati"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "A Bulgarian woman's voice, in her early forties. Dramatic, mysterious, expressive. A mysterious tavern keeper in a fantasy setting who knows too many secrets. Best suited to games, animation and story characters.",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -5637,6 +5907,36 @@
       "companion"
     ],
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A Southern US-accented English woman's voice, in her mid-fifties. Raspy, expressive, enthusiastic. A chatty small-town neighbor who turns every errand into a story. Best suited to games, animation and story characters.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "4fe49231df5e466c9738d4d0bf6cfcd7",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/4fe49231df5e466c9738d4d0bf6cfcd7/7f491d1634",
+      "train_mode": "fast"
+    },
+    "name": "Darlene",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/66828f529bc541f7a4e7d17e2e29b4c8.mp3",
+    "tags": [
+      "middle-aged",
+      "character-voice",
+      "character",
+      "english",
+      "raspy",
+      "expressive",
+      "enthusiastic",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -6064,6 +6364,36 @@
       "animated"
     ],
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A Baltimore-accented English man's voice, around sixty. Raspy, relaxed, fast. A working-class regular guy, loose and casual, who runs his words together. Best suited to games, animation and story characters.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "54df71051ad04f7587c4d4bea94e83a6",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/54df71051ad04f7587c4d4bea94e83a6/4e912fd5b6",
+      "train_mode": "fast"
+    },
+    "name": "Wayne",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/d34758fed7d84d569d79e2f316b7d4af.mp3",
+    "tags": [
+      "old",
+      "character-voice",
+      "character",
+      "english",
+      "raspy",
+      "relaxed",
+      "fast",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -6877,6 +7207,36 @@
     "compatible_models": [
       "*"
     ],
+    "description": "An Australian-accented English woman's voice, in her late forties. Professional, crisp, measured. A polished senior account manager with a rich, slightly smoky tone. Best suited to customer support and voice assistants.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "5fb094de00204e3fa8a6fa120b158041",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/5fb094de00204e3fa8a6fa120b158041/950541d018",
+      "train_mode": "fast"
+    },
+    "name": "Helen",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/14452de2907240e487307270d5f4a4f9.mp3",
+    "tags": [
+      "middle-aged",
+      "conversational",
+      "english",
+      "professional",
+      "crisp",
+      "measured",
+      "confident",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "A Finnish woman's voice, in her mid-twenties. Energetic, bright, confident. A vibrant radio host from Turku who specializes in upbeat morning shows. Best suited to announcements, adverts and promos.",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -6978,6 +7338,36 @@
       "spanish"
     ],
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A Southern US-accented English woman's voice, in her mid-fifties. Warm, raspy, enthusiastic. An excitable caller with a thick drawl, hoarse from a football game. Best suited to games, animation and story characters.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "6266e5b613a5431096543aa31a1dfc58",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/6266e5b613a5431096543aa31a1dfc58/e505207378",
+      "train_mode": "fast"
+    },
+    "name": "Brenda",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/22ba0cb077f546e5ad538341274ad78a.mp3",
+    "tags": [
+      "middle-aged",
+      "character-voice",
+      "character",
+      "english",
+      "warm",
+      "raspy",
+      "enthusiastic",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -8174,6 +8564,36 @@
     "compatible_models": [
       "*"
     ],
+    "description": "A Midwestern US-accented English woman's voice, in her mid-forties. Raspy, fast, expressive. A caller from small-town Indiana, annoyed on the surface and worn down underneath. Best suited to games, animation and story characters.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "767e6ebde15b464f8e932dbff2577aba",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/767e6ebde15b464f8e932dbff2577aba/95b8e3d89c",
+      "train_mode": "fast"
+    },
+    "name": "Denise",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/c097d4e1e71a4226a6517ce2b5ae9d4f.mp3",
+    "tags": [
+      "middle-aged",
+      "character-voice",
+      "character",
+      "english",
+      "raspy",
+      "fast",
+      "expressive",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "A natural, professional Swahili voice with a brisk, conversational pace. Clear and easy to follow, suited to voice assistants, customer support and everyday narration.",
     "first_seen": "2026-11-16",
     "gender": "male",
@@ -9181,6 +9601,36 @@
       "armenian"
     ],
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "An Emirati-accented Arabic man's voice, in his forties. Friendly, professional, clear. This is a customer-support agent from Dubai who stays patient and gets things sorted fast. Best suited to customer support and voice assistants.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "83bac82ec72b4377b3e166c9e9c2b7de",
+    "languages": [
+      "ar"
+    ],
+    "meta": {
+      "cover_image": "coverimage/83bac82ec72b4377b3e166c9e9c2b7de",
+      "train_mode": "fast"
+    },
+    "name": "جاسم Jasim",
+    "preview_url": "https://platform.r2.fish.audio/voice-samples/83bac82ec72b4377b3e166c9e9c2b7de/1680a661756c43b2b4b9ec347d2e03ba.mp3",
+    "tags": [
+      "middle-aged",
+      "conversational",
+      "arabic",
+      "friendly",
+      "professional",
+      "clear",
+      "confident",
+      "emirati"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -10923,6 +11373,36 @@
     "compatible_models": [
       "*"
     ],
+    "description": "A Midwestern US-accented English woman's voice, in her early forties. Calm, soft, monotone. A dry, deadpan everyday caller from Indianapolis who sounds like a real person, not an announcer. Best suited to games, animation and story characters.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "95207af0633d4b1ca7a3dfded9832dfe",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/95207af0633d4b1ca7a3dfded9832dfe/0006c10a5a",
+      "train_mode": "fast"
+    },
+    "name": "Lisa",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/f23a5249117d434ba04a33c33362e090.mp3",
+    "tags": [
+      "middle-aged",
+      "character-voice",
+      "character",
+      "english",
+      "calm",
+      "soft",
+      "monotone",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "A Castilian Spanish man's voice.",
     "first_seen": "2026-11-16",
     "gender": "male",
@@ -11463,6 +11943,36 @@
       "clear"
     ],
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "An Emirati-accented Arabic woman's voice, in her mid-twenties. Bright, cheerful, expressive. This is a Ras Al Khaimah podcast host from Al Nakheel who loves lively chats and local stories. Best suited to podcasts, radio and hosted shows.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "9d4ef3ff2eaa4e9dbc24700cb5017d6b",
+    "languages": [
+      "ar"
+    ],
+    "meta": {
+      "cover_image": "coverimage/9d4ef3ff2eaa4e9dbc24700cb5017d6b",
+      "train_mode": "fast"
+    },
+    "name": "علياء Alia",
+    "preview_url": "https://platform.r2.fish.audio/voice-samples/9d4ef3ff2eaa4e9dbc24700cb5017d6b/60b3f0d55deb4f1b9915e7ae024c7b11.mp3",
+    "tags": [
+      "young",
+      "entertainment",
+      "host",
+      "arabic",
+      "bright",
+      "cheerful",
+      "expressive",
+      "emirati"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -13010,6 +13520,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A natural, professional Australian English voice with a brisk, conversational pace. Clear and easy to follow, suited to voice assistants, customer support and everyday narration.",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -13032,7 +13543,7 @@
       "brisk",
       "english"
     ],
-    "updated_at": "2026-11-16"
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -13281,6 +13792,36 @@
       "storytelling"
     ],
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "An Emirati-accented Arabic woman's voice, in her late twenties. Clear, warm, professional. This is a Sharjah customer-support specialist from Al Qasimia who keeps callers calm and informed. Best suited to customer support and voice assistants.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "b56e3baa319f4f08a36abcf60b497f81",
+    "languages": [
+      "ar"
+    ],
+    "meta": {
+      "cover_image": "coverimage/b56e3baa319f4f08a36abcf60b497f81",
+      "train_mode": "fast"
+    },
+    "name": "مها Maha",
+    "preview_url": "https://platform.r2.fish.audio/voice-samples/b56e3baa319f4f08a36abcf60b497f81/feea68346b264e6e97645a423d09e9a5.mp3",
+    "tags": [
+      "young",
+      "conversational",
+      "arabic",
+      "clear",
+      "warm",
+      "professional",
+      "gentle",
+      "emirati"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -14233,6 +14774,36 @@
       "friendly"
     ],
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "An American-accented English woman's voice, in her late thirties. Warm, calm, empathetic. A knowledgeable, reassuring health-line nurse with a smile in her voice. Best suited to customer support and voice assistants.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "c2c82b7d839d481faefc8ac4cbbf7111",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/c2c82b7d839d481faefc8ac4cbbf7111/6e67d4614f",
+      "train_mode": "fast"
+    },
+    "name": "Rachel",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/3514d463359046d8ad917595dd854603.mp3",
+    "tags": [
+      "young",
+      "conversational",
+      "english",
+      "warm",
+      "calm",
+      "empathetic",
+      "clear",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",
@@ -16450,6 +17021,36 @@
     "compatible_models": [
       "*"
     ],
+    "description": "An Australian-accented English woman's voice, in her mid-thirties. Warm, friendly, soft. A patient support agent, relaxed but attentive. Best suited to customer support and voice assistants.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "e37cebb4993b4e07b51df1818623c33c",
+    "languages": [
+      "en"
+    ],
+    "meta": {
+      "cover_image": "coverimage/e37cebb4993b4e07b51df1818623c33c/c2adef84c2",
+      "train_mode": "fast"
+    },
+    "name": "Kirra",
+    "preview_url": "https://platform.r2.fish.audio/tasks/2026-12-15/9f997c06fe844c11b4bb2b4f31e83939.mp3",
+    "tags": [
+      "young",
+      "conversational",
+      "english",
+      "warm",
+      "friendly",
+      "soft",
+      "relaxed",
+      "voice-roulette"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "A native Norwegian-accented Norwegian Bokmål man's voice, in his early seventies. Warm, clear, authoritative. A retired bank manager from Oslo who provides reliable assistance. Best suited to customer support and voice assistants.",
     "first_seen": "2026-11-16",
     "gender": "male",
@@ -18375,6 +18976,36 @@
     "compatible_models": [
       "*"
     ],
+    "description": "A Turkish woman's voice, in her early forties. Calm, authoritative, smooth. This is a science and history documentary narrator from Izmir who likes making careful ideas easy to follow. Best suited to audiobooks, documentaries and long-form narration.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "fb725fd1cd5d4a47af1ad51c151f6b52",
+    "languages": [
+      "tr"
+    ],
+    "meta": {
+      "cover_image": "coverimage/fb725fd1cd5d4a47af1ad51c151f6b52",
+      "train_mode": "fast"
+    },
+    "name": "Aslı",
+    "preview_url": "https://platform.r2.fish.audio/voice-samples/fb725fd1cd5d4a47af1ad51c151f6b52/f411f48c39404c91918e0810cf8778f3.mp3",
+    "tags": [
+      "middle-aged",
+      "narration",
+      "narrative",
+      "turkish",
+      "calm",
+      "authoritative",
+      "smooth",
+      "clear"
+    ],
+    "updated_at": "2026-12-19"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
     "description": "Una voz clara y segura para asistentes de voz, atención al cliente y presentaciones.",
     "first_seen": "2026-11-16",
     "gender": "female",
@@ -18476,6 +19107,36 @@
       "storytelling"
     ],
     "updated_at": "2026-11-16"
+  },
+  {
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "A Turkish man's voice, in his late twenties. Calm, authoritative, clear. This is a documentary narrator from Bursa who enjoys connecting past discoveries to everyday life. Best suited to audiobooks, documentaries and long-form narration.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "fc1ee9c4c71141cfbe7bc4176504fa4c",
+    "languages": [
+      "tr"
+    ],
+    "meta": {
+      "cover_image": "coverimage/fc1ee9c4c71141cfbe7bc4176504fa4c",
+      "train_mode": "fast"
+    },
+    "name": "Mert",
+    "preview_url": "https://platform.r2.fish.audio/voice-samples/fc1ee9c4c71141cfbe7bc4176504fa4c/e22637dabb744d4aa079dfff7d859a15.mp3",
+    "tags": [
+      "young",
+      "narration",
+      "narrative",
+      "turkish",
+      "calm",
+      "authoritative",
+      "clear",
+      "smooth"
+    ],
+    "updated_at": "2026-12-19"
   },
   {
     "category": "premade",

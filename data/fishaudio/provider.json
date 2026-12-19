@@ -11,7 +11,10 @@
     "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
     "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
     "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-    "https://docs.fish.audio/features/speech-to-text"
+    "https://docs.fish.audio/features/speech-to-text",
+    "https://docs.fish.audio/features/duplex-api.md",
+    "https://docs.fish.audio/api-reference/endpoint/websocket/duplex-api-converse.md",
+    "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
   ],
   "headquarters": "US",
   "id": "fishaudio",
@@ -43,7 +46,7 @@
       "url": "https://docs.retellai.com/build/voice"
     }
   ],
-  "last_synced": "2026-12-06",
+  "last_synced": "2026-12-19",
   "links": {
     "api_reference": "https://docs.fish.audio/api-reference/introduction",
     "docs": "https://docs.fish.audio",
@@ -57,7 +60,7 @@
   "source": "mixed",
   "type": "both",
   "voices_source": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-19",
     "method": "api",
     "urls": [
       "https://api.fish.audio/model",

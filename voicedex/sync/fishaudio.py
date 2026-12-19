@@ -66,6 +66,18 @@ _STT_MODEL_GUIDANCE = (
     "beta. is_default=true for the recommended model."
 )
 
+_STS_DOCS_URLS = [
+    "https://docs.fish.audio/llms.txt",
+    "https://docs.fish.audio/features/duplex-api.md",
+    "https://docs.fish.audio/api-reference/endpoint/websocket/duplex-api-converse.md",
+    "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md",
+]
+_STS_MODEL_GUIDANCE = (
+    "Return every realtime speech-to-speech model id (the Duplex API and Fish Realtime voice-agent endpoints), "
+    "with languages from each endpoint's language section, per-session-hour price, interfaces and agent features "
+    "(turn detection, barge-in, function calling, transcription)."
+)
+
 _OFFICIAL_AUTHOR_ID = "d8b0991f96b44e489422ca2ddf0bd31d"   # "Fish Official"
 _OFFICIAL_AUTHOR_NAME = "Fish Official"
 _VOICE_PAGE_SIZE = 100
@@ -78,7 +90,7 @@ class FishAudioSyncer(ProviderSyncer):
     open_weights_authors = ["fishaudio"]       # Fish Speech / OpenAudio S1-mini / S2 Pro / Drama 3 weights
 
     async def sync(self) -> SyncResult:
-        voices_data, (tts_models, tts_notes), (stt_models, stt_notes) = await asyncio.gather(
+        voices_data, (tts_models, tts_notes), (stt_models, stt_notes), (sts_models, _) = await asyncio.gather(
             self._fetch_voices(),
             parse_models_from_docs(
                 seed_urls=_DOCS_URLS,
@@ -91,6 +103,12 @@ class FishAudioSyncer(ProviderSyncer):
                 provider_id=self.provider_id,
                 model_type="stt",
                 guidance=_STT_MODEL_GUIDANCE,
+            ),
+            parse_models_from_docs(
+                seed_urls=_STS_DOCS_URLS,
+                provider_id=self.provider_id,
+                model_type="sts",
+                guidance=_STS_MODEL_GUIDANCE,
             ),
         )
         tts_voices = self._parse_voices(voices_data)
@@ -110,10 +128,11 @@ class FishAudioSyncer(ProviderSyncer):
         return SyncResult(
             stt_models=stt_models,
             tts_models=tts_models,
+            sts_models=sts_models,
             tts_voices=tts_voices,
             source=self.source,
             api_urls=[_MODELS_URL],
-            docs_urls=_DOCS_URLS,
+            docs_urls=_DOCS_URLS + _STS_DOCS_URLS[1:],
             notes=sync_notes,
         )
 
