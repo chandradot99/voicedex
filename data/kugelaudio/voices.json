@@ -1688,6 +1688,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "Public announcement voice. Hans is a seasoned civil defense officer, trained to maintain composure in high-pressure situations. With a background in public safety communications, he's spent years in a command center, managing emergency broadcasts. His steady voice has become a reliable presence during crises.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -1700,7 +1701,7 @@
       "quality": "mid"
     },
     "name": "Durchsage",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -1711,6 +1712,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A very-low, slightly rough voice with a calm, authoritative German accent.\n\nHans is a former military strategist who transitioned into engineering and academia. He mentors younger generations, guiding them with patience and firmness, valuing efficiency and harboring a soft, reflective side beneath his stern exterior.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -1723,7 +1725,7 @@
       "quality": "mid"
     },
     "name": "Jörg",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -1734,6 +1736,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A wispering, relaxed, and friendly voice with a German accent, perfect for informal content.\n\nLukas grew up in a small German town, known for his warm greetings and friendly chats at the local café. With a past in hospitality, he now works as a tour guide, relishing in making tourists feel welcome and sharing stories with a personal touch.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -1746,7 +1749,7 @@
       "quality": "mid"
     },
     "name": "Lukas der Flüsterer",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -1757,6 +1760,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A sore, authoritative voice with a dramatic, German edge. \n\nImagine someone who started out in academia, perhaps a professor of philosophy or literature, but discovered a passion for performance. Over time, they transitioned into theater or film, where their commanding voice and presence earned them key roles in dramatic productions. They might also have a keen interest in psychology or the arts, possibly even writing on the side. There’s a deep sense of introspection, but also a confident exterior that leaves a strong impression wherever they go.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -1769,7 +1773,7 @@
       "quality": "mid"
     },
     "name": "Verrückter Bernd",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -1780,6 +1784,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "Angry shouting voice ",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -1792,7 +1797,7 @@
       "quality": "mid"
     },
     "name": "Sauerer Felix",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -1803,6 +1808,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A commanding and authoritative voice with a dark, intense tone and a German accent.\n\nHans is a seasoned military officer with extensive experience in high-stakes situations. He has commanded troops under fire, transitioning into a training role where he drills recruits with precision and intensity. Off-duty, he is calm and steady, but in critical moments, he demands immediate obedience.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -1815,7 +1821,7 @@
       "quality": "mid"
     },
     "name": "Hans",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "characters_animation"
     ]
@@ -1826,6 +1832,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A clear, relaxed, and thoughtful austrian voice ideal for storytelling and education.",
     "first_seen": "2026-11-18",
     "gender": "female",
@@ -1838,7 +1845,7 @@
       "quality": "mid"
     },
     "name": "Österreichische Irmgard",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -1849,6 +1856,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A medium-low, emotionally expressive voice with a German accent, perfect for heartfelt narratives.\n\nKatrin has had a long career in education and counseling, known for her ability to navigate emotionally complex situations. She values fairness and honesty, often finding herself explaining her perspective in misunderstandings. Currently, she might be addressing a family matter where she feels wrongly accused, hence the emotional investment in her voice.",
     "first_seen": "2026-11-18",
     "gender": "female",
@@ -1861,7 +1869,7 @@
       "quality": "mid"
     },
     "name": "Katrin",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -1872,6 +1880,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A calm, thoughtful, and authoritative voice perfect for intellectual content.\n\nHans is a professor at a prestigious university, specializing in philosophy and literature. He has spent his life studying classical works and imparting knowledge to students. In his leisure time, Hans enjoys contemplative walks in nature and has authored books on ethics and art, earning him admiration from his students.",
     "first_seen": "2026-11-18",
     "gender": "female",
@@ -1884,7 +1893,7 @@
       "quality": "mid"
     },
     "name": "Angela Österreicherin",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -1895,6 +1904,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A relatively high German reading voice.",
     "first_seen": "2026-11-18",
     "gender": "female",
@@ -1907,7 +1917,7 @@
       "quality": "mid"
     },
     "name": "Petra die Vorleserin",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -1918,6 +1928,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A calm, serious, and slightly reflective voice with a German accent, ideal for delivering reading content.",
     "first_seen": "2026-11-18",
     "gender": "female",
@@ -1930,7 +1941,7 @@
       "quality": "mid"
     },
     "name": "Heike die Vorleserin",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -1941,6 +1952,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A composed, German-accented voice with a calm, intellectual presence.\n\nHans is a university professor specializing in philosophy or literature. He has spent years lecturing on the classics, guiding students through complex ideas. In his free time, he enjoys classical music, long walks, and reading poetry, speaking in a gentle but authoritative manner.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -1953,7 +1965,7 @@
       "quality": "mid"
     },
     "name": "Hans",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -1964,6 +1976,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A clear, authoritative German-accented voice ideal for educational and thoughtful content.\n\nHeinrich is a seasoned university professor, specializing in history or philosophy. He has spent many years lecturing in grand, echoing halls, guiding students through complex ideas and classical texts. In his spare time, he writes essays or books on cultural history and enjoys hiking in the mountains, contemplating life's deeper questions.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -1976,7 +1989,7 @@
       "quality": "mid"
     },
     "name": "Heinrich",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -1987,6 +2000,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A warm voice that almost sounds like the speaker is singing. \n\nFriedrich grew up in a small, beautiful village where his love for poetry and music was nurtured from a young age. He developed a deep appreciation for classical languages, nature, and the arts. Now, he shares his passion through spoken-word performances at cultural events, drawing people into the world of poetry and song with his soothing voice.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -1999,7 +2013,7 @@
       "quality": "mid"
     },
     "name": "Friedrich Sänger",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -2010,6 +2024,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A calm, thoughtful voice with a touch of warmth and a German accent.\n\nJohann is a university professor of literature or philosophy who enjoys reciting poetry or classic texts. He dabbles in writing poetry himself, spending quiet moments reading aloud in his study while reflecting on life's deeper meanings. With a history of giving lectures and public readings at cultural events, Johann brings a deep sense of introspection to his work.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -2022,7 +2037,7 @@
       "quality": "mid"
     },
     "name": "Johann",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -2033,6 +2048,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A smooth, articulate voice with a calm, German accent perfect for storytelling and narration.\n\nFriedrich is a seasoned academic who grew up with a love of literature and a fascination for myths and science. He has spent years reading to children and students, enjoying the quiet power of storytelling. Alternatively, he is a renowned audiobook narrator known for his calm delivery and ability to captivate listeners.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -2045,7 +2061,7 @@
       "quality": "mid"
     },
     "name": "Friedrich",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -2056,6 +2072,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "Old German reading voice",
     "first_seen": "2026-11-18",
     "id": "273",
@@ -2067,7 +2084,7 @@
       "quality": "mid"
     },
     "name": "Rita die Vorleserin",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -2078,6 +2095,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A smooth, warm German voice ideal for thoughtful narration.\n\nHeinrich is a retired academic who spent years teaching literature and philosophy. After traveling extensively and immersing himself in various cultures, he now enjoys a quieter life, sharing stories and reading poetry by candlelight, his voice a testament to years of reflection and gentle discourse.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -2090,7 +2108,7 @@
       "quality": "mid"
     },
     "name": "Heinrich",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -2101,6 +2119,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "Southern German voice perfect for educational content. Jens is a researcher in agricultural economics, passionate about data and theory. He spends his mornings in a quiet office surrounded by books, focusing on his work's intricacies. In his free time, he enjoys hiking and reading about history.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -2113,7 +2132,7 @@
       "quality": "mid"
     },
     "name": "Jens",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -2124,6 +2143,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "Lars grew up fascinated by storytelling and communication, listening to radio broadcasts as a child.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -2136,7 +2156,7 @@
       "quality": "mid"
     },
     "name": "Radio Lars",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "advertisement"
     ]
@@ -2147,6 +2167,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A calm, clear, and authoritative German voice perfect for intellectual discourse.\n\nMarkus has spent many years as a political analyst, involved in public policy discussions with a background in economics. Respected for his balanced viewpoints, he excels at communicating complex issues clearly to the public.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -2159,7 +2180,30 @@
       "quality": "mid"
     },
     "name": "Markus der Analyst",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "conversational"
+    ]
+  },
+  {
+    "age": "middle_age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Nicole Pfeiffer is in her 30s and a native German speaker from Giessen in Hesse, speaking clear standard German. She sounds bright, friendly, and approachable, making her a great fit for customer support, service, and conversational use cases.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "2798",
+    "languages": [
+      "de-DE"
+    ],
+    "meta": {
+      "public_id": "256a021b-a03f-4c79-b989-9f7af7b0a22f",
+      "quality": "high"
+    },
+    "name": "Nicole Pfeiffer",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "conversational"
     ]
@@ -2170,6 +2214,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A warm, clear German-accented voice ideal for professional and persuasive communication.\n\nJohann started in a large corporation, worked his way through various sales and marketing roles, and eventually founded his own consulting firm. He helps younger sales teams navigate the complexities of lead generation and drives value through personalized, transparent communication. Outside of work, he enjoys networking events, business podcasts, and mentoring young entrepreneurs.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -2182,7 +2227,99 @@
       "quality": "mid"
     },
     "name": "Johann",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "conversational"
+    ]
+  },
+  {
+    "age": "middle_age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Ralf Becker is in his 50s and a native German speaker from Karlsruhe in Baden-Württemberg, speaking clear standard German. He sounds calm, measured, and unhurried, making him a great fit for audiobooks, storytelling, and read-aloud content.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "2801",
+    "languages": [
+      "de-DE"
+    ],
+    "meta": {
+      "public_id": "35fc6cc7-dce1-4a32-90c4-1165f6230b02",
+      "quality": "high"
+    },
+    "name": "Ralf Becker",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "narrative_story"
+    ]
+  },
+  {
+    "age": "middle_age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Christian Nowicki is in his early 40s and a native German speaker from Bottrop in the Ruhr area, speaking clear standard German. He sounds warm, friendly, and down-to-earth, making him a great fit for customer support, service, and conversational use cases.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "2804",
+    "languages": [
+      "de-DE"
+    ],
+    "meta": {
+      "public_id": "9ab1bc81-6277-4d01-a7b3-f772737be063",
+      "quality": "high"
+    },
+    "name": "Christian Nowicki",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "conversational"
+    ]
+  },
+  {
+    "age": "middle_age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Sebastian Kampmann is in his early 40s and a native German speaker from Dortmund in the Ruhr area, speaking clear standard German. He sounds lively, friendly, and casual, making him a great fit for customer support, service, and conversational use cases.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "2805",
+    "languages": [
+      "de-DE"
+    ],
+    "meta": {
+      "public_id": "3fca5cbb-b783-4300-b474-d35bf28e3296",
+      "quality": "high"
+    },
+    "name": "Sebastian Kampmann",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "conversational"
+    ]
+  },
+  {
+    "age": "middle_age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Frank Lindemann is in his 50s and a native German speaker from Düsseldorf in North Rhine-Westphalia, speaking clear standard German. He sounds relaxed, clear, and trustworthy, making him a great fit for customer support, service, and conversational use cases.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "2806",
+    "languages": [
+      "de-DE"
+    ],
+    "meta": {
+      "public_id": "4c497589-b473-44c1-8d5a-4a530bbc1007",
+      "quality": "high"
+    },
+    "name": "Frank Lindemann",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "conversational"
     ]
@@ -2193,6 +2330,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A drunken singing voice. Hans is a classically \"trained\" singer from a small town in Germany, deeply influenced by the cultural heritage of his upbringing. Passionate about traditional music, he studied at a conservatory and now revives forgotten compositions, performing at regional festivals and teaching aspiring singers.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -2205,7 +2343,7 @@
       "quality": "mid"
     },
     "name": "Suffi Thomas",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -2216,6 +2354,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A warm, clear, and professional voice ideal for storytelling and educational content.\n\nHans grew up in a small, charming German town, fascinated with fairy tales and storytelling. He spent his youth telling stories to younger kids, eventually finding a career in narration and broadcasting. His passion is connecting with listeners and making stories come alive with his warm, comforting voice.",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -2228,7 +2367,7 @@
       "quality": "mid"
     },
     "name": "Otto der Vorleser",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "narrative_story"
     ]
@@ -2239,6 +2378,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "A professional, clear, and authoritative German voice suited for official announcements.",
     "first_seen": "2026-11-18",
     "gender": "female",
@@ -2251,9 +2391,101 @@
       "quality": "mid"
     },
     "name": "Notfallsystem",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "advertisement"
+    ]
+  },
+  {
+    "age": "middle_age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Monika Hellwig is in her 50s and a native German speaker from Düsseldorf in North Rhine-Westphalia, speaking clear standard German. She reads in a warm, calm, and expressive way, making her a great fit for audiobooks, storytelling, and read-aloud content.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "2833",
+    "languages": [
+      "de-DE"
+    ],
+    "meta": {
+      "public_id": "ee798f4f-dd0d-47f5-bb56-47d29b30ecdc",
+      "quality": "high"
+    },
+    "name": "Monika Hellwig",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "narrative_story"
+    ]
+  },
+  {
+    "age": "middle_age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Birgit Scholl is in her 50s and a native German speaker from Rhineland-Palatinate with a light regional accent. She sounds calm, friendly, and down to earth, making her a great fit for customer support, service, and conversational use cases.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "2834",
+    "languages": [
+      "de-DE"
+    ],
+    "meta": {
+      "public_id": "7f58d3c6-cdf6-4dc7-b7c3-c48e2612abc0",
+      "quality": "high"
+    },
+    "name": "Birgit Scholl",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "conversational"
+    ]
+  },
+  {
+    "age": "middle_age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Sandra Kessler is in her 40s and a native German speaker from Koblenz in Rhineland-Palatinate, speaking clear standard German. She sounds bright, cheerful, and energetic, making her a great fit for customer support, service, and conversational use cases.",
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "2835",
+    "languages": [
+      "de-DE"
+    ],
+    "meta": {
+      "public_id": "4343bdec-40cc-4b58-a4b6-dcfaa6e587f4",
+      "quality": "high"
+    },
+    "name": "Sandra Kessler",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "conversational"
+    ]
+  },
+  {
+    "age": "middle_age",
+    "category": "premade",
+    "compatible_models": [
+      "*"
+    ],
+    "description": "Markus Brenner is in his 40s and a native German speaker from Cologne in North Rhine-Westphalia, speaking clear standard German. He sounds upbeat, motivated, and approachable, making him a great fit for customer support, service, and conversational use cases.",
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "2836",
+    "languages": [
+      "de-DE"
+    ],
+    "meta": {
+      "public_id": "5953d700-5266-4f0c-b598-accf0fc4dcb6",
+      "quality": "high"
+    },
+    "name": "Markus Brenner",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "conversational"
     ]
   },
   {
@@ -2359,6 +2591,7 @@
     "compatible_models": [
       "*"
     ],
+    "deprecated_at": "2026-12-19",
     "description": "Typical storytelling you would find at a bar, just chatting along, friendly guy. ",
     "first_seen": "2026-11-18",
     "gender": "male",
@@ -2371,7 +2604,7 @@
       "quality": "mid"
     },
     "name": "Lukas Storyteller",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-19",
     "use_cases": [
       "conversational"
     ]
