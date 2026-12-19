@@ -4,7 +4,7 @@ Cartesia sync script.
 Source: mixed
   - TTS voices : GET https://api.cartesia.ai/voices  (cursor-paginated REST API)
   - TTS models : AI-parsed from https://docs.cartesia.ai/build-with-cartesia/tts-models/latest
-  - STT models : AI-parsed from https://docs.cartesia.ai/build-with-cartesia/stt-models   (Ink family)
+  - STT models : AI-parsed from https://docs.cartesia.ai/build-with-cartesia/stt/latest   (Ink family)
 
 The voice API returns one entry per voice. We filter to public voices (access="public")
 (community-cloned and private voices are skipped).
@@ -37,7 +37,7 @@ _TTS_MODELS_DOCS_URLS = [
     "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models",
 ]
 _STT_MODELS_DOCS_URLS = [
-    "https://docs.cartesia.ai/build-with-cartesia/stt-models",
+    "https://docs.cartesia.ai/build-with-cartesia/stt/latest",
 ]
 
 # Latest per docs.cartesia.ai/llms.txt (valid: 2026-08-14, 2026-03-01, 2024-11-13, 2024-06-10).

@@ -14,6 +14,7 @@
       }
     ],
     "capabilities": [
+      "custom_vocabulary",
       "language_detection"
     ],
     "description": "Cartesia's fastest, most accurate streaming STT, with built-in turn detection for voice agents.",
@@ -32,7 +33,9 @@
     ],
     "meta": {
       "docs_sources": [
-        "https://docs.cartesia.ai/build-with-cartesia/stt-models"
+        "https://docs.cartesia.ai/build-with-cartesia/stt/latest",
+        "https://docs.cartesia.ai/use-the-api/stt/keyterms",
+        "https://cartesia.ai/pricing"
       ],
       "input": {
         "encodings": [
@@ -48,18 +51,22 @@
           48000
         ]
       },
+      "keyterms_limit": {
+        "terms": 100,
+        "total_chars": 1200
+      },
       "turn_detection": true
     },
     "name": "Ink 2",
     "pricing": {
-      "as_of": "2026-11-16",
-      "notes": "Scale plan rate; billed as 3 credits per second of audio",
-      "price_usd": 0.39,
+      "as_of": "2026-12-19",
+      "notes": "Scale plan rate: 'Ink speech-to-text: 3 credits per second of audio, or $0.40 per hour on the Scale plan.' Credits on lower plans cost more (Pro overage $65/1M credits); no pay-as-you-go rate published.",
+      "price_usd": 0.4,
       "source_url": "https://cartesia.ai/pricing",
       "unit": "hour"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cartesia.ai/build-with-cartesia/tts-models/latest",
@@ -71,7 +78,7 @@
     "recommended_for": "streaming STT for production voice agents",
     "released_on": "2026-10-13",
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -88,7 +95,9 @@
       }
     ],
     "capabilities": [
-      "language_detection"
+      "custom_vocabulary",
+      "language_detection",
+      "word_timestamps"
     ],
     "description": "Preview STT model that receives upcoming Ink changes.",
     "first_seen": "2026-11-16",
@@ -97,16 +106,58 @@
       "websocket"
     ],
     "languages": [
+      "ar",
+      "bn",
+      "bg",
+      "yue",
+      "cs",
+      "da",
+      "nl",
       "en",
+      "fi",
       "fr",
+      "ka",
+      "de",
+      "el",
+      "gu",
+      "he",
       "hi",
+      "hu",
+      "id",
+      "it",
       "ja",
-      "es"
+      "kn",
+      "ko",
+      "ms",
+      "ml",
+      "zh",
+      "mr",
+      "no",
+      "or",
+      "pl",
+      "pt",
+      "pa",
+      "ro",
+      "ru",
+      "sk",
+      "es",
+      "sv",
+      "tl",
+      "ta",
+      "te",
+      "th",
+      "tr",
+      "uk",
+      "ur",
+      "vi"
     ],
     "lifecycle": "beta",
     "meta": {
       "docs_sources": [
-        "https://docs.cartesia.ai/build-with-cartesia/stt-models"
+        "https://docs.cartesia.ai/build-with-cartesia/stt/latest",
+        "https://docs.cartesia.ai/use-the-api/stt/languages",
+        "https://docs.cartesia.ai/use-the-api/stt/keyterms",
+        "https://docs.cartesia.ai/use-the-api/stt/word-timestamps"
       ],
       "input": {
         "encodings": [
@@ -121,11 +172,16 @@
           8000,
           48000
         ]
-      }
+      },
+      "keyterms_limit": {
+        "terms": 500,
+        "total_chars": 5000
+      },
+      "language_hints": true
     },
     "name": "Ink Preview",
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cartesia.ai/build-with-cartesia/tts-models/latest",
@@ -135,7 +191,7 @@
     },
     "released_on": "2026-11-17",
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
