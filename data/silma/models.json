@@ -40,20 +40,20 @@
     },
     "name": "SILMA TTS v2 English",
     "pricing": {
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-19",
       "price_usd": 2e-05,
       "source_url": "https://api.silma.ai/openrouter/v1/models",
       "unit": "character"
     },
     "provenance": {
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://api.silma.ai/openrouter/v1/models"
       ]
     },
     "type": "tts",
-    "updated_at": "2026-11-30"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -96,20 +96,20 @@
     },
     "name": "SILMA TTS v2 KSA",
     "pricing": {
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-19",
       "price_usd": 2e-05,
       "source_url": "https://api.silma.ai/openrouter/v1/models",
       "unit": "character"
     },
     "provenance": {
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://api.silma.ai/openrouter/v1/models"
       ]
     },
     "type": "tts",
-    "updated_at": "2026-11-30"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -152,19 +152,19 @@
     },
     "name": "SILMA TTS v2 MSA",
     "pricing": {
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-19",
       "price_usd": 2e-05,
       "source_url": "https://api.silma.ai/openrouter/v1/models",
       "unit": "character"
     },
     "provenance": {
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-19",
       "method": "api",
       "urls": [
         "https://api.silma.ai/openrouter/v1/models"
       ]
     },
     "type": "tts",
-    "updated_at": "2026-11-30"
+    "updated_at": "2026-12-19"
   }
 ]
