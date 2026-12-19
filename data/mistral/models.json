@@ -440,7 +440,6 @@
         "https://docs.mistral.ai/models.md",
         "https://docs.mistral.ai/models/voxtral-small-transcribe-3-0.md"
       ],
-      "replaces": "voxtral-small-2507",
       "status": "Public Preview",
       "timestamps": "segment only (word timestamps return 400)"
     },
@@ -452,7 +451,7 @@
       "unit": "minute"
     },
     "provenance": {
-      "as_of": "2026-11-16",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.mistral.ai/models.md",
@@ -467,7 +466,7 @@
     "released_on": "2026-10-20",
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
