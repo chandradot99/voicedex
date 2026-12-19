@@ -2346,7 +2346,8 @@
       ],
       "languages_note": "Page says it detects 85+ languages; table lists the codes recorded here.",
       "live_variant": "gemini-3.5-transcribe-live",
-      "max_audio_note": "1 hour per request; 30 minutes with diarization or word timestamps"
+      "max_audio_note": "1 hour per request; 30 minutes with diarization or word timestamps",
+      "successor": "gemini-transcribe-1"
     },
     "name": "Gemini 3.5 Transcribe",
     "pricing": {
@@ -2364,7 +2365,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-18",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -2382,13 +2383,14 @@
         "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ]
     },
+    "recommended": false,
     "released_on": "2026-08-26",
     "replaces": [
       "chirp_3"
     ],
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "audio_formats": [
@@ -2514,7 +2516,8 @@
         "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ],
       "input_audio": "raw 16-bit PCM, 16 kHz, little-endian",
-      "session_limit_minutes": 10
+      "session_limit_minutes": 10,
+      "successor": "gemini-transcribe-live-1"
     },
     "name": "Gemini 3.5 Transcribe Live",
     "pricing": {
@@ -2532,7 +2535,7 @@
       ]
     },
     "provenance": {
-      "as_of": "2026-11-18",
+      "as_of": "2026-12-19",
       "method": "docs",
       "urls": [
         "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
@@ -2550,6 +2553,7 @@
         "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
       ]
     },
+    "recommended": false,
     "released_on": "2026-08-26",
     "replaces": [
       "chirp_3"
@@ -2558,7 +2562,7 @@
       16000
     ],
     "type": "stt",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-19"
   },
   {
     "capabilities": [
@@ -2604,6 +2608,320 @@
     "released_on": "2026-08",
     "type": "stt",
     "updated_at": "2026-11-24"
+  },
+  {
+    "batch": true,
+    "capabilities": [
+      "custom_vocabulary",
+      "language_detection",
+      "speaker_diarization",
+      "word_timestamps"
+    ],
+    "description": "Gemini speech-to-text model for pre-recorded audio up to 8 hours, with word-level timestamps, 8-speaker diarization, a 1,000-term custom vocabulary and Smart transcription, on the Interactions API and generateContent.",
+    "first_seen": "2026-12-19",
+    "id": "gemini-transcribe-1",
+    "interfaces": [
+      "http"
+    ],
+    "languages": [
+      "af-ZA",
+      "am-ET",
+      "ar-EG",
+      "as-IN",
+      "az-AZ",
+      "be-BY",
+      "bg-BG",
+      "bn-BD",
+      "bn-IN",
+      "bs-BA",
+      "ca-ES",
+      "ceb",
+      "zh-Hans-CN",
+      "cs-CZ",
+      "da-DK",
+      "de-DE",
+      "el-GR",
+      "en-GB",
+      "en-IN",
+      "en-US",
+      "es-419",
+      "es-US",
+      "et-EE",
+      "fa-IR",
+      "fi-FI",
+      "fil-PH",
+      "fr-FR",
+      "gl-ES",
+      "gu-IN",
+      "ha-NG",
+      "he-IL",
+      "hi-IN",
+      "hr-HR",
+      "hu-HU",
+      "hy-AM",
+      "id-ID",
+      "is-IS",
+      "it-IT",
+      "ja-JP",
+      "jv-ID",
+      "ka-GE",
+      "kea-CV",
+      "kk-KZ",
+      "km-KH",
+      "kn-IN",
+      "ko-KR",
+      "ky-KG",
+      "ln-CD",
+      "lt-LT",
+      "lv-LV",
+      "mk-MK",
+      "ml-IN",
+      "mn-MN",
+      "mr-IN",
+      "ms-MY",
+      "mt-MT",
+      "my-MM",
+      "nb-NO",
+      "ne-NP",
+      "nl-NL",
+      "or-IN",
+      "pa-Guru-IN",
+      "pa-IN",
+      "pl-PL",
+      "pt-BR",
+      "pt-PT",
+      "ro-RO",
+      "ru-RU",
+      "rup-BG",
+      "sd-Arab-IN",
+      "sk-SK",
+      "sl-SI",
+      "sr-RS",
+      "sv-SE",
+      "sw-KE",
+      "te-IN",
+      "tg-TJ",
+      "th-TH",
+      "tr-TR",
+      "uk-UA",
+      "uz-UZ",
+      "vi-VN",
+      "yue-Hant-HK"
+    ],
+    "max_audio_seconds": 28800,
+    "meta": {
+      "api": "Gemini Developer API",
+      "custom_vocabulary_max_terms": 1000,
+      "docs": "https://ai.google.dev/gemini-api/docs/models/gemini-transcribe-1",
+      "docs_sources": [
+        "https://ai.google.dev/gemini-api/docs/changelog",
+        "https://ai.google.dev/gemini-api/docs/models/gemini-transcribe-1",
+        "https://ai.google.dev/gemini-api/docs/transcribe",
+        "https://ai.google.dev/gemini-api/docs/pricing"
+      ],
+      "languages_note": "Docs: up to 93 languages; the supported-languages table lists the 83 locales recorded here.",
+      "max_audio_note": "8 hours per request; 15 minutes with speaker diarization"
+    },
+    "name": "Gemini Transcribe 1",
+    "pricing": {
+      "notes": "Gemini Developer API paid tier: audio input $1.25 per 1M tokens (~$0.0019/min), text output $7.50 per 1M tokens (~$0.0013/min); Google estimates ~$0.0032/min ($0.19/h) blended. Free tier available.",
+      "price_usd": 1.25e-06,
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-1",
+      "unit": "token",
+      "variants": [
+        {
+          "applies_to": "text_output",
+          "price_usd": 7.5e-06,
+          "unit": "token"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "docs",
+      "urls": [
+        "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
+        "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd",
+        "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts",
+        "https://docs.cloud.google.com/text-to-speech/docs/create-audio-text-streaming",
+        "https://cloud.google.com/text-to-speech/pricing",
+        "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
+        "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
+        "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
+        "https://cloud.google.com/speech-to-text/pricing",
+        "https://ai.google.dev/gemini-api/docs/live",
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "pre-recorded audio",
+    "released_on": "2026-12-10",
+    "replaces": [
+      "gemini-3.5-transcribe"
+    ],
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "audio_formats": [
+      "pcm"
+    ],
+    "capabilities": [
+      "custom_vocabulary",
+      "language_detection"
+    ],
+    "description": "Low-latency streaming speech-to-text on the Gemini Live API with interim and final transcripts, 8 and 16 kHz PCM input, a 1,000-term custom vocabulary and Smart transcription; 10-minute sessions.",
+    "first_seen": "2026-12-19",
+    "id": "gemini-transcribe-live-1",
+    "interfaces": [
+      "websocket"
+    ],
+    "languages": [
+      "af-ZA",
+      "am-ET",
+      "ar-EG",
+      "as-IN",
+      "az-AZ",
+      "be-BY",
+      "bg-BG",
+      "bn-BD",
+      "bn-IN",
+      "bs-BA",
+      "ca-ES",
+      "ceb",
+      "zh-Hans-CN",
+      "cs-CZ",
+      "da-DK",
+      "de-DE",
+      "el-GR",
+      "en-GB",
+      "en-IN",
+      "en-US",
+      "es-419",
+      "es-US",
+      "et-EE",
+      "fa-IR",
+      "fi-FI",
+      "fil-PH",
+      "fr-FR",
+      "gl-ES",
+      "gu-IN",
+      "ha-NG",
+      "he-IL",
+      "hi-IN",
+      "hr-HR",
+      "hu-HU",
+      "hy-AM",
+      "id-ID",
+      "is-IS",
+      "it-IT",
+      "ja-JP",
+      "jv-ID",
+      "ka-GE",
+      "kea-CV",
+      "kk-KZ",
+      "km-KH",
+      "kn-IN",
+      "ko-KR",
+      "ky-KG",
+      "ln-CD",
+      "lt-LT",
+      "lv-LV",
+      "mk-MK",
+      "ml-IN",
+      "mn-MN",
+      "mr-IN",
+      "ms-MY",
+      "mt-MT",
+      "my-MM",
+      "nb-NO",
+      "ne-NP",
+      "nl-NL",
+      "or-IN",
+      "pa-Guru-IN",
+      "pa-IN",
+      "pl-PL",
+      "pt-BR",
+      "pt-PT",
+      "ro-RO",
+      "ru-RU",
+      "rup-BG",
+      "sd-Arab-IN",
+      "sk-SK",
+      "sl-SI",
+      "sr-RS",
+      "sv-SE",
+      "sw-KE",
+      "te-IN",
+      "tg-TJ",
+      "th-TH",
+      "tr-TR",
+      "uk-UA",
+      "uz-UZ",
+      "vi-VN",
+      "yue-Hant-HK"
+    ],
+    "meta": {
+      "api": "Gemini Developer API (Live API)",
+      "docs": "https://ai.google.dev/gemini-api/docs/models/gemini-transcribe-live-1",
+      "docs_sources": [
+        "https://ai.google.dev/gemini-api/docs/changelog",
+        "https://ai.google.dev/gemini-api/docs/models/gemini-transcribe-live-1",
+        "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe",
+        "https://ai.google.dev/gemini-api/docs/pricing"
+      ],
+      "input_audio": "raw 16-bit PCM, 8 kHz or 16 kHz",
+      "languages_note": "Docs: 88 languages with auto-detection; the supported-languages table lists the 83 locales recorded here.",
+      "session_limit_minutes": 10
+    },
+    "name": "Gemini Transcribe Live 1",
+    "pricing": {
+      "notes": "Gemini Developer API paid tier: audio input $2.50 per 1M tokens (~$0.0038/min), text output $15.00 per 1M tokens (~$0.0026/min); Google estimates ~$0.0064/min ($0.38/h) blended. Free tier available.",
+      "price_usd": 2.5e-06,
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-live-1",
+      "unit": "token",
+      "variants": [
+        {
+          "applies_to": "text_output",
+          "price_usd": 1.5e-05,
+          "unit": "token"
+        }
+      ]
+    },
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "docs",
+      "urls": [
+        "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
+        "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd",
+        "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts",
+        "https://docs.cloud.google.com/text-to-speech/docs/create-audio-text-streaming",
+        "https://cloud.google.com/text-to-speech/pricing",
+        "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
+        "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
+        "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
+        "https://cloud.google.com/speech-to-text/pricing",
+        "https://ai.google.dev/gemini-api/docs/live",
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api"
+      ]
+    },
+    "recommended": true,
+    "recommended_for": "live streaming transcription",
+    "released_on": "2026-12-10",
+    "replaces": [
+      "gemini-3.5-transcribe-live"
+    ],
+    "sample_rates_hz": [
+      8000,
+      16000
+    ],
+    "type": "stt",
+    "updated_at": "2026-12-19"
   },
   {
     "batch": true,
