@@ -55792,5 +55792,486 @@
     "use_cases": [
       "Voicemail/Voice Assistant"
     ]
+  },
+  {
+    "age": "middle age",
+    "capabilities": [
+      "emotion"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "ssfm-v30",
+      "ssfm-v31"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "tc_6afe5f8ac518e33d612f2e3f",
+    "languages": [
+      "ar",
+      "bg",
+      "bn",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "fi",
+      "fr",
+      "hi",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "ms",
+      "nan",
+      "nl",
+      "no",
+      "pa",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sk",
+      "sv",
+      "ta",
+      "th",
+      "tl",
+      "tr",
+      "uk",
+      "vi",
+      "yue",
+      "zh"
+    ],
+    "meta": {
+      "emotions": {
+        "ssfm-v30": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ],
+        "ssfm-v31": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    },
+    "name": "Vesper",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "Game"
+    ]
+  },
+  {
+    "age": "young adult",
+    "capabilities": [
+      "emotion"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "ssfm-v30",
+      "ssfm-v31"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "tc_6afe5f98176d7a1ba4cde0d0",
+    "languages": [
+      "ar",
+      "bg",
+      "bn",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "fi",
+      "fr",
+      "hi",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "ms",
+      "nan",
+      "nl",
+      "no",
+      "pa",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sk",
+      "sv",
+      "ta",
+      "th",
+      "tl",
+      "tr",
+      "uk",
+      "vi",
+      "yue",
+      "zh"
+    ],
+    "meta": {
+      "emotions": {
+        "ssfm-v30": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ],
+        "ssfm-v31": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    },
+    "name": "Heesu",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "Conversational",
+      "TikTok/Reels/Shorts"
+    ]
+  },
+  {
+    "age": "young adult",
+    "capabilities": [
+      "emotion"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "ssfm-v30",
+      "ssfm-v31"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "female",
+    "id": "tc_6b07919e4836891f11b76a1c",
+    "languages": [
+      "ar",
+      "bg",
+      "bn",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "fi",
+      "fr",
+      "hi",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "ms",
+      "nan",
+      "nl",
+      "no",
+      "pa",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sk",
+      "sv",
+      "ta",
+      "th",
+      "tl",
+      "tr",
+      "uk",
+      "vi",
+      "yue",
+      "zh"
+    ],
+    "meta": {
+      "emotions": {
+        "ssfm-v30": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ],
+        "ssfm-v31": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    },
+    "name": "Hyojoo",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "Voicemail/Voice Assistant"
+    ]
+  },
+  {
+    "age": "elder",
+    "capabilities": [
+      "emotion"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "ssfm-v30",
+      "ssfm-v31"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "tc_6b0791c34c3f2c057a9cf199",
+    "languages": [
+      "ar",
+      "bg",
+      "bn",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "fi",
+      "fr",
+      "hi",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "ms",
+      "nan",
+      "nl",
+      "no",
+      "pa",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sk",
+      "sv",
+      "ta",
+      "th",
+      "tl",
+      "tr",
+      "uk",
+      "vi",
+      "yue",
+      "zh"
+    ],
+    "meta": {
+      "emotions": {
+        "ssfm-v30": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ],
+        "ssfm-v31": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    },
+    "name": "Darren",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "Conversational"
+    ]
+  },
+  {
+    "age": "middle age",
+    "capabilities": [
+      "emotion"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "ssfm-v30",
+      "ssfm-v31"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "tc_6b10f1fc5fcb7ce4de3c04f1",
+    "languages": [
+      "ar",
+      "bg",
+      "bn",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "fi",
+      "fr",
+      "hi",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "ms",
+      "nan",
+      "nl",
+      "no",
+      "pa",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sk",
+      "sv",
+      "ta",
+      "th",
+      "tl",
+      "tr",
+      "uk",
+      "vi",
+      "yue",
+      "zh"
+    ],
+    "meta": {
+      "emotions": {
+        "ssfm-v30": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ],
+        "ssfm-v31": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    },
+    "name": "Felix",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "Conversational"
+    ]
+  },
+  {
+    "age": "middle age",
+    "capabilities": [
+      "emotion"
+    ],
+    "category": "premade",
+    "compatible_models": [
+      "ssfm-v30",
+      "ssfm-v31"
+    ],
+    "first_seen": "2026-12-19",
+    "gender": "male",
+    "id": "tc_6b10f20be4467966f0f4780e",
+    "languages": [
+      "ar",
+      "bg",
+      "bn",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "fi",
+      "fr",
+      "hi",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "ms",
+      "nan",
+      "nl",
+      "no",
+      "pa",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sk",
+      "sv",
+      "ta",
+      "th",
+      "tl",
+      "tr",
+      "uk",
+      "vi",
+      "yue",
+      "zh"
+    ],
+    "meta": {
+      "emotions": {
+        "ssfm-v30": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ],
+        "ssfm-v31": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    },
+    "name": "Hoseong",
+    "updated_at": "2026-12-19",
+    "use_cases": [
+      "Conversational"
+    ]
   }
 ]
