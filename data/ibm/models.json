@@ -2025,6 +2025,81 @@
     "updated_at": "2026-11-30"
   },
   {
+    "first_seen": "2026-12-19",
+    "id": "ibm-granite/granite-speech-3.3-2b",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "pt"
+    ],
+    "meta": {
+      "base_model": [
+        "ibm-granite/granite-3.3-2b-instruct"
+      ],
+      "huggingface_repo": "ibm-granite/granite-speech-3.3-2b"
+    },
+    "name": "granite-speech-3.3-2b",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/ibm-granite/granite-speech-3.3-2b"
+    },
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "api",
+      "urls": [
+        "https://api.<region>.text-to-speech.watson.cloud.ibm.com/instances/<id>/v1/voices",
+        "https://api.<region>.speech-to-text.watson.cloud.ibm.com/instances/<id>/v1/models",
+        "https://huggingface.co/api/models?author=ibm-granite&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=ibm-granite&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2025-04-28",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "first_seen": "2026-12-19",
+    "id": "ibm-granite/granite-speech-4.1-2b",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "ja",
+      "pt"
+    ],
+    "meta": {
+      "base_model": [
+        "ibm-granite/granite-4.0-1b-base"
+      ],
+      "huggingface_repo": "ibm-granite/granite-speech-4.1-2b"
+    },
+    "name": "granite-speech-4.1-2b",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+    },
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "api",
+      "urls": [
+        "https://api.<region>.text-to-speech.watson.cloud.ibm.com/instances/<id>/v1/voices",
+        "https://api.<region>.speech-to-text.watson.cloud.ibm.com/instances/<id>/v1/models",
+        "https://huggingface.co/api/models?author=ibm-granite&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=ibm-granite&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-04-16",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-19"
+  },
+  {
     "first_seen": "2026-11-30",
     "id": "ibm-granite/granite-speech-4.1-2b-plus",
     "languages": [
@@ -2060,6 +2135,44 @@
     "streaming": false,
     "type": "stt",
     "updated_at": "2026-11-30"
+  },
+  {
+    "first_seen": "2026-12-19",
+    "id": "ibm-granite/granite-speech-5.0-2b",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "ja",
+      "pt"
+    ],
+    "meta": {
+      "base_model": [
+        "ibm-granite/granite-4.0-1b-base"
+      ],
+      "huggingface_repo": "ibm-granite/granite-speech-5.0-2b"
+    },
+    "name": "granite-speech-5.0-2b",
+    "open_weights": {
+      "commercial_use": true,
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+    },
+    "provenance": {
+      "as_of": "2026-12-19",
+      "method": "api",
+      "urls": [
+        "https://api.<region>.text-to-speech.watson.cloud.ibm.com/instances/<id>/v1/voices",
+        "https://api.<region>.speech-to-text.watson.cloud.ibm.com/instances/<id>/v1/models",
+        "https://huggingface.co/api/models?author=ibm-granite&pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/api/models?author=ibm-granite&pipeline_tag=text-to-speech"
+      ]
+    },
+    "released_on": "2026-10-07",
+    "streaming": false,
+    "type": "stt",
+    "updated_at": "2026-12-19"
   },
   {
     "first_seen": "2026-11-30",
@@ -2098,11 +2211,13 @@
     "updated_at": "2026-11-30"
   },
   {
+    "deprecated_at": "2026-12-19",
     "first_seen": "2026-11-30",
     "id": "ibm-granite/granite-speech-5.0-470m-turboctc-nc",
     "languages": [
       "en"
     ],
+    "lifecycle": "deprecated",
     "meta": {
       "huggingface_repo": "ibm-granite/granite-speech-5.0-470m-turboctc-nc"
     },
@@ -2125,7 +2240,7 @@
     "released_on": "2026-08-17",
     "streaming": false,
     "type": "stt",
-    "updated_at": "2026-11-30"
+    "updated_at": "2026-12-19"
   },
   {
     "capabilities": [
